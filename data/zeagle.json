@@ -1,6 +1,402 @@
 {
   "records": [
     {
+      "id": "zeagle-30-lb-backplate-combo-pack",
+      "manufacturer": "Zeagle",
+      "model": "30 LB Backplate Combo Pack",
+      "aliases": [
+        "Backplate Combo"
+      ],
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/backplate-combo-pack/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/backplate-combo-pack/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-40lb-backplate-bcd-combo",
+      "manufacturer": "Zeagle",
+      "model": "40lb Backplate BCD Combo",
+      "aliases": [
+        "Backplate BCDS"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 18.1436948
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/40lb-backplate-bcd-combo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/40lb-backplate-bcd-combo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-black-anodized-aluminum-backplate",
+      "manufacturer": "Zeagle",
+      "model": "Black Anodized Aluminum Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum"
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/bcd-components/backplates/aluminum-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/bcd-components/backplates/aluminum-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-bravo",
+      "manufacturer": "Zeagle",
+      "model": "Bravo",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket",
+        "pocket_capacity_kg": 9.0718474,
+        "dry_weight_kg": 4.5359237
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/bravo-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/bravo-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-code-3",
+      "manufacturer": "Zeagle",
+      "model": "Code 3",
+      "aliases": [
+        "Code 3 BCD",
+        "Code 3 Vest"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 12.70058636,
+        "dry_weight_kg": 3.17514659
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/specialty-buoyancy/rapid-response/code3-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/specialty-buoyancy/rapid-response/code3-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-covert-xt",
+      "manufacturer": "Zeagle",
+      "model": "Covert XT",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 7.25747792,
+        "dry_weight_kg": 2.26796185
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/covert-xt-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/covert-xt-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-express-tech-backplate",
+      "manufacturer": "Zeagle",
+      "model": "Express Tech Backplate",
+      "equipmentType": "backplate",
+      "links": {
+        "product": "https://www.zeagle.com/product/bcd-components/backplates/express-tech-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/bcd-components/backplates/express-tech-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-express-tech-deluxe",
+      "manufacturer": "Zeagle",
+      "model": "Express Tech Deluxe",
+      "aliases": [
+        "Express Tech"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 10.88621688,
+        "dry_weight_kg": 2.94835041
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/express-tech-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/express-tech-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-fury",
+      "manufacturer": "Zeagle",
+      "model": "Fury",
+      "aliases": [
+        "Fury BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate"
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/zeagle-fury-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/specialty-buoyancy/back-inflate/zeagle-fury-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-marina",
+      "manufacturer": "Zeagle",
+      "model": "Marina",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket",
+        "pocket_capacity_kg": 9.0718474,
+        "dry_weight_kg": 4.08233133
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/marina-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/marina-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "zeagle-n2ition3",
       "manufacturer": "Zeagle",
       "model": "N2iTiON3",
@@ -14,6 +410,497 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-ranger",
+      "manufacturer": "Zeagle",
+      "model": "Ranger",
+      "aliases": [
+        "Ranger BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 19.95806428,
+        "dry_weight_kg": 3.81017591
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/ranger-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/ranger-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-ranger-jr",
+      "manufacturer": "Zeagle",
+      "model": "Ranger Jr",
+      "aliases": [
+        "Ranger Jr."
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 10.88621688,
+        "pocket_capacity_kg": 7.25747792,
+        "dry_weight_kg": 2.54011727
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/core-buoyancy/back-inflate-core-buoyancy/ranger-jr-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/core-buoyancy/back-inflate-core-buoyancy/ranger-jr-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-ranger-ltd",
+      "manufacturer": "Zeagle",
+      "model": "Ranger LTD",
+      "aliases": [
+        "Ranger LTD BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 19.95806428,
+        "dry_weight_kg": 4.30912752
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/ranger-ltd-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/ranger-ltd-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-rescue-911",
+      "manufacturer": "Zeagle",
+      "model": "Rescue 911",
+      "aliases": [
+        "911",
+        "911 BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 29.48350405,
+        "dry_weight_kg": 4.30912752
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/911-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/911-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-resort-plus",
+      "manufacturer": "Zeagle",
+      "model": "Resort+",
+      "aliases": [
+        "Resort +"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket",
+        "dry_weight_kg": 3.3112243
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/resort-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/jacket-style-bcds/resort-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-sar",
+      "manufacturer": "Zeagle",
+      "model": "SAR",
+      "aliases": [
+        "SAR BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 29.48350405,
+        "pocket_capacity_kg": 16.32932532,
+        "dry_weight_kg": 5.44310844
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/sar/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/sar/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-scout",
+      "manufacturer": "Zeagle",
+      "model": "Scout",
+      "aliases": [
+        "Scout BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 10.88621688,
+        "dry_weight_kg": 3.03906888
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/scout-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/scout-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-stainless-steel-backplate",
+      "manufacturer": "Zeagle",
+      "model": "Stainless Steel Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel"
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/bcd-components/backplates/stainless-steel-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/bcd-components/backplates/stainless-steel-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-stiletto",
+      "manufacturer": "Zeagle",
+      "model": "Stiletto",
+      "aliases": [
+        "Stiletto BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 15.87573295,
+        "pocket_capacity_kg": 10.88621688,
+        "dry_weight_kg": 3.35658354
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/stiletto-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/stiletto-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeagle-zena",
+      "manufacturer": "Zeagle",
+      "model": "Zena",
+      "aliases": [
+        "ZENA",
+        "Zena BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 10.88621688,
+        "dry_weight_kg": 2.81227269
+      },
+      "links": {
+        "product": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/zena-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.zeagle.com/product/buoyancy-compensators/back-inflate-bcds/zena-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2019/08/Zeagle-BC-Manual-2023.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/zeagle-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]

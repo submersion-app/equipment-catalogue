@@ -1,0 +1,1240 @@
+{
+  "records": [
+    {
+      "id": "xdeep-aluminium-backplate",
+      "manufacturer": "XDEEP",
+      "model": "Aluminium backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/aluminium-backplate-diving-harness-pr-26.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/aluminium-backplate-diving-harness-pr-26.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-comfort-harness",
+      "manufacturer": "XDEEP",
+      "model": "Comfort harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.xdeep.eu/deluxe-diving-harness-pads-weight-pockets-pr-12.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/deluxe-diving-harness-pads-weight-pockets-pr-12.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-ghost-deluxe",
+      "manufacturer": "XDEEP",
+      "model": "GHOST Deluxe",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 17,
+        "dry_weight_kg": 2.4
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/lightweight-traveler-scuba-bcd-ghost-bc-system-pr-51.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_ghost_manual_en.pdf",
+        "support": "https://www.xdeep.eu/scuba-bcd-ghost-user-manual-pf-51.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/lightweight-diving-bcd-ghost-specification-ps-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/lightweight-traveler-scuba-bcd-ghost-bc-system-pr-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_ghost_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/scuba-bcd-ghost-user-manual-pf-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-ghost-standard",
+      "manufacturer": "XDEEP",
+      "model": "GHOST Standard",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 17,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/lightweight-traveler-scuba-bcd-ghost-bc-system-pr-51.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_ghost_manual_en.pdf",
+        "support": "https://www.xdeep.eu/scuba-bcd-ghost-user-manual-pf-51.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/lightweight-diving-bcd-ghost-specification-ps-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/lightweight-traveler-scuba-bcd-ghost-bc-system-pr-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_ghost_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/scuba-bcd-ghost-user-manual-pf-51.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-harness-for-backplate",
+      "manufacturer": "XDEEP",
+      "model": "Harness for backplate",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.xdeep.eu/diving-harness-for-backplate-pr-13.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/diving-harness-for-backplate-pr-13.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-harness-with-pockets",
+      "manufacturer": "XDEEP",
+      "model": "Harness with pockets",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.xdeep.eu/diving-harness-weight-pockets-pr-11.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/diving-harness-weight-pockets-pr-11.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-hydros-40",
+      "manufacturer": "XDEEP",
+      "model": "HYDROS 40",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 18,
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/technical-double-tank-bladder-wing-bcd-hydros-pr-3.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/wing-hydros-40-50-user-manual-pf-3.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/technical-bladder-hydros-specification-ps-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/technical-double-tank-bladder-wing-bcd-hydros-pr-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/wing-hydros-40-50-user-manual-pf-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-hydros-40-bc-system",
+      "manufacturer": "XDEEP",
+      "model": "HYDROS 40 BC System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 18
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/double-tank-bc-system-tec-wing-harness-hydros-pr-8.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/bc-system-double-tank-hydros-user-manual-pf-8.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/bc-system-double-tank-hydros-specification-ps-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/double-tank-bc-system-tec-wing-harness-hydros-pr-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/bc-system-double-tank-hydros-user-manual-pf-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-hydros-50",
+      "manufacturer": "XDEEP",
+      "model": "HYDROS 50",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 22
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/technical-double-tank-bladder-wing-bcd-hydros-pr-3.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/wing-hydros-40-50-user-manual-pf-3.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/technical-bladder-hydros-specification-ps-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/technical-double-tank-bladder-wing-bcd-hydros-pr-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/wing-hydros-40-50-user-manual-pf-3.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-hydros-50-bc-system",
+      "manufacturer": "XDEEP",
+      "model": "HYDROS 50 BC System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 22
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/double-tank-bc-system-tec-wing-harness-hydros-pr-8.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/bc-system-double-tank-hydros-user-manual-pf-8.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/bc-system-double-tank-hydros-specification-ps-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/double-tank-bc-system-tec-wing-harness-hydros-pr-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/bc-system-double-tank-hydros-user-manual-pf-8.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-project",
+      "manufacturer": "XDEEP",
+      "model": "PROJECT",
+      "aliases": [
+        "ZEN PROJECT"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 23
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/tec-double-tank-bc-system-project-pr-122.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_project_manual_en.pdf",
+        "support": "https://www.xdeep.eu/project-double-tank-bc-system-manual-pf-122.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/project-tec-bc-system-specification-ps-122.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/tec-double-tank-bc-system-project-pr-122.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_project_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/project-double-tank-bc-system-manual-pf-122.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-simple-dir-harness",
+      "manufacturer": "XDEEP",
+      "model": "Simple DIR harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.xdeep.eu/scuba-webbing-harness-backplate-pr-10.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/scuba-webbing-harness-backplate-pr-10.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-classic",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 Classic",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 16,
+        "dry_weight_kg": 2.4
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-stealth-classic-rig-cave-harness-pr-104.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-classic-user-manual-pf-104.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-specification-ps-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-classic-rig-cave-harness-pr-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-classic-user-manual-pf-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-classic-rb",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 Classic RB",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 16,
+        "dry_weight_kg": 3.0
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-stealth-classic-rig-cave-harness-pr-104.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-classic-user-manual-pf-104.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-specification-ps-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-classic-rig-cave-harness-pr-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-classic-user-manual-pf-104.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-rec",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 REC",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 13,
+        "dry_weight_kg": 2.6
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-stealth-recreational-sidemount-scuba-pr-120.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_rec_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-rec-setup-user-manual-pf-120.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-20-recreational-specification-ps-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_rec_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-recreational-sidemount-scuba-pr-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-rec-setup-user-manual-pf-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-rec-rb",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 REC RB",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 13,
+        "dry_weight_kg": 3.2
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-stealth-recreational-sidemount-scuba-pr-120.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_rec_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-rec-setup-user-manual-pf-120.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-20-recreational-specification-ps-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_rec_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-recreational-sidemount-scuba-pr-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-rec-setup-user-manual-pf-120.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-tec",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 TEC",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 19,
+        "dry_weight_kg": 2.8
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-bc-wing-stealth-tec-pr-106.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_tec_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-tec-user-manual-pf-106.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-wing-stealth-tec-specification-ps-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-bc-wing-stealth-tec-pr-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_tec_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-tec-user-manual-pf-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stealth-2-0-tec-rb",
+      "manufacturer": "XDEEP",
+      "model": "STEALTH 2.0 TEC RB",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 19,
+        "dry_weight_kg": 3.4
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-bc-wing-stealth-tec-pr-106.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_stealth_tec_manual_en.pdf",
+        "support": "https://www.xdeep.eu/sidemount-stealth-tec-user-manual-pf-106.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-wing-stealth-tec-specification-ps-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-bc-wing-stealth-tec-pr-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_stealth_tec_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/sidemount-stealth-tec-user-manual-pf-106.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-steel-backplate",
+      "manufacturer": "XDEEP",
+      "model": "Steel backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/stainless-steel-backplate-pr-25.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/stainless-steel-backplate-pr-25.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zen-deluxe",
+      "manufacturer": "XDEEP",
+      "model": "ZEN Deluxe",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 19
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/single-tank-wing-bcd-system-zen-pr-121.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_zen_manual_en.pdf",
+        "support": "https://www.xdeep.eu/zen-single-tank-bc-system-manual-pf-121.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/zen-wing-full-set-specification-ps-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/single-tank-wing-bcd-system-zen-pr-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_zen_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/zen-single-tank-bc-system-manual-pf-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zen-standard",
+      "manufacturer": "XDEEP",
+      "model": "ZEN Standard",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 19
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/single-tank-wing-bcd-system-zen-pr-121.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_zen_manual_en.pdf",
+        "support": "https://www.xdeep.eu/zen-single-tank-bc-system-manual-pf-121.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/zen-wing-full-set-specification-ps-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/single-tank-wing-bcd-system-zen-pr-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_zen_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/zen-single-tank-bc-system-manual-pf-121.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-28",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS 28",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 13
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/single-tank-recreational-bladder-scuba-bcd-zeos-pr-1.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/wing-zeos-38-user-manual-pf-1.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/single-tank-bcd-zeos-specification-ps-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/single-tank-recreational-bladder-scuba-bcd-zeos-pr-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/wing-zeos-38-user-manual-pf-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-38",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS 38",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 17
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/single-tank-recreational-bladder-scuba-bcd-zeos-pr-1.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/wing-zeos-38-user-manual-pf-1.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/single-tank-bcd-zeos-specification-ps-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/single-tank-recreational-bladder-scuba-bcd-zeos-pr-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/wing-zeos-38-user-manual-pf-1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-comfort",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS Comfort",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/single-tank-bc-system-zeos-specification-ps-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-dce",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS DCE",
+      "aliases": [
+        "ZEOS Dive Center Edition"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/zeos-dce-pr-1131.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/zeos-dce-pr-1131.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-deluxe",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS Deluxe",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/single-tank-bc-system-zeos-specification-ps-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-zeos-standard",
+      "manufacturer": "XDEEP",
+      "model": "ZEOS Standard",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+        "manual": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+        "support": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/single-tank-bc-system-zeos-specification-ps-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/zeos-single-tank-bc-system-wing-pr-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/files/manuals/xdeep_bc_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/bc-system-zeos-user-manual-pf-107.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}
