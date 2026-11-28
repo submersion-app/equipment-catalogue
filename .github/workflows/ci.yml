@@ -1,0 +1,34 @@
+name: CI
+
+# Runs on every PR and push to main.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Run the tests
+        run: python3.14 tests/run_tests.py
+      - name: Validate the data and the shared sample
+        run: python3.14 -m ecat.validate
+      - name: Build the catalogue
+        run: python3.14 -m ecat.build --out build/equipment-catalogue.json
+      - name: No em-dash or en-dash as punctuation
+        run: python3.14 -m ecat.no_dashes
