@@ -132,6 +132,17 @@ class RecordRulesTest(unittest.TestCase):
         ])
         self.assertEqual(errors_of(both), [])
 
+    def test_port_counts_are_whole_numbers(self):
+        reg = record(id="maker-reg", equipmentType="firstStage",
+                     attributes={"lp_ports": 4.5, "hp_ports": 2},
+                     sources=[{"url": "https://maker.example.org/r", "publisher": "manufacturer",
+                               "checked": "2026-11-28",
+                               "fields": ["manufacturer", "model", "equipmentType",
+                                          "attributes.lp_ports", "attributes.hp_ports"]}])
+        errors = errors_of(reg)
+        self.assertTrue(any("lp_ports" in e and "whole" in e for e in errors), errors)
+        self.assertFalse(any("hp_ports" in e for e in errors), errors)
+
     def test_firmware_id_missing_from_firmware_catalogue(self):
         errors = errors_of(record(firmwareId="maker-nothing"), firmware_ids={"maker-thing"})
         self.assertTrue(any("firmwareId" in e for e in errors), errors)
