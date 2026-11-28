@@ -1,0 +1,428 @@
+{
+  "records": [
+    {
+      "id": "dive-xtras-blacktip-exploration",
+      "manufacturer": "Dive Xtras",
+      "model": "BlackTip Exploration",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "speed_mps": 1.0668,
+        "depth_rating_m": 79.248,
+        "dry_weight_kg": 16.782918
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/blacktip-exploration",
+        "manual": "https://cdn.shopify.com/s/files/1/0015/4497/8530/files/BlackTip_Bluetooth_User_Manual_2024.pdf?v=1724189041",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/22557785006228-BlackTip-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/pages/blacktip-series",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.motor_type"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/products/blacktip-exploration",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0015/4497/8530/files/BlackTip_Bluetooth_User_Manual_2024.pdf?v=1724189041",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-blacktip-tech",
+      "manufacturer": "Dive Xtras",
+      "model": "BlackTip Tech",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "speed_mps": 1.0668,
+        "depth_rating_m": 104.5464,
+        "dry_weight_kg": 10.886217
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/blacktip-tech",
+        "manual": "https://dive-xtras.zendesk.com/hc/article_attachments/45012539616660",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/22557785006228-BlackTip-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/pages/blacktip-series",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.motor_type"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/products/blacktip-tech",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/article_attachments/45012539616660",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-blacktip-travel",
+      "manufacturer": "Dive Xtras",
+      "model": "BlackTip Travel",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "speed_mps": 1.0668,
+        "depth_rating_m": 107.8992,
+        "dry_weight_kg": 8.164663
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/blacktip-travel",
+        "manual": "https://dive-xtras.zendesk.com/hc/article_attachments/45012539616660",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/22557785006228-BlackTip-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/pages/blacktip-series",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.motor_type"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/products/blacktip-travel",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/article_attachments/45012539616660",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-cuda-400",
+      "manufacturer": "Dive Xtras",
+      "model": "Cuda 400",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "battery_type": "nimh",
+        "battery_capacity_wh": 400,
+        "speed_mps": 1.36144,
+        "depth_rating_m": 182.88,
+        "dry_weight_kg": 19.05088,
+        "burn_time_h": 0.45
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/cuda-400",
+        "manual": "https://dive-xtras.zendesk.com/hc/en-us/articles/6486526935316-X-Scooter-Series-User-Manual",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.com/products/cuda-400",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dpv_style",
+            "attributes.motor_type",
+            "attributes.battery_type",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/6486526935316-X-Scooter-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.battery_capacity_wh",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-cudax-exploration",
+      "manufacturer": "Dive Xtras",
+      "model": "CudaX Exploration",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "speed_mps": 1.4732,
+        "depth_rating_m": 167.64,
+        "dry_weight_kg": 19.186957
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/cuda-x-exploration",
+        "manual": "https://dive-xtras.zendesk.com/hc/en-us/articles/25116785676436-CudaX-Series-User-Manual",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/25116785676436-CudaX-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/pages/cuda-x-series",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.motor_type"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/products/cuda-x-exploration",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-cudax-tech",
+      "manufacturer": "Dive Xtras",
+      "model": "CudaX Tech",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "motor_type": "brushless",
+        "speed_mps": 1.4732,
+        "depth_rating_m": 167.64,
+        "dry_weight_kg": 12.700586
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/cuda-x-tech",
+        "manual": "https://dive-xtras.zendesk.com/hc/en-us/articles/25116785676436-CudaX-Series-User-Manual",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/25116785676436-CudaX-Series-User-Manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/pages/cuda-x-series",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.motor_type"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.com/products/cuda-x-tech",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-xtras-piranha",
+      "manufacturer": "Dive Xtras",
+      "model": "Piranha",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.36144,
+        "depth_rating_m": 182.88,
+        "dry_weight_kg": 11.158372,
+        "burn_time_h": 0.4
+      },
+      "links": {
+        "product": "https://dive-xtras.com/products/piranha-p1",
+        "manual": "https://dive-xtras.zendesk.com/hc/en-us/articles/360055130212-Piranha-Series-User-Manual-PTB-Modules",
+        "support": "https://dive-xtras.zendesk.com/hc/en-us"
+      },
+      "sources": [
+        {
+          "url": "https://dive-xtras.com/products/piranha-p1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us/articles/360055130212-Piranha-Series-User-Manual-PTB-Modules",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://dive-xtras.zendesk.com/hc/en-us",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

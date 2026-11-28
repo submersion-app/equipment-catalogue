@@ -1,0 +1,682 @@
+{
+  "records": [
+    {
+      "id": "catalina-cylinders-c100",
+      "manufacturer": "Catalina Cylinders",
+      "model": "C100",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 13.2,
+        "working_pressure_bar": 228,
+        "tank_material": "aluminum",
+        "buoyancy_kg": 0.997903
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/c100/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/c100/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-c60",
+      "manufacturer": "Catalina Cylinders",
+      "model": "C60",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7.9,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 12.4,
+        "buoyancy_kg": -0.544311,
+        "working_pressure_bar": 228
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/c60/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/product/c60/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.working_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-c80",
+      "manufacturer": "Catalina Cylinders",
+      "model": "C80",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 10.3,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 15.7,
+        "buoyancy_kg": 0.0,
+        "working_pressure_bar": 228
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/c80/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/product/c80/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.working_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s14",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S14",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 3.3
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s30",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S30",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 4.3,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 6.2,
+        "buoyancy_kg": -0.090718
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s40",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S40",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5.8,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 7.3,
+        "buoyancy_kg": 0.635029
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s53",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S53",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7.6,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 11.4,
+        "buoyancy_kg": 0.045359
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s63",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S63",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 9,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 12.2,
+        "buoyancy_kg": 0.816466
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-ce-s80",
+      "manufacturer": "Catalina Cylinders",
+      "model": "CE S80",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 11.1,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 14.2,
+        "buoyancy_kg": 1.859729
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/markets/scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s13",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S13",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.9,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 2.6,
+        "buoyancy_kg": -0.408233,
+        "working_pressure_bar": 207
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s13/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/product/s13/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.working_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s19",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S19",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2.7,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": -0.090718,
+        "dry_weight_kg": 3.5
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s19/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s19/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s30",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S30",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 4.3,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": -0.090718,
+        "dry_weight_kg": 6.2
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s30/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s30/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s40",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S40",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5.8,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": 0.635029,
+        "dry_weight_kg": 7.3
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s40/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s40/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s45",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S45",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 6.4,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 9.2,
+        "buoyancy_kg": 0.226796,
+        "working_pressure_bar": 207
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s45/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/product/s45/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.working_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s50",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S50",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7.2,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 9.9,
+        "buoyancy_kg": 0.544311
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s50/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/product/s50/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s53",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S53",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7.6,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": 0.045359,
+        "dry_weight_kg": 11.4
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s53/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s53/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s63",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S63",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 9,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": 0.816466,
+        "dry_weight_kg": 12.2
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s63/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s63/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalina-cylinders-s80",
+      "manufacturer": "Catalina Cylinders",
+      "model": "S80",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 11.1,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "buoyancy_kg": 1.859729,
+        "dry_weight_kg": 14.2
+      },
+      "links": {
+        "product": "https://www.catalinacylinders.com/product/s80/"
+      },
+      "sources": [
+        {
+          "url": "https://www.catalinacylinders.com/markets/scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.catalinacylinders.com/product/s80/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

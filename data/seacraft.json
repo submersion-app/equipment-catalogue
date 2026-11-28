@@ -1,0 +1,374 @@
+{
+  "records": [
+    {
+      "id": "seacraft-diver-propulsion-craft",
+      "manufacturer": "Seacraft",
+      "model": "Diver Propulsion Craft",
+      "aliases": [
+        "DPC"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 3.0,
+        "depth_rating_m": 80
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/military-and-special/diver-propulsion-craft/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/military-and-special/diver-propulsion-craft/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-future-1000",
+      "manufacturer": "Seacraft",
+      "model": "Future 1000",
+      "equipmentType": "dpv",
+      "attributes": {
+        "burn_time_h": 1.583333,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 1000,
+        "speed_mps": 1.6,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/scooters/future/",
+        "manual": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+        "support": "https://support.seacraft.eu/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/scooters/future/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-future-air-travel-800",
+      "manufacturer": "Seacraft",
+      "model": "Future Air-Travel 800",
+      "aliases": [
+        "Future 800"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "burn_time_h": 1.333333,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 780,
+        "speed_mps": 1.6,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/scooters/future/",
+        "manual": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+        "support": "https://support.seacraft.eu/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/scooters/future/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-ghost-1500",
+      "manufacturer": "Seacraft",
+      "model": "Ghost 1500",
+      "equipmentType": "dpv",
+      "attributes": {
+        "burn_time_h": 2.333333,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 1500,
+        "speed_mps": 1.6,
+        "depth_rating_m": 220,
+        "dry_weight_kg": 22.9
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/scooters/ghost/",
+        "manual": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+        "support": "https://support.seacraft.eu/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/scooters/ghost/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-ghost-2000",
+      "manufacturer": "Seacraft",
+      "model": "Ghost 2000",
+      "equipmentType": "dpv",
+      "attributes": {
+        "burn_time_h": 3.666667,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 2000,
+        "speed_mps": 1.6,
+        "depth_rating_m": 220,
+        "dry_weight_kg": 22.9
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/scooters/ghost/",
+        "manual": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+        "support": "https://support.seacraft.eu/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/scooters/ghost/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/wp-content/uploads/2021/07/2024.03.01-REC_Scooter-user-manual_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-go",
+      "manufacturer": "Seacraft",
+      "model": "GO!",
+      "equipmentType": "dpv",
+      "attributes": {
+        "burn_time_h": 1.0,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 582,
+        "speed_mps": 1.35,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 9.7
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/scooters/go/",
+        "manual": "https://support.seacraft.eu/wp-content/uploads/2021/07/2025.06.17-REC_GO_EN-3.pdf",
+        "support": "https://support.seacraft.eu/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/scooters/go/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/wp-content/uploads/2021/07/2025.06.17-REC_GO_EN-3.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.seacraft.eu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-tac1000",
+      "manufacturer": "Seacraft",
+      "model": "TAC1000",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "dry_weight_kg": 15.75
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/military-and-special/scooter-tac1000/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/military-and-special/diver-propulsion-vehicles/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style"
+          ]
+        },
+        {
+          "url": "https://seacraft.eu/products/military-and-special/scooter-tac1000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seacraft-tac2000",
+      "manufacturer": "Seacraft",
+      "model": "TAC2000",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dpv_style": "tow_behind",
+        "dry_weight_kg": 22.75
+      },
+      "links": {
+        "product": "https://seacraft.eu/products/military-and-special/scooter-tac2000/"
+      },
+      "sources": [
+        {
+          "url": "https://seacraft.eu/products/military-and-special/diver-propulsion-vehicles/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dpv_style"
+          ]
+        },
+        {
+          "url": "https://seacraft.eu/products/military-and-special/scooter-tac2000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

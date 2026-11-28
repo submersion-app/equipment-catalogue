@@ -1,0 +1,113 @@
+{
+  "records": [
+    {
+      "id": "seabob-f9",
+      "manufacturer": "SEABOB",
+      "model": "F9",
+      "aliases": [
+        "SEABOB F9"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "depth_rating_m": 25
+      },
+      "links": {
+        "product": "https://seabob.com/f9/"
+      },
+      "sources": [
+        {
+          "url": "https://seabob.com/media/SEABOB_F9_Tech_Specs-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m"
+          ]
+        },
+        {
+          "url": "https://seabob.com/f9/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seabob-f9s",
+      "manufacturer": "SEABOB",
+      "model": "F9S",
+      "aliases": [
+        "SEABOB F9 S"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "depth_rating_m": 25,
+        "battery_capacity_wh": 1200,
+        "dry_weight_kg": 25.9,
+        "buoyancy_kg": 8
+      },
+      "links": {
+        "product": "https://seabob.com/f9/"
+      },
+      "sources": [
+        {
+          "url": "https://seabob.com/media/SEABOB_F9_Tech_Specs-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.battery_capacity_wh",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://seabob.com/f9/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seabob-se63",
+      "manufacturer": "SEABOB",
+      "model": "SE63",
+      "aliases": [
+        "SEABOB SE63 for Automobili Lamborghini"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "depth_rating_m": 25,
+        "dry_weight_kg": 35
+      },
+      "links": {
+        "product": "https://seabob.com/se63_for_automobili_lamborghini/"
+      },
+      "sources": [
+        {
+          "url": "https://seabob.com/se63_for_automobili_lamborghini/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

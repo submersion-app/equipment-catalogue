@@ -1,0 +1,213 @@
+{
+  "records": [
+    {
+      "id": "fathom-gemini-ccr",
+      "manufacturer": "FATHOM",
+      "model": "Gemini CCR",
+      "aliases": [
+        "FATHOM Gemini CCR"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "scrubber_type": "axial",
+        "scrubber_duration_h": 5,
+        "o2_cell_count": 3,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 10
+      },
+      "links": {
+        "manual": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/09/F_Gemini_UserManual_v1.1.pdf",
+        "support": "https://www.fathomdive.com/support/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/09/F_Gemini_UserManual_v1.1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.scrubber_type",
+            "attributes.scrubber_duration_h",
+            "attributes.o2_cell_count",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/support/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fathom-gemini-gen2-ccr",
+      "manufacturer": "FATHOM",
+      "model": "Gemini Gen2 CCR",
+      "aliases": [
+        "FATHOM Gemini Gen2 CCR"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "scrubber_type": "axial",
+        "o2_cell_count": 3,
+        "dry_weight_kg": 9.2
+      },
+      "links": {
+        "product": "https://www.fathomdive.com/product/fathom-gemini-ccr/",
+        "support": "https://www.fathomdive.com/support/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.fathomdive.com/product/fathom-gemini-ccr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.scrubber_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/10/F_Gemini_Gen2_SpecSheet.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/support/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fathom-mk-iii-ccr",
+      "manufacturer": "FATHOM",
+      "model": "Mk III CCR",
+      "aliases": [
+        "FATHOM Mk III CCR"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "mount_configuration": "back",
+        "scrubber_type": "radial",
+        "o2_cell_count": 3,
+        "depth_rating_m": 180,
+        "dry_weight_kg": 13.7
+      },
+      "links": {
+        "manual": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/02/F_MKIII_UserManual_v3.2-1.pdf",
+        "support": "https://www.fathomdive.com/support/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/02/F_MKIII_UserManual_v3.2-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.mount_configuration",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/support/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fathom-mk-v-ccr",
+      "manufacturer": "FATHOM",
+      "model": "Mk V CCR",
+      "aliases": [
+        "FATHOM Mk V CCR"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "mount_configuration": "back",
+        "scrubber_type": "radial",
+        "o2_cell_count": 3,
+        "depth_rating_m": 180,
+        "dry_weight_kg": 13.7
+      },
+      "links": {
+        "product": "https://www.fathomdive.com/product/fathom-mccr/",
+        "manual": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/09/F_MkV_UserManual_v1.1-1.pdf",
+        "support": "https://www.fathomdive.com/support/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/09/F_MkV_UserManual_v1.1-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.unit_type",
+            "attributes.mount_configuration",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/product/fathom-mccr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.scrubber_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/wp-content/uploads/dlm_uploads/2026/10/F_MkV_SpecSheet.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.fathomdive.com/support/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

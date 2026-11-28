@@ -1,0 +1,196 @@
+{
+  "records": [
+    {
+      "id": "ap-diving-inspiration-evo",
+      "manufacturer": "AP Diving",
+      "model": "Inspiration EVO",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "o2_cell_count": 3,
+        "scrubber_duration_h": 2,
+        "diluent_cylinder_l": 2,
+        "o2_cylinder_l": 2
+      },
+      "links": {
+        "product": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-evo.html",
+        "manual": "https://www.apdiving.com/en/?ddownload=12058",
+        "support": "https://www.apdiving.com/en/rebreathers/resources/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/technology/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/which-ccr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_duration_h",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-evo.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/?ddownload=12058",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/resources/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ap-diving-inspiration-evp",
+      "manufacturer": "AP Diving",
+      "model": "Inspiration EVP",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "o2_cell_count": 3,
+        "scrubber_duration_h": 3,
+        "diluent_cylinder_l": 2,
+        "o2_cylinder_l": 2
+      },
+      "links": {
+        "product": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-evp.html",
+        "manual": "https://www.apdiving.com/en/?ddownload=12058",
+        "support": "https://www.apdiving.com/en/rebreathers/resources/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/technology/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/which-ccr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_duration_h",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-evp.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/?ddownload=12058",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/resources/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ap-diving-inspiration-xpd",
+      "manufacturer": "AP Diving",
+      "model": "Inspiration XPD",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "o2_cell_count": 3,
+        "scrubber_duration_h": 3,
+        "diluent_cylinder_l": 3,
+        "o2_cylinder_l": 3
+      },
+      "links": {
+        "product": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-xpd.html",
+        "manual": "https://www.apdiving.com/en/?ddownload=12058",
+        "support": "https://www.apdiving.com/en/rebreathers/resources/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/technology/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/which-ccr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_duration_h",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/shop/en/rebreather/order-rebreathers/inspiration-xpd.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/?ddownload=12058",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apdiving.com/en/rebreathers/resources/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

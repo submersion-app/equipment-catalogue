@@ -1,0 +1,328 @@
+{
+  "records": [
+    {
+      "id": "suex-goldfinder-xj",
+      "manufacturer": "SUEX",
+      "model": "Goldfinder XJ",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.5,
+        "depth_rating_m": 200,
+        "dry_weight_kg": 20,
+        "burn_time_h": 1.666667,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 940
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/goldfinder-xj/",
+        "manual": "https://www.suex.it/download/29953/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/goldfinder-xj/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/29953/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suex-goldfinder-xj-voyager",
+      "manufacturer": "SUEX",
+      "model": "Goldfinder XJ Voyager",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.5,
+        "depth_rating_m": 200,
+        "dry_weight_kg": 20,
+        "burn_time_h": 1.25,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 711
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/goldfinder-xj-voyager/",
+        "manual": "https://www.suex.it/download/28301/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/goldfinder-xj-voyager/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/28301/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suex-goldfinder-xk",
+      "manufacturer": "SUEX",
+      "model": "Goldfinder XK",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.666667,
+        "depth_rating_m": 200,
+        "dry_weight_kg": 25,
+        "burn_time_h": 1.833333,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 1340
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/goldfinder-xk/",
+        "manual": "https://www.suex.it/download/29947/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/goldfinder-xk/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/29947/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suex-vr-nemo",
+      "manufacturer": "SUEX",
+      "model": "VR Nemo",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.166667,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 11.7,
+        "burn_time_h": 0.833333,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 585.7
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/vr-nemo/",
+        "manual": "https://www.suex.it/download/28208/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/vr-nemo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/28208/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suex-vr-quantum",
+      "manufacturer": "SUEX",
+      "model": "VR Quantum",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.166667,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 11.7,
+        "burn_time_h": 1.5,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 585.7
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/vr-quantum/",
+        "manual": "https://www.suex.it/download/28208/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/vr-quantum/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/28208/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suex-vr-voyager",
+      "manufacturer": "SUEX",
+      "model": "VR Voyager",
+      "equipmentType": "dpv",
+      "attributes": {
+        "speed_mps": 1.166667,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 11.7,
+        "burn_time_h": 1.0,
+        "battery_type": "lithium_ion",
+        "battery_capacity_wh": 355.6
+      },
+      "links": {
+        "product": "https://www.suex.it/en/product/vr-voyager/",
+        "manual": "https://www.suex.it/download/28208/",
+        "support": "https://www.suex.it/en/warranty/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suex.it/en/product/vr-voyager/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.speed_mps",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.battery_type",
+            "attributes.battery_capacity_wh",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/download/28208/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suex.it/en/warranty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

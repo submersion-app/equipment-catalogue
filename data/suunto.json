@@ -1099,6 +1099,57 @@
       ]
     },
     {
+      "id": "suunto-suunto-tank-pod",
+      "manufacturer": "Suunto",
+      "model": "Suunto Tank POD",
+      "equipmentType": "transmitter",
+      "attributes": {
+        "dry_weight_kg": 0.095
+      },
+      "links": {
+        "product": "https://us.suunto.com/products/suunto-tank-pod",
+        "manual": "https://us.suunto.com/pages/suunto-tank-pod-user-guide",
+        "support": "https://us.suunto.com/pages/suunto-tank-pod-support"
+      },
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_tank_pod/suunto_tank_pod/reference/technical-specifications/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://us.suunto.com/products/suunto-tank-pod",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://us.suunto.com/pages/suunto-tank-pod-user-guide",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://us.suunto.com/pages/suunto-tank-pod-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "suunto-vyper",
       "manufacturer": "Suunto",
       "model": "Vyper",

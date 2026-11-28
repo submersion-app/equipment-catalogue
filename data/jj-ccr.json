@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "id": "jj-ccr-jj-ccr",
+      "manufacturer": "JJ-CCR",
+      "model": "JJ-CCR",
+      "aliases": [
+        "JJ-CCR Rebreather DiveCAN"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "o2_cell_count": 3,
+        "diluent_cylinder_l": 3,
+        "o2_cylinder_l": 3,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 19.8
+      },
+      "links": {
+        "product": "https://jj-ccr.com/the-jj-ccr-rebreather/",
+        "manual": "https://jj-ccr.com/wp-content/uploads/2026/03/JJ-CCR-User-Manual-Version-3.04-ENG.pdf",
+        "support": "https://jj-ccr.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://jj-ccr.com/wp-content/uploads/2026/03/JJ-CCR-User-Manual-Version-3.04-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://jj-ccr.com/the-jj-ccr-rebreather/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://jj-ccr.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

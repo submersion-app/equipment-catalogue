@@ -1,0 +1,487 @@
+{
+  "records": [
+    {
+      "id": "luxfer-a424-1-y",
+      "manufacturer": "Luxfer",
+      "model": "A424/1/Y",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1,
+        "working_pressure_bar": 200,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 1.68
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-a437-1-y",
+      "manufacturer": "Luxfer",
+      "model": "A437/1/Y",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 0.35,
+        "working_pressure_bar": 300,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 0.85
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-a825-1-qy",
+      "manufacturer": "Luxfer",
+      "model": "A825/1/QY",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 0.5,
+        "working_pressure_bar": 200,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 0.75
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-a885-1-y",
+      "manufacturer": "Luxfer",
+      "model": "A885/1/Y",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.5,
+        "working_pressure_bar": 232,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-a887-1-y",
+      "manufacturer": "Luxfer",
+      "model": "A887/1/Y",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 0.4,
+        "working_pressure_bar": 232,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 0.7
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-a896-1-y",
+      "manufacturer": "Luxfer",
+      "model": "A896/1/Y",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.5,
+        "working_pressure_bar": 232,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-p3258v",
+      "manufacturer": "Luxfer",
+      "model": "P3258V",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7,
+        "working_pressure_bar": 200,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 8.61
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-s100-p3413v",
+      "manufacturer": "Luxfer",
+      "model": "S100 (P3413V)",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 13.2,
+        "working_pressure_bar": 220,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 19.25
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-s106w",
+      "manufacturer": "Luxfer",
+      "model": "S106W",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 11.1,
+        "working_pressure_bar": 300,
+        "dry_weight_kg": 15.3,
+        "buoyancy_kg": 1.4
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-hoop-wrap-cylinder-scuba/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-hoop-wrap-cylinder-scuba/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-s40-p3403v",
+      "manufacturer": "Luxfer",
+      "model": "S40 (P3403V)",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5.7,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 7.2
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-s80-p3404v",
+      "manufacturer": "Luxfer",
+      "model": "S80 (P3404V)",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 10.6,
+        "working_pressure_bar": 217,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 13.7
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luxfer-s80-p3405v",
+      "manufacturer": "Luxfer",
+      "model": "S80 (P3405V)",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 10.6,
+        "working_pressure_bar": 217,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 13.7
+      },
+      "links": {
+        "product": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+        "support": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.luxfercylinders.com/product/l6x-aluminium-cylinder/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.luxfercylinders.com/support-item/luxfer-l6x-aluminum-scuba-cylinders-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

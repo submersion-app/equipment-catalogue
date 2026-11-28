@@ -261,6 +261,86 @@
       ]
     },
     {
+      "id": "garmin-descent-t1",
+      "manufacturer": "Garmin",
+      "model": "Descent T1",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.garmin.com/en-US/p/627951/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-46177B6F-52F5-4DA5-B0C5-84CE303DDB49/EN-US/GUID-CED80D06-6F4D-4B4B-B125-10716168A7ED-homepage.html",
+        "support": "https://support.garmin.com/en-US/?partNumber=010-12811-00&tab=topics"
+      },
+      "sources": [
+        {
+          "url": "https://www.garmin.com/en-US/p/627951/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-46177B6F-52F5-4DA5-B0C5-84CE303DDB49/EN-US/GUID-CED80D06-6F4D-4B4B-B125-10716168A7ED-homepage.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/en-US/?partNumber=010-12811-00&tab=topics",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-t2",
+      "manufacturer": "Garmin",
+      "model": "Descent T2",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.garmin.com/en-US/p/1071269/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-55C588E7-3BD7-436C-B442-84E4388D43E2/EN-US/GUID-F8C52EE5-39E9-4746-BA57-540BA2B78828-homepage.html",
+        "support": "https://support.garmin.com/en-US/?partNumber=010-13308-00&tab=topics"
+      },
+      "sources": [
+        {
+          "url": "https://www.garmin.com/en-US/p/1071269/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-55C588E7-3BD7-436C-B442-84E4388D43E2/EN-US/GUID-F8C52EE5-39E9-4746-BA57-540BA2B78828-homepage.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/en-US/?partNumber=010-13308-00&tab=topics",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "garmin-descent-x30",
       "manufacturer": "Garmin",
       "model": "Descent X30",

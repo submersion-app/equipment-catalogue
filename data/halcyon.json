@@ -1,6 +1,34 @@
 {
   "records": [
     {
+      "id": "halcyon-3-3-closed-circuit-dam",
+      "manufacturer": "Halcyon",
+      "model": "3.3' Closed-Circuit DAM",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-3-3-closed-circuit-dam-3kg-6lb-lift"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-3-3-closed-circuit-dam-3kg-6lb-lift",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-aluminum-backplate",
       "manufacturer": "Halcyon",
       "model": "Aluminum Backplate",
@@ -76,6 +104,34 @@
       ]
     },
     {
+      "id": "halcyon-big-closed-circuit-dam",
+      "manufacturer": "Halcyon",
+      "model": "Big Closed-Circuit DAM",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.4
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-big-closed-circuit-dam-18kg-40lb-lift"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-big-closed-circuit-dam-18kg-40lb-lift",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-carbon-fiber-backplate-with-cinch",
       "manufacturer": "Halcyon",
       "model": "Carbon Fiber Backplate with Cinch",
@@ -137,6 +193,58 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-defender-pro-reel",
+      "manufacturer": "Halcyon",
+      "model": "Defender Pro Reel",
+      "equipmentType": "reel",
+      "attributes": {
+        "line_length_m": 60.96
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-defender-pro-reel"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-defender-pro-reel",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-defender-safety-spool",
+      "manufacturer": "Halcyon",
+      "model": "Defender Safety Spool",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool"
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-defender-safety-spool"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-defender-safety-spool",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "links.product"
           ]
         }
       ]
@@ -701,6 +809,28 @@
       ]
     },
     {
+      "id": "halcyon-pathfinder-primary-reel",
+      "manufacturer": "Halcyon",
+      "model": "Pathfinder Primary Reel",
+      "equipmentType": "reel",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-pathfinder-primary-reel"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-pathfinder-primary-reel",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-phaser",
       "manufacturer": "Halcyon",
       "model": "Phaser",
@@ -885,6 +1015,62 @@
             "model",
             "equipmentType",
             "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-super-big-closed-circuit-dam",
+      "manufacturer": "Halcyon",
+      "model": "Super Big Closed-Circuit DAM",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.8
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-super-big-closed-circuit-dam-23-kg-52-lb-lift"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-super-big-closed-circuit-dam-23-kg-52-lb-lift",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-super-slim-dam",
+      "manufacturer": "Halcyon",
+      "model": "Super Slim DAM",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.8
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-super-slim-dam"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-super-slim-dam",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
             "links.product"
           ]
         }
