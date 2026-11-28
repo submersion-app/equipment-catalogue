@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "tecdiving-divecomputer-eu",
+      "manufacturer": "Tecdiving",
+      "model": "DiveComputer.eu",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    }
+  ]
+}

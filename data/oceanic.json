@@ -1,0 +1,600 @@
+{
+  "records": [
+    {
+      "id": "oceanic-atom-1-0",
+      "manufacturer": "Oceanic",
+      "model": "Atom 1.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-atom-2-0",
+      "manufacturer": "Oceanic",
+      "model": "Atom 2.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-atom-3-0",
+      "manufacturer": "Oceanic",
+      "model": "Atom 3.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-atom-3-1",
+      "manufacturer": "Oceanic",
+      "model": "Atom 3.1",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-datamask",
+      "manufacturer": "Oceanic",
+      "model": "Datamask",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-f10",
+      "manufacturer": "Oceanic",
+      "model": "F10",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-f11",
+      "manufacturer": "Oceanic",
+      "model": "F11",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-geo",
+      "manufacturer": "Oceanic",
+      "model": "Geo",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-geo-2-0",
+      "manufacturer": "Oceanic",
+      "model": "Geo 2.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-geo-4-0",
+      "manufacturer": "Oceanic",
+      "model": "Geo 4.0",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-geo-air",
+      "manufacturer": "Oceanic",
+      "model": "Geo Air",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-oc1",
+      "manufacturer": "Oceanic",
+      "model": "OC1",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-oci",
+      "manufacturer": "Oceanic",
+      "model": "OCi",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-ocs",
+      "manufacturer": "Oceanic",
+      "model": "OCS",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pro-plus-2",
+      "manufacturer": "Oceanic",
+      "model": "Pro Plus 2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pro-plus-2-1",
+      "manufacturer": "Oceanic",
+      "model": "Pro Plus 2.1",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pro-plus-3",
+      "manufacturer": "Oceanic",
+      "model": "Pro Plus 3",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pro-plus-4",
+      "manufacturer": "Oceanic",
+      "model": "Pro Plus 4",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pro-plus-x",
+      "manufacturer": "Oceanic",
+      "model": "Pro Plus X",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-1-0",
+      "manufacturer": "Oceanic",
+      "model": "Veo 1.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-180",
+      "manufacturer": "Oceanic",
+      "model": "Veo 180",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-2-0",
+      "manufacturer": "Oceanic",
+      "model": "Veo 2.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-200",
+      "manufacturer": "Oceanic",
+      "model": "Veo 200",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-250",
+      "manufacturer": "Oceanic",
+      "model": "Veo 250",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-3-0",
+      "manufacturer": "Oceanic",
+      "model": "Veo 3.0",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-veo-4-0",
+      "manufacturer": "Oceanic",
+      "model": "Veo 4.0",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-versa-pro",
+      "manufacturer": "Oceanic",
+      "model": "Versa Pro",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vt-4-1",
+      "manufacturer": "Oceanic",
+      "model": "VT 4.1",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vt-pro",
+      "manufacturer": "Oceanic",
+      "model": "VT Pro",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vt3",
+      "manufacturer": "Oceanic",
+      "model": "VT3",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vt4",
+      "manufacturer": "Oceanic",
+      "model": "VT4",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vtx",
+      "manufacturer": "Oceanic",
+      "model": "VTX",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    }
+  ]
+}

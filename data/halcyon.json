@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "halcyon-symbios-handset",
+      "manufacturer": "Halcyon",
+      "model": "Symbios Handset",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-symbios-hud",
+      "manufacturer": "Halcyon",
+      "model": "Symbios HUD",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

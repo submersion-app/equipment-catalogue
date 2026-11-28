@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "id": "mclean-extreme",
+      "manufacturer": "McLean",
+      "model": "Extreme",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "records": [
+    {
+      "id": "dive-system-idive-dan",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive DAN",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-deep",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Deep",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-easy",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Easy",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-free",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Free",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-pro",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Pro",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-reb",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Reb",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-stealth",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Stealth",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-tech",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive Tech",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-idive-x3m",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "iDive X3M",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-system-orca",
+      "manufacturer": "Dive System",
+      "manufacturerAliases": [
+        "DiveSystem"
+      ],
+      "model": "Orca",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# Instructions for AI agents working in this repository
+
+## Attribution
+
+No output written to this repository or to GitHub may mention the AI tool,
+its maker or its model in any form: no co-author or other trailers naming
+them, no "generated with" lines, no session links, in commits, PR titles and
+bodies, issues, comments, review replies or release notes. Write the
+substantive summary only.
+
+## Writing style
+
+Never use an em-dash or an en-dash as punctuation, in any file, commit or
+comment. Rewrite the sentence with commas, a colon, a semicolon or two
+sentences.
+
+## Data
+
+- A record's `id` never changes and is never reused once published: the
+  app stores it on every item linked to the record.
+- Every fact is read on a page for this change, and that page is a source
+  naming the fields it gives. Never guess a value.
+- The maker's own page comes first. A field two sources give is given by
+  the manufacturer. A page whose terms forbid reuse is never used.
+- Values are restated facts, never copied prose.
+- Attribute keys and choices come from `schema/attribute-keys.json`, which is
+  copied from the app; a new key is an app change first.
+- `python3.14 -m ecat.seed_libdc` refreshes only what libdivecomputer gives;
+  it never touches a field another source covers.
+- An entry that fails `python3.14 -m ecat.validate` is fixed or dropped,
+  never forced.
+
+## Working
+
+- Python 3.14, standard library only.
+- Run `python3.14 tests/run_tests.py`, `python3.14 -m ecat.validate` and
+  `python3.14 -m ecat.no_dashes` before committing.
+- Stage explicit paths. Commit only when asked.
