@@ -1,0 +1,282 @@
+{
+  "records": [
+    {
+      "id": "kiss-rebreathers-kiss-classic",
+      "manufacturer": "KISS Rebreathers",
+      "model": "KISS Classic",
+      "aliases": [
+        "Classic Explorer",
+        "KISS Classic Explorer"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "mount_configuration": "back",
+        "scrubber_type": "axial",
+        "scrubber_duration_h": 2.6167,
+        "o2_cell_count": 3
+      },
+      "links": {
+        "product": "https://www.kissrebreathers.com/catalog/KISS-Classic-p207591926",
+        "manual": "https://www.kissrebreathers.com/_files/ugd/813ebd_4a38cf07649e43cab739b5fb2d4ebca2.pdf",
+        "support": "https://www.kissrebreathers.com/library"
+      },
+      "sources": [
+        {
+          "url": "https://www.kissrebreathers.com/catalog/KISS-Classic-p207591926",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.mount_configuration",
+            "attributes.scrubber_type",
+            "attributes.scrubber_duration_h",
+            "attributes.o2_cell_count",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/_files/ugd/813ebd_4a38cf07649e43cab739b5fb2d4ebca2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/library",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiss-rebreathers-kiss-gem",
+      "manufacturer": "KISS Rebreathers",
+      "model": "KISS GEM",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "scr_pascr",
+        "scrubber_type": "axial",
+        "o2_cell_count": 1,
+        "dry_weight_kg": 5.9
+      },
+      "links": {
+        "product": "https://www.kissrebreathers.com/catalog/KISS-GEM-p207883689",
+        "manual": "https://www.kissrebreathers.com/_files/ugd/813ebd_fbd896d2a5a344e8b14d8b1fff4b260a.pdf",
+        "support": "https://www.kissrebreathers.com/library"
+      },
+      "sources": [
+        {
+          "url": "https://www.kissrebreathers.com/catalog/KISS-GEM-p207883689",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/_files/ugd/813ebd_fbd896d2a5a344e8b14d8b1fff4b260a.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/library",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiss-rebreathers-kiss-sidekick",
+      "manufacturer": "KISS Rebreathers",
+      "model": "KISS Sidekick",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "sidemount",
+        "o2_cell_count": 3,
+        "dry_weight_kg": 7.7
+      },
+      "links": {
+        "product": "https://www.kissrebreathers.com/catalog/KISS-Sideckick-p207600777",
+        "manual": "https://www.kissrebreathers.com/_files/ugd/813ebd_094d84ac83ed48199704e0d7aff13fe8.pdf",
+        "support": "https://www.kissrebreathers.com/library"
+      },
+      "sources": [
+        {
+          "url": "https://www.kissrebreathers.com/catalog/KISS-Sideckick-p207600777",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "attributes.o2_cell_count",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/_files/ugd/813ebd_094d84ac83ed48199704e0d7aff13fe8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/library",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiss-rebreathers-kiss-sidewinder",
+      "manufacturer": "KISS Rebreathers",
+      "model": "KISS Sidewinder",
+      "aliases": [
+        "KISS Spirit Sidewinder",
+        "Spirit Sidewinder"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "mount_configuration": "sidemount",
+        "scrubber_type": "axial",
+        "o2_cell_count": 3,
+        "depth_rating_m": 91
+      },
+      "links": {
+        "product": "https://www.kissrebreathers.com/catalog/KISS-Sidewinder-p207591749",
+        "manual": "https://www.kissrebreathers.com/_files/ugd/813ebd_201f8e67b65d4ed59bc9d910ecf28a0b.pdf",
+        "support": "https://www.kissrebreathers.com/library"
+      },
+      "sources": [
+        {
+          "url": "https://www.kissrebreathers.com/_files/ugd/813ebd_201f8e67b65d4ed59bc9d910ecf28a0b.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.unit_type",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.mount_configuration"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/catalog/KISS-Sidewinder-p207591749",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/library",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiss-rebreathers-kiss-spirit",
+      "manufacturer": "KISS Rebreathers",
+      "model": "KISS Spirit",
+      "aliases": [
+        "KISS Orca Spirit",
+        "Orca Spirit"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "mccr",
+        "mount_configuration": "back",
+        "scrubber_type": "axial",
+        "o2_cell_count": 3
+      },
+      "links": {
+        "product": "https://www.kissrebreathers.com/catalog/KISS-Spirit-p155923709",
+        "manual": "https://www.kissrebreathers.com/_files/ugd/813ebd_201f8e67b65d4ed59bc9d910ecf28a0b.pdf",
+        "support": "https://www.kissrebreathers.com/library"
+      },
+      "sources": [
+        {
+          "url": "https://www.kissrebreathers.com/_files/ugd/813ebd_201f8e67b65d4ed59bc9d910ecf28a0b.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.unit_type",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/rebreathers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.mount_configuration"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/catalog/KISS-Spirit-p155923709",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.kissrebreathers.com/library",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

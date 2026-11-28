@@ -992,6 +992,58 @@
       ]
     },
     {
+      "id": "hollis-prism-2",
+      "manufacturer": "Hollis",
+      "model": "Prism 2",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "scrubber_type": "radial",
+        "scrubber_duration_h": 3.1667,
+        "o2_cell_count": 3,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.hollisrebreathers.com/product/prism-2/",
+        "manual": "https://www.hollisrebreathers.com/wp-content/uploads/2020/01/Prism2%20Manual_English_Jan2020.pdf",
+        "support": "https://www.hollisrebreathers.com/support/manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollisrebreathers.com/product/prism-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.hollisrebreathers.com/wp-content/uploads/2020/01/Prism2%20Manual_English_Jan2020.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_duration_h",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.hollisrebreathers.com/support/manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-sms-katana-2-dual",
       "manufacturer": "Hollis",
       "model": "SMS Katana 2 Dual",

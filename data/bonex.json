@@ -1,0 +1,208 @@
+{
+  "records": [
+    {
+      "id": "bonex-discovery-rs",
+      "manufacturer": "Bonex",
+      "model": "Discovery RS",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dry_weight_kg": 25,
+        "burn_time_h": 3.5,
+        "speed_mps": 1.416667,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/discovery_rs_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/discovery_rs_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonex-ecos",
+      "manufacturer": "Bonex",
+      "model": "Ecos",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dry_weight_kg": 15,
+        "depth_rating_m": 120,
+        "burn_time_h": 1.833333,
+        "speed_mps": 1.0,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/ecos_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/ecos_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonex-ecos-s",
+      "manufacturer": "Bonex",
+      "model": "Ecos S",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dry_weight_kg": 15,
+        "depth_rating_m": 200,
+        "burn_time_h": 1.5,
+        "speed_mps": 1.166667,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/ecosS_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/ecosS_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonex-ecos-plus",
+      "manufacturer": "Bonex",
+      "model": "Ecos+",
+      "aliases": [
+        "Ecos +",
+        "Ecos Plus"
+      ],
+      "equipmentType": "dpv",
+      "attributes": {
+        "dry_weight_kg": 15,
+        "depth_rating_m": 200,
+        "burn_time_h": 1.666667,
+        "speed_mps": 1.116667,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/ecos+_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/ecos+_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonex-infinity-rs",
+      "manufacturer": "Bonex",
+      "model": "Infinity RS",
+      "equipmentType": "dpv",
+      "attributes": {
+        "depth_rating_m": 150,
+        "burn_time_h": 6.0,
+        "speed_mps": 1.5,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/infinity_rs_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/infinity_rs_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonex-reference-rs",
+      "manufacturer": "Bonex",
+      "model": "Reference RS",
+      "equipmentType": "dpv",
+      "attributes": {
+        "dry_weight_kg": 19,
+        "depth_rating_m": 200,
+        "burn_time_h": 1.75,
+        "speed_mps": 1.416667,
+        "battery_type": "lithium_ion"
+      },
+      "links": {
+        "product": "https://www.bonex-systeme.de/static/reference_rs_e.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.bonex-systeme.de/static/reference_rs_e.php",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "attributes.burn_time_h",
+            "attributes.speed_mps",
+            "attributes.battery_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

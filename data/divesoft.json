@@ -76,6 +76,240 @@
           ]
         }
       ]
+    },
+    {
+      "id": "divesoft-liberty-backmount",
+      "manufacturer": "Divesoft",
+      "model": "Liberty Backmount",
+      "aliases": [
+        "CCR Liberty",
+        "CCR Liberty Backmount"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "scrubber_type": "radial",
+        "scrubber_duration_h": 2.8,
+        "o2_cell_count": 4,
+        "diluent_cylinder_l": 3,
+        "o2_cylinder_l": 3,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-bmcl-fmcl",
+        "manual": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+        "support": "https://www.divesoft.com/en/downloads"
+      },
+      "sources": [
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-bmcl-fmcl",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual/ccr-liberty-manual-01",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.scrubber_duration_h",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/downloads",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divesoft-liberty-heavy",
+      "manufacturer": "Divesoft",
+      "model": "Liberty Heavy",
+      "aliases": [
+        "CCR Liberty Heavy"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "o2_cell_count": 4
+      },
+      "links": {
+        "product": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-heavy",
+        "support": "https://www.divesoft.com/en/downloads"
+      },
+      "sources": [
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-heavy",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual/ccr-liberty-manual-01",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/downloads",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divesoft-liberty-light",
+      "manufacturer": "Divesoft",
+      "model": "Liberty Light",
+      "aliases": [
+        "CCR Liberty Light"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "o2_cell_count": 4,
+        "dry_weight_kg": 16
+      },
+      "links": {
+        "product": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-light",
+        "manual": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+        "support": "https://www.divesoft.com/en/downloads"
+      },
+      "sources": [
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual/ccr-liberty-manual-01",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/downloads",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divesoft-liberty-sidemount",
+      "manufacturer": "Divesoft",
+      "model": "Liberty Sidemount",
+      "aliases": [
+        "CCR Liberty Sidemount"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "sidemount",
+        "o2_cell_count": 4,
+        "diluent_cylinder_l": 2,
+        "o2_cylinder_l": 2,
+        "dry_weight_kg": 19
+      },
+      "links": {
+        "product": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-sidemount",
+        "manual": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+        "support": "https://www.divesoft.com/en/downloads"
+      },
+      "sources": [
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty/ccr-liberty-sidemount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount_configuration",
+            "attributes.diluent_cylinder_l",
+            "attributes.o2_cylinder_l",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual/ccr-liberty-manual-01",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/downloads",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
     }
   ]
 }

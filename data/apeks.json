@@ -512,6 +512,32 @@
       ]
     },
     {
+      "id": "apeks-dsmb-1-4m",
+      "manufacturer": "Apeks",
+      "model": "DSMB 1.4M",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/dsmb-surface-marker-buoy-1-4m-725006"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/dsmb-surface-marker-buoy-1-4m-725006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-dst-1st-stage",
       "manufacturer": "Apeks",
       "model": "DST 1st Stage",
@@ -999,6 +1025,198 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-ascend-60m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Ascend 60M",
+      "equipmentType": "reel",
+      "attributes": {
+        "line_length_m": 60
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-ascend-dive-reel-60m-725040"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-ascend-dive-reel-60m-725040",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-guide-120m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Guide 120M",
+      "equipmentType": "reel",
+      "attributes": {
+        "line_length_m": 120
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-guide-dive-reel-120m-725041"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-guide-dive-reel-120m-725041",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-halo-30m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Halo 30M",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool",
+        "line_length_m": 30
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-halo-spool-kit-30m-725039"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-halo-spool-kit-30m-725039",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-spool-15m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Spool 15M",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool",
+        "line_length_m": 15
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-15m-725037"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-15m-725037",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-spool-30m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Spool 30M",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool",
+        "line_length_m": 30
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-30m-725050"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-30m-725050",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-spool-45m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Spool 45M",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool",
+        "line_length_m": 45
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-45m-725051"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-45m-725051",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-lifeline-spool-60m",
+      "manufacturer": "Apeks",
+      "model": "Lifeline Spool 60M",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool",
+        "line_length_m": 60
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-60m-725052"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/lifeline-spool-spool-kit-60m-725052",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "attributes.line_length_m",
+            "links.product"
           ]
         }
       ]

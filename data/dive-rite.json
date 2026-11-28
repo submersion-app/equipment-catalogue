@@ -96,6 +96,28 @@
       ]
     },
     {
+      "id": "dive-rite-azimuth-reel",
+      "manufacturer": "Dive Rite",
+      "model": "Azimuth Reel",
+      "equipmentType": "reel",
+      "links": {
+        "product": "https://diverite.com/products/reels/azimuth-reels/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/reels/azimuth-reels/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-basic-harness",
       "manufacturer": "Dive Rite",
       "model": "Basic Harness",
@@ -183,6 +205,36 @@
             "equipmentType",
             "attributes.lumens",
             "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-closed-bottom-smb",
+      "manufacturer": "Dive Rite",
+      "model": "Closed Bottom SMB",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.49225,
+        "dry_weight_kg": 0.2267962
+      },
+      "links": {
+        "product": "https://diverite.com/products/accessories/closed-bottom-smb/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/accessories/closed-bottom-smb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
             "attributes.dry_weight_kg",
             "links.product"
           ]
@@ -398,6 +450,58 @@
             "attributes.buoyancy_kg",
             "attributes.dry_weight_kg",
             "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-explorer-reel",
+      "manufacturer": "Dive Rite",
+      "model": "Explorer Reel",
+      "equipmentType": "reel",
+      "attributes": {
+        "dry_weight_kg": 0.952544
+      },
+      "links": {
+        "product": "https://diverite.com/products/reels/explorer-reel/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/reels/explorer-reel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-finger-spool",
+      "manufacturer": "Dive Rite",
+      "model": "Finger Spool",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool"
+      },
+      "links": {
+        "product": "https://diverite.com/products/reels/finger-spools/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/reels/finger-spools/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "links.product"
           ]
         }
       ]
@@ -974,6 +1078,36 @@
       ]
     },
     {
+      "id": "dive-rite-open-bottom-smb",
+      "manufacturer": "Dive Rite",
+      "model": "Open Bottom SMB",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "open",
+        "length_m": 1.4605,
+        "dry_weight_kg": 0.3231846
+      },
+      "links": {
+        "product": "https://diverite.com/products/accessories/open-bottom-smb/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/accessories/open-bottom-smb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-rec-xt-wing",
       "manufacturer": "Dive Rite",
       "model": "Rec XT Wing",
@@ -997,6 +1131,28 @@
         },
         {
           "url": "https://diverite.com/products/wings/rec-xt-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-see-me-tube",
+      "manufacturer": "Dive Rite",
+      "model": "See Me Tube",
+      "equipmentType": "smb",
+      "links": {
+        "product": "https://diverite.com/products/accessories/see-me-tube/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/accessories/see-me-tube/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1067,6 +1223,28 @@
         },
         {
           "url": "https://diverite.com/products/backplates-harnesses/short-stainless-steel-lite-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-slide-lock-2-reel",
+      "manufacturer": "Dive Rite",
+      "model": "Slide Lock 2 Reel",
+      "equipmentType": "reel",
+      "links": {
+        "product": "https://diverite.com/products/reels/slide-lock-2-reels/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/reels/slide-lock-2-reels/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [

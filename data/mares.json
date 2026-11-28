@@ -574,6 +574,80 @@
       ]
     },
     {
+      "id": "mares-cave-finger-ss316-coated-spool",
+      "manufacturer": "Mares",
+      "model": "Cave/Finger SS316 Coated Spool",
+      "equipmentType": "reel",
+      "attributes": {
+        "reel_type": "spool"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/cave-finger-ss316-coated-spool-4"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/cave-finger-ss316-coated-spool-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.reel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-compact",
+      "manufacturer": "Mares",
+      "model": "Compact",
+      "equipmentType": "smb",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/compact"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/compact",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-compact-reel",
+      "manufacturer": "Mares",
+      "model": "Compact Reel",
+      "equipmentType": "reel",
+      "attributes": {
+        "line_length_m": 30
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/compact-reel"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/compact-reel",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-compass-module",
       "manufacturer": "Mares",
       "model": "Compass Module",
@@ -631,6 +705,56 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-diver-alert-marker-buoy",
+      "manufacturer": "Mares",
+      "model": "Diver Alert Marker Buoy",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.8
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/diver-s-alert-marker"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/diver-s-alert-marker",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-diver-marker-buoy-all-in-one",
+      "manufacturer": "Mares",
+      "model": "Diver Marker Buoy - All In One",
+      "equipmentType": "smb",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/diver-marker-buoy-all-in-one"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/diver-marker-buoy-all-in-one",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
@@ -1166,6 +1290,68 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/manual-journey-15x-journey-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-led-tank-module",
+      "manufacturer": "Mares",
+      "model": "LED Tank Module",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/led-tank-module-1",
+        "manual": "https://cdn-mdb.head.com/PDM/download/605435-rdwdjf5300gco4gs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/led-tank-module-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/605435-rdwdjf5300gco4gs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-led-tank-module-2-0",
+      "manufacturer": "Mares",
+      "model": "LED Tank Module 2.0",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/led-tank-module-2-0-414322",
+        "manual": "https://cdn-mdb.head.com/PDM/download/605435-rdwdjf5300gco4gs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/led-tank-module-2-0-414322",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/605435-rdwdjf5300gco4gs",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -2493,6 +2679,28 @@
       ]
     },
     {
+      "id": "mares-reel",
+      "manufacturer": "Mares",
+      "model": "Reel",
+      "equipmentType": "reel",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/reel-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/reel-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-rover-15x",
       "manufacturer": "Mares",
       "model": "Rover 15X",
@@ -2735,6 +2943,97 @@
       ]
     },
     {
+      "id": "mares-smb-emergency",
+      "manufacturer": "Mares",
+      "model": "SMB Emergency",
+      "aliases": [
+        "SMB Emergency Yellow"
+      ],
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.8
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/smb-emergency"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/smb-emergency",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-smb-regular",
+      "manufacturer": "Mares",
+      "model": "SMB Regular",
+      "aliases": [
+        "SMB Regular Orange"
+      ],
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.8
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/smb-regular"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/smb-regular",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-smb-training",
+      "manufacturer": "Mares",
+      "model": "SMB Training",
+      "aliases": [
+        "SMB Training Orange"
+      ],
+      "equipmentType": "smb",
+      "attributes": {
+        "length_m": 1.0
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/smb-training-orange"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/smb-training-orange",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-spg52",
       "manufacturer": "Mares",
       "model": "SPG52",
@@ -2776,6 +3075,50 @@
           "checked": "2026-11-28",
           "fields": [
             "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-standard-inflatable",
+      "manufacturer": "Mares",
+      "model": "Standard Inflatable",
+      "equipmentType": "smb",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/standard-inflatable"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/standard-inflatable",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-standard-marker",
+      "manufacturer": "Mares",
+      "model": "Standard Marker",
+      "equipmentType": "smb",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/standard-marker"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/standard-marker",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]

@@ -1,0 +1,151 @@
+{
+  "records": [
+    {
+      "id": "revo-revo-iii-micro-ft",
+      "manufacturer": "rEvo",
+      "model": "rEvo III Micro FT",
+      "aliases": [
+        "rEvo III Micro"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/micro-ft/",
+        "manual": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+        "support": "https://www.revo-rebreathers.com/revo-downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.mount_configuration",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/micro-ft/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/revo-downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revo-revo-iii-mini",
+      "manufacturer": "rEvo",
+      "model": "rEvo III Mini",
+      "aliases": [
+        "rEvo III mini F"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/mini/",
+        "manual": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+        "support": "https://www.revo-rebreathers.com/revo-downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.mount_configuration",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/mini/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/revo-downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revo-revo-iii-standard",
+      "manufacturer": "rEvo",
+      "model": "rEvo III Standard",
+      "aliases": [
+        "rEvo III standard F"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "mount_configuration": "back",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/standard/",
+        "manual": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+        "support": "https://www.revo-rebreathers.com/revo-downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://www.revo-rebreathers.com/wp-content/uploads/2016/02/Manual_rEvo_III_CE_2014_v05_ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.mount_configuration",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/products/revo-iii-closed-circuit-rebreather/standard/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.revo-rebreathers.com/revo-downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

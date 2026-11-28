@@ -679,6 +679,75 @@
       ]
     },
     {
+      "id": "poseidon-se7en",
+      "manufacturer": "Poseidon",
+      "model": "SE7EN",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "eccr",
+        "o2_cell_count": 2,
+        "scrubber_duration_h": 3
+      },
+      "links": {
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/SE7EN_User_Manual_1.3_English.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/SE7EN_User_Manual_1.3_English.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.o2_cell_count",
+            "attributes.scrubber_duration_h",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-se7en-plus",
+      "manufacturer": "Poseidon",
+      "model": "SE7EN+",
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "eccr",
+        "o2_cell_count": 2,
+        "scrubber_duration_h": 2.1667
+      },
+      "links": {
+        "product": "https://www.poseidon.com/rebreathers",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=908614"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=908614",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.unit_type",
+            "attributes.o2_cell_count",
+            "attributes.scrubber_duration_h",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/rebreathers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "poseidon-xstream-cyklon",
       "manufacturer": "Poseidon",
       "model": "Xstream Cyklon",

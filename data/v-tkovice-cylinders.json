@@ -1,0 +1,504 @@
+{
+  "records": [
+    {
+      "id": "v-tkovice-cylinders-1-8l-232bar-82mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "1.8L 232bar ⌀82mm",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.8,
+        "working_pressure_bar": 232,
+        "tank_material": "steel",
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.vitkovicecylinders.cz/en/products-and-services/diving-cylinders"
+      },
+      "sources": [
+        {
+          "url": "https://www.vitkovicecylinders.cz/en/products-and-services/diving-cylinders",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-12l-230bar-204mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "12L 230bar ⌀204mm",
+      "aliases": [
+        "12L potápěčská lahev 230bar ⌀204mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 12,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/potapeci12l-204mm230bar/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/potapeci12l-204mm230bar/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-15l-230bar-204mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "15L 230bar ⌀204mm",
+      "aliases": [
+        "15L potápěčská lahev 230bar ⌀204mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 15,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/potapeci15l-204mm230bar/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/potapeci15l-204mm230bar/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.vitkovicecylinders.cz/en/products-and-services/diving-cylinders",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tank_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-1l-200bar-83mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "1L 200bar ⌀83mm",
+      "aliases": [
+        "1L potápěčská lahev 200bar ⌀83mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1,
+        "working_pressure_bar": 200,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/1l-potapecska-lahev-200bar--83mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/1l-potapecska-lahev-200bar--83mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-2l-230bar-100mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "2L 230bar ⌀100mm",
+      "aliases": [
+        "2L potápěčská lahev 230bar ⌀100mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/2l-potapecska-lahev-230bar--100mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/2l-potapecska-lahev-230bar--100mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-2l-232bar-114-3mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "2L 232bar ⌀114.3mm",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2,
+        "working_pressure_bar": 232,
+        "tank_material": "steel",
+        "dry_weight_kg": 3.7
+      },
+      "links": {
+        "product": "https://www.vitkovicecylinders.cz/en/products-and-services/diving-cylinders"
+      },
+      "sources": [
+        {
+          "url": "https://www.vitkovicecylinders.cz/en/products-and-services/diving-cylinders",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-2l-300bar-100mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "2L 300bar ⌀100mm",
+      "aliases": [
+        "2L potápěčská lahev 300bar ⌀100mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/2l-potapecska-lahev-300bar--100mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/2l-potapecska-lahev-300bar--100mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-3l-230bar-100mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "3L 230bar ⌀100mm",
+      "aliases": [
+        "3L potápěčská lahev 230bar ⌀100mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 3,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/3l-potapecska-lahev-230bar--100mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/3l-potapecska-lahev-230bar--100mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-3l-300bar-100mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "3L 300bar ⌀100mm",
+      "aliases": [
+        "3L potápěčská lahev 300bar ⌀100mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 3,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/3l-potapecska-lahev-300bar--100mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/3l-potapecska-lahev-300bar--100mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-5l-230bar-140mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "5L 230bar ⌀140mm",
+      "aliases": [
+        "5L potápěčská lahev 230bar ⌀140mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/5l-potapecska-lahev-230bar--140mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/5l-potapecska-lahev-230bar--140mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-5l-300bar-141mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "5L 300bar ⌀141mm",
+      "aliases": [
+        "5L potápěčská lahev 300bar ⌀141mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/5-l-potapecska-lahev-300bar--141mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/5-l-potapecska-lahev-300bar--141mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-6l-300bar-141mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "6L 300bar ⌀141mm",
+      "aliases": [
+        "6L potápěčská lahev 300bar ⌀141mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 6,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/6-l-potapecska-lahev-300bar--141mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/6-l-potapecska-lahev-300bar--141mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-7l-230bar-140mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "7L 230bar ⌀140mm",
+      "aliases": [
+        "7L potápěčská lahev 230bar ⌀140mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7,
+        "working_pressure_bar": 230,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/7-l-potapecska-lahev-230bar--140mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/7-l-potapecska-lahev-230bar--140mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-7l-300bar-141mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "7L 300bar ⌀141mm",
+      "aliases": [
+        "7L potápěčská lahev 300bar ⌀141mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/7-l-potapecska-lahev-300bar--141mm-vitkovice-diving/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/7-l-potapecska-lahev-300bar--141mm-vitkovice-diving/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-tkovice-cylinders-8l-300bar-141mm",
+      "manufacturer": "Vítkovice Cylinders",
+      "model": "8L 300bar ⌀141mm",
+      "aliases": [
+        "8L potápěčská lahev 300bar ⌀141mm VITKOVICE DIVING"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 8,
+        "working_pressure_bar": 300,
+        "tank_material": "steel"
+      },
+      "links": {
+        "product": "https://www.cylinders-eshop.cz/8-l-potapecska-lahev-300bar--141mm-vitkovice-diving-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.cylinders-eshop.cz/8-l-potapecska-lahev-300bar--141mm-vitkovice-diving-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

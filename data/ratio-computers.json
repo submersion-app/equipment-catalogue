@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "id": "ratio-computers-color-coded-wireless-transmitter",
+      "manufacturer": "Ratio Computers",
+      "model": "Color Coded Wireless Transmitter",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/accessories-spare-parts-for-idive-and-ix3m/9-color-coded-wireless-transmitter-0762307939093.html",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_User_Manual_CC_Transmitter_2.1.pdf",
+        "support": "https://www.ratio-computers.com/en/faqs/ratio-computers-faqs-wireless-transmitter.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.ratio-computers.com/us/en/accessories-spare-parts-for-idive-and-ix3m/9-color-coded-wireless-transmitter-0762307939093.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_User_Manual_CC_Transmitter_2.1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/en/faqs/ratio-computers-faqs-wireless-transmitter.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -568,6 +568,97 @@
       ]
     },
     {
+      "id": "shearwater-swift",
+      "manufacturer": "Shearwater",
+      "model": "Swift",
+      "aliases": [
+        "Swift Transmitter"
+      ],
+      "equipmentType": "transmitter",
+      "attributes": {
+        "dry_weight_kg": 0.135
+      },
+      "links": {
+        "product": "https://shearwater.com/products/swift-transmitter",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Swift-Operating-Instructions-Rev_G.pdf?v=1710188188",
+        "support": "https://shearwater.com/pages/swift-support"
+      },
+      "sources": [
+        {
+          "url": "https://shearwater.com/products/swift-transmitter",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Swift-Operating-Instructions-Rev_G.pdf?v=1710188188",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/swift-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shearwater-swift-gps",
+      "manufacturer": "Shearwater",
+      "model": "Swift GPS",
+      "equipmentType": "transmitter",
+      "attributes": {
+        "dry_weight_kg": 0.135
+      },
+      "links": {
+        "product": "https://shearwater.com/products/swift-gps",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Swift_GPS_Operating_Instructions_English_RevA.pdf?v=1761177822",
+        "support": "https://shearwater.com/pages/swift-gps-support"
+      },
+      "sources": [
+        {
+          "url": "https://shearwater.com/products/swift-gps",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Swift_GPS_Operating_Instructions_English_RevA.pdf?v=1761177822",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/swift-gps-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "shearwater-teric",
       "manufacturer": "Shearwater",
       "model": "Teric",
