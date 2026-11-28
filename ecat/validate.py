@@ -14,7 +14,8 @@ offered to a diver traces to a page, and a manufacturer's word wins.
 - every field a record gives is named by at least one source, and a field
   two sources give is given by the manufacturer;
 - every attribute is a curated key of the record's type
-  (schema/attribute-keys.json), with a value of that key's kind;
+  (schema/attribute-keys.json), with a value of that key's kind, and port
+  and cell counts are whole numbers;
 - every `firmwareId` exists in the firmware catalogue's latest release,
   when that release can be read.
 """
@@ -37,6 +38,8 @@ FIRMWARE_URL = (
     "firmware-catalogue.json"
 )
 LINK_KINDS = ("product", "manual", "support")
+# Number attributes that count whole things.
+WHOLE_NUMBER_KEYS = {"lp_ports", "hp_ports", "o2_cell_count"}
 _HOST = re.compile(r"^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")
 
 
@@ -142,6 +145,8 @@ def semantic_errors(document: dict, firmware_ids: set[str] | None = None,
                 )
                 continue
             problem = _value_problem(value, spec)
+            if problem is None and attr_key in WHOLE_NUMBER_KEYS and value != int(value):
+                problem = "must be a whole number"
             if problem:
                 errors.append(f"{where}: attribute {attr_key!r} {problem}")
 
