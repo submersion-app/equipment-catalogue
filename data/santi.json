@@ -1,0 +1,784 @@
+{
+  "records": [
+    {
+      "id": "santi-bergen-2-0-top",
+      "manufacturer": "Santi",
+      "model": "Bergen 2.0 Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "merino"
+      },
+      "links": {
+        "product": "https://santidiving.com/product/bergen-2-0-top/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/product/bergen-2-0-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-bergen-2-0-trousers",
+      "manufacturer": "Santi",
+      "model": "Bergen 2.0 Trousers",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "merino"
+      },
+      "links": {
+        "product": "https://santidiving.com/product/bergen-trousers/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/product/bergen-trousers/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-bz200",
+      "manufacturer": "Santi",
+      "model": "BZ200",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/bz200/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/bz200/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-bz420x",
+      "manufacturer": "Santi",
+      "model": "BZ420X",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/bz420x/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/bz420x/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-bz420x-heated",
+      "manufacturer": "Santi",
+      "model": "BZ420X HEATED",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/bz420x-heated/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/bz420x-heated/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-bz420x-ladies-first",
+      "manufacturer": "Santi",
+      "model": "BZ420X Ladies First",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/bz420x-lf/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/bz420x-lf/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-lite",
+      "manufacturer": "Santi",
+      "model": "E.LITE",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-lite/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-lite/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-lite-plus",
+      "manufacturer": "Santi",
+      "model": "E.LITE PLUS",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-lite-plus/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-lite-plus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-lite-plus-ladies-first",
+      "manufacturer": "Santi",
+      "model": "E.LITE PLUS LADIES FIRST",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-lite-plus-ladies-first/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-lite-plus-ladies-first/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-motion-plus",
+      "manufacturer": "Santi",
+      "model": "E.MOTION PLUS",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-motion-plus/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-motion-plus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-motion-plus-ladies-first",
+      "manufacturer": "Santi",
+      "model": "E.MOTION PLUS LADIES FIRST",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-motion-plus-ladies-first/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-motion-plus-ladies-first/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-e-space-se",
+      "manufacturer": "Santi",
+      "model": "E.SPACE SE",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/e-space/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/e-space/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-edge",
+      "manufacturer": "Santi",
+      "model": "EDGE",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/edge/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/edge/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-enduro",
+      "manufacturer": "Santi",
+      "model": "ENDURO",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/enduro/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/enduro/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/drysuit_manual24_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-exclusive-dry-gloves",
+      "manufacturer": "Santi",
+      "model": "Exclusive Dry Gloves",
+      "aliases": [
+        "SANTI EXCLUSIVE DRY GLOVES",
+        "Santi Exclusive Dry Gloves"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/exlusive-dry-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/exlusive-dry-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-flex190",
+      "manufacturer": "Santi",
+      "model": "FLEX190",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/flex190/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/flex190/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-flex190-ladies-first",
+      "manufacturer": "Santi",
+      "model": "FLEX190 LADIES FIRST",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/flex190-ladies-first/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/flex190-ladies-first/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-flex80",
+      "manufacturer": "Santi",
+      "model": "FLEX80",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/flex80/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/flex80/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-flex80-ladies",
+      "manufacturer": "Santi",
+      "model": "FLEX80 LADIES",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/flex80-ladies/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/flex80-ladies/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-heated-gloves-2-0",
+      "manufacturer": "Santi",
+      "model": "HEATED GLOVES 2.0",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/heated-gloves-2-0/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/heated-gloves-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-heated-undersuit-flex-2-0",
+      "manufacturer": "Santi",
+      "model": "HEATED UNDERSUIT FLEX 2.0",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://santidiving.com/products/heated-undersuit-flex-2-0/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/heated-undersuit-flex-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-heating-vest-flex-2-0",
+      "manufacturer": "Santi",
+      "model": "HEATING VEST FLEX 2.0",
+      "aliases": [
+        "Heated Vest Flex 2.0"
+      ],
+      "equipmentType": "vest",
+      "links": {
+        "product": "https://santidiving.com/products/heating-vest-flex-2-0/",
+        "manual": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/heating-vest-flex-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://santidiving.com/wp-content/uploads/2025/01/HS-manual-2023-EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-hood-11",
+      "manufacturer": "Santi",
+      "model": "Hood 11",
+      "aliases": [
+        "HOOD '11",
+        "Santi'11"
+      ],
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://santidiving.com/products/hood-11/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/hood-11/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-hood-3",
+      "manufacturer": "Santi",
+      "model": "Hood 3",
+      "aliases": [
+        "HOOD '3",
+        "Santi'3"
+      ],
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://santidiving.com/products/hood-3/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/hood-3/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-hood-7",
+      "manufacturer": "Santi",
+      "model": "Hood 7",
+      "aliases": [
+        "HOOD '7",
+        "Santi'7"
+      ],
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://santidiving.com/products/hood-7/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/hood-7/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-kango",
+      "manufacturer": "Santi",
+      "model": "KANGO",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/kango-2/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/kango-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santi-winter-polar-lining-for-dry-gloves",
+      "manufacturer": "Santi",
+      "model": "WINTER POLAR LINING FOR DRY GLOVES",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://santidiving.com/products/witer-polar-lining-for-dry-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://santidiving.com/products/witer-polar-lining-for-dry-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1617 @@
+{
+  "records": [
+    {
+      "id": "waterproof-3d-mesh-vest",
+      "manufacturer": "Waterproof",
+      "model": "3D Mesh Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "vest_closure": "front_zip"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/3d-mesh-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/3d-mesh-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.vest_closure",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-b2-6-5mm-semi-dry-boot",
+      "manufacturer": "Waterproof",
+      "model": "B2 6.5mm Semi-dry Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/boots-socks/b2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/boots-socks/b2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-b2-sock",
+      "manufacturer": "Waterproof",
+      "model": "B2 Sock",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/boots-socks/b1-neoprene-sock/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/boots-socks/b1-neoprene-sock/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-b50-boot",
+      "manufacturer": "Waterproof",
+      "model": "B50 Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/boots-socks/b50-boots/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/boots-socks/b50-boots/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-b50-low-cut",
+      "manufacturer": "Waterproof",
+      "model": "B50 Low Cut",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/boots-socks/b50-low-cut-boot/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/boots-socks/b50-low-cut-boot/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-body-2x",
+      "manufacturer": "Waterproof",
+      "model": "Body 2X",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/body-x/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/body-x/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-body-x",
+      "manufacturer": "Waterproof",
+      "model": "Body X",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/body-x/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/body-x/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d10-pro-iss",
+      "manufacturer": "Waterproof",
+      "model": "D10 Pro ISS",
+      "aliases": [
+        "D10"
+      ],
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d10/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d10/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d1x-hybrid",
+      "manufacturer": "Waterproof",
+      "model": "D1X Hybrid",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d1x-hybrid/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d1x-hybrid/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d3-ergo",
+      "manufacturer": "Waterproof",
+      "model": "D3 Ergo",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d3-ergo/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d3-ergo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d3-rescue",
+      "manufacturer": "Waterproof",
+      "model": "D3 Rescue",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d3-rescue/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d3-rescue/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d7-evo",
+      "manufacturer": "Waterproof",
+      "model": "D7 Evo",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d7-evo/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d7-evo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d70-sc",
+      "manufacturer": "Waterproof",
+      "model": "D70 SC",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene",
+        "seal_type": "latex"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d70-sc/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d70-sc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d7x-cordura",
+      "manufacturer": "Waterproof",
+      "model": "D7X Cordura",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d7x-cordura/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d7x-cordura/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d7x-nylotech",
+      "manufacturer": "Waterproof",
+      "model": "D7X Nylotech",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d7x/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d7x/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-d8-origo",
+      "manufacturer": "Waterproof",
+      "model": "D8 Origo",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate",
+        "seal_type": "latex"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/drysuits/d8-origo/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/drysuits/d8-origo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/01/USER-MANUAL_ENG_DE_FR_A5_2024_Master.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-dryglove-biovyn",
+      "manufacturer": "Waterproof",
+      "model": "Dryglove BIOVYN",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/dryglove-system/dryglove-biovyn/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/dryglove-system/dryglove-biovyn/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-1-5mm",
+      "manufacturer": "Waterproof",
+      "model": "G2 1.5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "1.5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-1-5mm/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-1-5mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-3mm",
+      "manufacturer": "Waterproof",
+      "model": "G2 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-5mm",
+      "manufacturer": "Waterproof",
+      "model": "G2 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-5mm-3-finger",
+      "manufacturer": "Waterproof",
+      "model": "G2 5mm 3-finger",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5",
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-5mm-3-finger/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-5mm-3-finger/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-7mm-3-finger-polar-evoluted",
+      "manufacturer": "Waterproof",
+      "model": "G2 7mm 3-finger Polar Evoluted",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "7",
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-7mm/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-7mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g2-aramid-5mm",
+      "manufacturer": "Waterproof",
+      "model": "G2 Aramid 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g1-glove-aramid/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g1-glove-aramid/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g30",
+      "manufacturer": "Waterproof",
+      "model": "G30",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2.5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/g30/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/g30/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-g50",
+      "manufacturer": "Waterproof",
+      "model": "G50",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/gloves/50-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/gloves/50-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-3-5mm",
+      "manufacturer": "Waterproof",
+      "model": "H2 3/5mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5/3"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-3-5-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-3-5-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-5-10mm",
+      "manufacturer": "Waterproof",
+      "model": "H2 5/10mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "10/5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-5-10-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-5-10-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-5-10mm-high-visibility",
+      "manufacturer": "Waterproof",
+      "model": "H2 5/10mm High Visibility",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "10/5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-5-10-high-visibility/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-5-10-high-visibility/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-5-10mm-sandwich-polar-evoluted",
+      "manufacturer": "Waterproof",
+      "model": "H2 5/10mm Sandwich Polar Evoluted",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "10/5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-hood-5-10-sandwich/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-hood-5-10-sandwich/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-5-7mm",
+      "manufacturer": "Waterproof",
+      "model": "H2 5/7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7/5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-5-7-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-5-7-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h2-icehood",
+      "manufacturer": "Waterproof",
+      "model": "H2 Icehood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h1-icehood/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h1-icehood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-h30",
+      "manufacturer": "Waterproof",
+      "model": "H30",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/hoods/h30/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/hoods/h30/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-inner-thermo-glove",
+      "manufacturer": "Waterproof",
+      "model": "Inner Thermo Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/dryglove-system/inner-thermo-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/dryglove-system/inner-thermo-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-latex-dryglove-hd-long",
+      "manufacturer": "Waterproof",
+      "model": "Latex Dryglove HD Long",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/dryglove-system/latex-dryglove-hd-long/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/dryglove-system/latex-dryglove-hd-long/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-latex-dryglove-hd-short",
+      "manufacturer": "Waterproof",
+      "model": "Latex Dryglove HD Short",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/dryglove-system/latex-dryglove-hd/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/dryglove-system/latex-dryglove-hd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-meshtec-3d",
+      "manufacturer": "Waterproof",
+      "model": "Meshtec 3D",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/meshtec/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/meshtec/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-neoskin",
+      "manufacturer": "Waterproof",
+      "model": "Neoskin",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "1.5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/neoskin/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/neoskin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-nord",
+      "manufacturer": "Waterproof",
+      "model": "NORD",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/nord-premium-insulation/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/nord-premium-insulation/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-nord-x",
+      "manufacturer": "Waterproof",
+      "model": "NORD X",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://waterproof.eu/products/undergarments/nord-premium-insulation/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/undergarments/nord-premium-insulation/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-o1",
+      "manufacturer": "Waterproof",
+      "model": "O1",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "5",
+        "hooded": true,
+        "vest_layer": "over_suit",
+        "vest_closure": "front_zip"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/vests/o1/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/vests/o1/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_layer",
+            "attributes.vest_closure",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-r30-rashguard",
+      "manufacturer": "Waterproof",
+      "model": "R30 Rashguard",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/swimsuit-rashguard/r30-rashguard/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/swimsuit-rashguard/r30-rashguard/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-s30-sock",
+      "manufacturer": "Waterproof",
+      "model": "S30 Sock",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/boots-socks/s30/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/boots-socks/s30/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-sd-neoflex",
+      "manufacturer": "Waterproof",
+      "model": "SD Neoflex",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/semidry/sd-neoflex/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/semidry/sd-neoflex/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-u30-undervest",
+      "manufacturer": "Waterproof",
+      "model": "U30 Undervest",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "2",
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/vests/u30-undervest/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/vests/u30-undervest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-ultima-twist",
+      "manufacturer": "Waterproof",
+      "model": "Ultima Twist",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/dryglove-system/ultima-twist-2/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2025/11/Manual-Ultima-Twist-Eng-Ger-ver-230621-low-res.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/dryglove-system/ultima-twist-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2025/11/Manual-Ultima-Twist-Eng-Ger-ver-230621-low-res.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w20-fullsuit",
+      "manufacturer": "Waterproof",
+      "model": "W20 Fullsuit",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w20/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w20/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w20-shorty",
+      "manufacturer": "Waterproof",
+      "model": "W20 Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w20/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w20/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w40",
+      "manufacturer": "Waterproof",
+      "model": "W40",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w40/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w40/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w5",
+      "manufacturer": "Waterproof",
+      "model": "W5",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3.5"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w5-drysuit/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w5-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w7",
+      "manufacturer": "Waterproof",
+      "model": "W7",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w7-wetsuit/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2026/03/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w7-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2026/03/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-w8",
+      "manufacturer": "Waterproof",
+      "model": "W8",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://waterproof.eu/products/wetsuits/w8/",
+        "manual": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+        "support": "https://waterproof.eu/support/manuals-2/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/wetsuits/w8/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/wp-content/uploads/sites/3/2020/06/WETSUIT_MANUAL_EN_DE_FR_Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://waterproof.eu/support/manuals-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waterproof-wpskin",
+      "manufacturer": "Waterproof",
+      "model": "WPSKIN",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/swimsuit-rashguard/wpskin/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/swimsuit-rashguard/wpskin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
