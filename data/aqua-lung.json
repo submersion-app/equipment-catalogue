@@ -179,6 +179,32 @@
       ]
     },
     {
+      "id": "aqua-lung-admiral-iii-2mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Admiral III 2mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/admiral-iii-mens-dive-gloves-2mm-702519"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/admiral-iii-mens-dive-gloves-2mm-702519",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-al50-pressure-gauge",
       "manufacturer": "Aqua Lung",
       "model": "AL50 Pressure Gauge",
@@ -216,6 +242,138 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-aquaflex-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Aquaflex 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-3mm-702037",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-3mm-702037",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-aquaflex-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Aquaflex 5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-5mm-702036",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-5mm-702036",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-aquaflex-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Aquaflex 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-7mm-702035",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-7mm-702035",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -426,6 +584,302 @@
         },
         {
           "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-dry-comfort-4mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Dry Comfort 4mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "4"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/dry-comfort-dive-gloves-4mm-702518"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/dry-comfort-dive-gloves-4mm-702518",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-dynaflex-5-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Dynaflex 5.5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-5-5mm-702068",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-5-5mm-702068",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-dynaflex-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Dynaflex 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-7mm-702067",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-7mm-702067",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-dynaflex-with-hood-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Dynaflex with Hood 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-with-hood-7mm-702070",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/dynaflex-mens-dive-wetsuit-with-hood-7mm-702070",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-echomid-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Echomid 5mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/echomid-dive-boots-5mm-702514"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/echomid-dive-boots-5mm-702514",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-echozip-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Echozip 3mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/echozip-dive-boots-3mm-702513"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/echozip-dive-boots-3mm-702513",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-echozip-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Echozip 5mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/echozip-dive-boots-5mm-702512"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/echozip-dive-boots-5mm-702512",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-echozip-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Echozip 7mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/echozip-dive-boots-7mm-702511"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/echozip-dive-boots-7mm-702511",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-fitflex-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Fitflex 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "two_piece"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/fitflex-mens-dive-wetsuit-3mm-702110",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/fitflex-mens-dive-wetsuit-3mm-702110",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -718,6 +1172,180 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-hood-comfort-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Hood Comfort 5mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/hood-comfort-dive-hood-5mm-702555"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/hood-comfort-dive-hood-5mm-702555",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-hooded-undervest-2-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Hooded Undervest 2.5mm",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "hooded": true,
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/hooded-undervest-mens-dive-vest-2-5mm-702095"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/hooded-undervest-mens-dive-vest-2-5mm-702095",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-hydroflex-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Hydroflex 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/hydroflex-mens-dive-wetsuit-3mm-702106",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/hydroflex-mens-dive-wetsuit-3mm-702106",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-hydroflex-hood-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Hydroflex Hood 3mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/hydroflex-dive-hood-3mm-702558"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/hydroflex-dive-hood-3mm-702558",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-hydroflex-shorty-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Hydroflex Shorty 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/hydroflex-mens-dive-shorty-3mm-702107",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/hydroflex-mens-dive-shorty-3mm-702107",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1032,6 +1660,52 @@
       ]
     },
     {
+      "id": "aqua-lung-iceland-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Iceland 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/iceland-mens-dive-wetsuit-7mm-702039",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/iceland-mens-dive-wetsuit-7mm-702039",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-leg3nd",
       "manufacturer": "Aqua Lung",
       "model": "Leg3nd",
@@ -1224,6 +1898,58 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-liquid-grip-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Liquid Grip 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/liquid-grip-dive-gloves-3mm-702526"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/liquid-grip-dive-gloves-3mm-702526",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-liquid-grip-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Liquid Grip 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/liquid-grip-dive-gloves-5mm-702527"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/liquid-grip-dive-gloves-5mm-702527",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
           ]
         }
       ]
@@ -1494,6 +2220,320 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-seawave-flex-7-4mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Seawave Flex 7/4mm",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/seawave-flex-dive-hood-7-4mm-702548"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/seawave-flex-dive-hood-7-4mm-702548",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-slim-fit-rashguard-long-sleeve",
+      "manufacturer": "Aqua Lung",
+      "model": "Slim Fit Rashguard Long Sleeve",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 40
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/slim-fit-rashguard-mens-long-sleeve-702102"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/slim-fit-rashguard-mens-long-sleeve-702102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-slim-fit-rashguard-short-sleeve",
+      "manufacturer": "Aqua Lung",
+      "model": "Slim Fit Rashguard Short Sleeve",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 40
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/slim-fit-rashguard-mens-short-sleeve-702103"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/slim-fit-rashguard-mens-short-sleeve-702103",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-solaflex-8-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Solaflex 8/7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/7"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/solaflex-mens-dive-wetsuit-8-7mm-702022",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/solaflex-mens-dive-wetsuit-8-7mm-702022",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/2/4/243d9f33-c960-4a4c-850c-f34515ecc5c8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-superlow-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Superlow 3mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/superlow-dive-boots-3mm-702516"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/superlow-dive-boots-3mm-702516",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-superzip-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Superzip 3mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/superzip-dive-boots-3mm-702510"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/superzip-dive-boots-3mm-702510",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-superzip-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Superzip 5mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/superzip-dive-boots-5mm-702509"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/superzip-dive-boots-5mm-702509",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-superzip-7mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Superzip 7mm",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/superzip-dive-boots-7mm-702508"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/superzip-dive-boots-7mm-702508",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-thermocline-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Thermocline 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/thermocline-dive-gloves-3mm-702524"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/thermocline-dive-gloves-3mm-702524",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-thermocline-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Thermocline 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/thermocline-dive-gloves-5mm-702525"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/thermocline-dive-gloves-5mm-702525",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-thermocline-k-3mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Thermocline K 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/thermocline-k-3mm-dive-gloves-702537"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/thermocline-k-3mm-dive-gloves-702537",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-thermocline-k-5mm",
+      "manufacturer": "Aqua Lung",
+      "model": "Thermocline K 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/thermocline-k-5mm-dive-gloves-702540"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/thermocline-k-5mm-dive-gloves-702540",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
           ]
         }
       ]

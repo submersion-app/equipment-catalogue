@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "id": "kubi-kubi-icelandic-wool-thermal-gloves",
+      "manufacturer": "KUBI",
+      "model": "KUBI Icelandic Wool Thermal Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://kubistore.com/acatalog/KUBI-Icelandic-Wool-Thermal-Gloves.html"
+      },
+      "sources": [
+        {
+          "url": "https://kubistore.com/acatalog/KUBI-Icelandic-Wool-Thermal-Gloves.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kubi-kubi-merino-wool-thermal-gloves",
+      "manufacturer": "KUBI",
+      "model": "KUBI Merino Wool Thermal Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://kubistore.com/acatalog/KUBI-Merino-Wool-Thermal-Gloves.html"
+      },
+      "sources": [
+        {
+          "url": "https://kubistore.com/acatalog/KUBI-Merino-Wool-Thermal-Gloves.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kubi-kubi-special-edition-red-deluxe",
+      "manufacturer": "KUBI",
+      "model": "KUBI Special Edition RED Deluxe",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://kubistore.com/acatalog/KUBI-RED-Deluxe-Sets.html"
+      },
+      "sources": [
+        {
+          "url": "https://kubistore.com/acatalog/KUBI-RED-Deluxe-Sets.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kubi-kubi-standard-system",
+      "manufacturer": "KUBI",
+      "model": "KUBI Standard System",
+      "aliases": [
+        "KUBI Dry Glove System"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://kubistore.com/acatalog/KUBI-Standard-Range.html"
+      },
+      "sources": [
+        {
+          "url": "https://kubistore.com/acatalog/Standard-Complete-Ststems-with-New-KUBI-Red-Thermal-Gloves-p1.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.glove_type"
+          ]
+        },
+        {
+          "url": "https://kubistore.com/acatalog/KUBI-Standard-Range.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

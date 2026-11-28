@@ -1,0 +1,416 @@
+{
+  "records": [
+    {
+      "id": "si-tech-antares",
+      "manufacturer": "SI TECH",
+      "model": "ANTARES",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/antares.aspx",
+        "manual": "https://www.sitech.se/media/103510/231012_manual_antares_2023_web.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/antares.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/antares.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/103510/231012_manual_antares_2023_web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/antares.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-blue-pvc-glove-basic",
+      "manufacturer": "SI TECH",
+      "model": "Blue PVC Glove - Basic",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/blue-pvc-basic.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/blue-pvc-basic.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-fleece-liner",
+      "manufacturer": "SI TECH",
+      "model": "Fleece liner",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/fleece-liner.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/fleece-liner.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-glove-lock-qcp",
+      "manufacturer": "SI TECH",
+      "model": "Glove Lock QCP",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/glove-lock-qcp.aspx",
+        "manual": "https://www.sitech.se/media/8949/manual_glove-lock-qcp_2013_web.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/glove-lock-qcp.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/glove-lock-qcp.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/8949/manual_glove-lock-qcp_2013_web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/glove-lock-qcp.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-kleven-inner-glove",
+      "manufacturer": "SI TECH",
+      "model": "Kleven Inner glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/kleven-inner-glove.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/kleven-inner-glove.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-latex-glove-selfseal",
+      "manufacturer": "SI TECH",
+      "model": "Latex glove - Selfseal",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/latex-glove-selfseal.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/latex-glove-selfseal.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-liana",
+      "manufacturer": "SI TECH",
+      "model": "LIANA",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/liana.aspx",
+        "manual": "https://www.sitech.se/media/100654/210519_liana_webb.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/liana.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/liana.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/100654/210519_liana_webb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/liana.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-neva",
+      "manufacturer": "SI TECH",
+      "model": "NEVA",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/neva.aspx",
+        "manual": "https://www.sitech.se/media/100594/210519_manual_neva_webb.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/neva.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/neva.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/100594/210519_manual_neva_webb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/neva.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-oberon",
+      "manufacturer": "SI TECH",
+      "model": "OBERON",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/oberon.aspx",
+        "manual": "https://www.sitech.se/media/100624/201116_oberon_webb.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/oberon.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/oberon.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/100624/201116_oberon_webb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/oberon.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-quick-glove",
+      "manufacturer": "SI TECH",
+      "model": "Quick Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/quick-glove.aspx",
+        "manual": "https://www.sitech.se/media/9034/manual_quick-glove_2013_web.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/quick-glove.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/quick-glove.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/9034/manual_quick-glove_2013_web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/quick-glove.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-tech-virgo",
+      "manufacturer": "SI TECH",
+      "model": "VIRGO",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.sitech.se/products/dry-gloves-solutions/virgo.aspx",
+        "manual": "https://www.sitech.se/media/81384/manual_virgo_20150409_web.pdf",
+        "support": "https://www.sitech.se/resource-center/user-manuals/virgo.aspx"
+      },
+      "sources": [
+        {
+          "url": "https://www.sitech.se/products/dry-gloves-solutions/virgo.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/media/81384/manual_virgo_20150409_web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sitech.se/resource-center/user-manuals/virgo.aspx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

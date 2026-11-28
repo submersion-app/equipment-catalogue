@@ -1,0 +1,389 @@
+{
+  "records": [
+    {
+      "id": "otter-watersports-aegean",
+      "manufacturer": "Otter Watersports",
+      "model": "Aegean",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/aegean-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/aegean-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-atlantic",
+      "manufacturer": "Otter Watersports",
+      "model": "Atlantic",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/atlantic-drysuit-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/atlantic-drysuit-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-atlantic-hood",
+      "manufacturer": "Otter Watersports",
+      "model": "Atlantic Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-atlantic-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-atlantic-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-atlantic-kevlar",
+      "manufacturer": "Otter Watersports",
+      "model": "Atlantic Kevlar",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/atlantic-kevlar-drysuit-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/atlantic-kevlar-drysuit-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-britannic-mk2-telescopic",
+      "manufacturer": "Otter Watersports",
+      "model": "Britannic Mk2 Telescopic",
+      "aliases": [
+        "Brittanic Mk2 Telescopic"
+      ],
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/brittanic-mk2-telescopic-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/brittanic-mk2-telescopic-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-britannic-superskin",
+      "manufacturer": "Otter Watersports",
+      "model": "Britannic Superskin",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/britannic-superskin-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/britannic-superskin-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-dry-sealed-hood",
+      "manufacturer": "Otter Watersports",
+      "model": "Dry Sealed Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5/4"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-dry-sealed-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-dry-sealed-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-extreme-mk7-4-5mm",
+      "manufacturer": "Otter Watersports",
+      "model": "Extreme MK7 4/5mm",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/extreme-mk7-4-5mm-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/extreme-mk7-4-5mm-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-heavy-duty-commercial-armour-skin",
+      "manufacturer": "Otter Watersports",
+      "model": "Heavy Duty Commercial Armour Skin",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/heavy-duty-commercial-armour-skin-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/heavy-duty-commercial-armour-skin-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-one-size-gloves",
+      "manufacturer": "Otter Watersports",
+      "model": "One size gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/one-size-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/one-size-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-polar-d-super-system",
+      "manufacturer": "Otter Watersports",
+      "model": "Polar D Super System",
+      "aliases": [
+        "Polar-D Super System"
+      ],
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-polar-d-super-system-full-set-sweatshirt-trousers/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-polar-d-super-system-full-set-sweatshirt-trousers/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-polar-s-single-thickness",
+      "manufacturer": "Otter Watersports",
+      "model": "Polar S-Single Thickness",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-polar-s-single-thickness-full-set/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-polar-s-single-thickness-full-set/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-quilted-200gm-undersuit",
+      "manufacturer": "Otter Watersports",
+      "model": "Quilted 200gm Undersuit",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-quilted-200gm-undersuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-quilted-200gm-undersuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-ultimate-mk6-4-5mm",
+      "manufacturer": "Otter Watersports",
+      "model": "Ultimate MK6 4/5mm",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/ultimate-mk6-4-5mm-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/ultimate-mk6-4-5mm-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-ultralite-telescopic",
+      "manufacturer": "Otter Watersports",
+      "model": "Ultralite Telescopic",
+      "aliases": [
+        "Ultralight Telescopic"
+      ],
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/ultalite-telescopic-drysuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/ultalite-telescopic-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otter-watersports-unlined-blue-gloves",
+      "manufacturer": "Otter Watersports",
+      "model": "Unlined Blue Gloves",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.otterwatersports.uk/product/otter-unlined-blue-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.otterwatersports.uk/product/otter-unlined-blue-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

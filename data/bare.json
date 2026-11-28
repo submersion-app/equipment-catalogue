@@ -1,0 +1,3436 @@
+{
+  "records": [
+    {
+      "id": "bare-1mm-guppy-shorty",
+      "manufacturer": "BARE",
+      "model": "1mm Guppy Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/kids/1mm-guppy-shorty/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/kids/1mm-guppy-shorty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-2mm-elate-shorty",
+      "manufacturer": "BARE",
+      "model": "2mm Elate Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/elate/2mm-elate-shorty/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/elate/2mm-elate-shorty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-2mm-manta-shorty",
+      "manufacturer": "BARE",
+      "model": "2mm Manta Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/youth/2mm-manta-shorty/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/youth/2mm-manta-shorty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-2mm-revel-shorty",
+      "manufacturer": "BARE",
+      "model": "2mm Revel Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-wetsuits/revel/2mm-revel-shorty/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-wetsuits/revel/2mm-revel-shorty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-2mm-tadpole-shorty",
+      "manufacturer": "BARE",
+      "model": "2mm Tadpole Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/kids/2mm-tadpole-shorty/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/kids/2mm-tadpole-shorty/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-2mm-tropic-pro-glove",
+      "manufacturer": "BARE",
+      "model": "2mm Tropic Pro Glove",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/2mm-tropic-pro-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/2mm-tropic-pro-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3-2mm-elate-full",
+      "manufacturer": "BARE",
+      "model": "3/2mm Elate Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/elate/3-2mm-elate-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/elate/3-2mm-elate-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3-2mm-manta-full",
+      "manufacturer": "BARE",
+      "model": "3/2mm Manta Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/youth/3-2-manta-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/youth/3-2-manta-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3-2mm-revel-full",
+      "manufacturer": "BARE",
+      "model": "3/2mm Revel Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-wetsuits/revel/3-2mm-revel-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-wetsuits/revel/3-2mm-revel-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-bare-feet",
+      "manufacturer": "BARE",
+      "model": "3mm BARE Feet",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/044924blk/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/044924blk/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-evoke",
+      "manufacturer": "BARE",
+      "model": "3mm Evoke",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/evoke/3mm-evoke-wetsuit/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/evoke/3mm-evoke-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-k-palm-glove",
+      "manufacturer": "BARE",
+      "model": "3mm K-Palm Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/k-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/k-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-s-flex-glove",
+      "manufacturer": "BARE",
+      "model": "3mm S-Flex Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/youth/s-flex-glove-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/youth/s-flex-glove-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-s-flex-hood",
+      "manufacturer": "BARE",
+      "model": "3mm S-Flex Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/3mm-s-flex-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/3mm-s-flex-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-ultrawarmth-glove",
+      "manufacturer": "BARE",
+      "model": "3mm Ultrawarmth Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/3mm-ultrawarmth-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/3mm-ultrawarmth-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-velocity-ultra-full-2-0",
+      "manufacturer": "BARE",
+      "model": "3mm Velocity Ultra Full 2.0",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-wetsuits/velocity-ultra/3mm-velocity-ultra-full-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-wetsuits/velocity-ultra/3mm-velocity-ultra-full-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-3mm-vest",
+      "manufacturer": "BARE",
+      "model": "3mm Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "3",
+        "vest_layer": "under_suit",
+        "vest_closure": "pullover"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-sport/3mm-sport-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-sport/3mm-sport-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.vest_layer",
+            "attributes.vest_closure",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5-3-mm-ultrawarmth-wetsuit-hooded-vest",
+      "manufacturer": "BARE",
+      "model": "5/3 MM Ultrawarmth Wetsuit Hooded Vest",
+      "aliases": [
+        "5/3MM Ultrawarmth Hooded Vest"
+      ],
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "5/3",
+        "hooded": true
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-ultrawarmth/5-3mm-ultrawarmth-hooded-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-ultrawarmth/5-3mm-ultrawarmth-hooded-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-50th-anniversary-elation",
+      "manufacturer": "BARE",
+      "model": "50th Anniversary Elation",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/outlet/womens-clearance/50th-elation/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/outlet/womens-clearance/50th-elation/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-50th-anniversary-rashguard",
+      "manufacturer": "BARE",
+      "model": "50th Anniversary Rashguard",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/uv-protection/uv-protection-men/50th-mens-rashguard/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/uv-protection/uv-protection-men/50th-mens-rashguard/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-50th-anniversary-revelation",
+      "manufacturer": "BARE",
+      "model": "50th Anniversary Revelation",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/outlet/mens-clearance/50th-revelation/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/outlet/mens-clearance/50th-revelation/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-elate-full",
+      "manufacturer": "BARE",
+      "model": "5mm Elate Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-elate-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-elate-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-evoke",
+      "manufacturer": "BARE",
+      "model": "5mm Evoke",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-evoke-wetsuit/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-evoke-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-gauntlet-glove",
+      "manufacturer": "BARE",
+      "model": "5mm Gauntlet Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/5mm-gauntlet-glove-black/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/5mm-gauntlet-glove-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-revel-full",
+      "manufacturer": "BARE",
+      "model": "5mm Revel Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-revel-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-revel-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-s-flex-boots",
+      "manufacturer": "BARE",
+      "model": "5mm S-Flex Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/5mm-s-flex-boots/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/5mm-s-flex-boots/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-s-flex-glove",
+      "manufacturer": "BARE",
+      "model": "5mm S-Flex Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/s-flex-glove-5mm/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/s-flex-glove-5mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-s-flex-hood",
+      "manufacturer": "BARE",
+      "model": "5mm S-Flex Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/5mm-s-flex-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/5mm-s-flex-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-ultrawarmth-boot",
+      "manufacturer": "BARE",
+      "model": "5mm Ultrawarmth Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/5mm-ultrawarmth-boot/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/5mm-ultrawarmth-boot/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-ultrawarmth-glove",
+      "manufacturer": "BARE",
+      "model": "5mm Ultrawarmth Glove",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/5mm-ultrawarmth-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/5mm-ultrawarmth-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-ultrawarmth-wet-hood",
+      "manufacturer": "BARE",
+      "model": "5mm Ultrawarmth Wet Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/5mm-ultrawarmth-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/5mm-ultrawarmth-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-5mm-velocity-ultra-full-2-0",
+      "manufacturer": "BARE",
+      "model": "5mm Velocity Ultra Full 2.0",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-velocity-ultra-full-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/5mm-velocity-ultra-full-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7-6mm-manta-full",
+      "manufacturer": "BARE",
+      "model": "7/6mm Manta Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7/6",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7-6-manta-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7-6-manta-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7-6mm-manta-hooded-full",
+      "manufacturer": "BARE",
+      "model": "7/6mm Manta Hooded Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7/6",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/kids-wetsuits/youth/7-6mm-manta-hooded-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/kids-wetsuits/youth/7-6mm-manta-hooded-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-3-finger-mitt",
+      "manufacturer": "BARE",
+      "model": "7mm 3-Finger Mitt",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "7",
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/7mm-3-finger-mitt/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/7mm-3-finger-mitt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-elate-full",
+      "manufacturer": "BARE",
+      "model": "7mm Elate Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-elate-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-elate-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-evoke",
+      "manufacturer": "BARE",
+      "model": "7mm Evoke",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-evoke-wetsuit/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-evoke-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-k-palm-3-finger-mitt",
+      "manufacturer": "BARE",
+      "model": "7mm K-Palm 3-Finger Mitt",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "7",
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/7mm-k-palm-3-finger-mitt/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/7mm-k-palm-3-finger-mitt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-revel-full",
+      "manufacturer": "BARE",
+      "model": "7mm Revel Full",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-revel-full/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-revel-full/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-s-flex-boots",
+      "manufacturer": "BARE",
+      "model": "7mm S-Flex Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/044926blk/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/044926blk/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-s-flex-hood",
+      "manufacturer": "BARE",
+      "model": "7mm S-Flex Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/7mm-s-flex-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/7mm-s-flex-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-step-in-hooded-vest",
+      "manufacturer": "BARE",
+      "model": "7MM Step-in Hooded Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "7",
+        "hooded": true,
+        "vest_closure": "front_zip"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-sport/7mm-step-in-hooded-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-wet-layers/mens-sport/7mm-step-in-hooded-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_closure",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-ultrawarmth-boot",
+      "manufacturer": "BARE",
+      "model": "7mm Ultrawarmth Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/7mm-ultrawarmth-boot/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/7mm-ultrawarmth-boot/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-ultrawarmth-dry-hood",
+      "manufacturer": "BARE",
+      "model": "7mm Ultrawarmth Dry Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/7mm-ultrawarmth-dry-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/7mm-ultrawarmth-dry-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-ultrawarmth-wet-hood",
+      "manufacturer": "BARE",
+      "model": "7mm Ultrawarmth Wet Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/7mm-ultrawarmth-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/7mm-ultrawarmth-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-7mm-velocity-ultra-full-2-0",
+      "manufacturer": "BARE",
+      "model": "7mm Velocity Ultra Full 2.0",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-velocity-ultra-full-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/7mm-velocity-ultra-full-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-8-7mm-velocity-ultra-2-0-semi-dry",
+      "manufacturer": "BARE",
+      "model": "8/7mm Velocity Ultra 2.0 Semi Dry",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/7",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-wetsuits/velocity-ultra/8-7-velocity-ultra-2-0-semi-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-wetsuits/velocity-ultra/8-7-velocity-ultra-2-0-semi-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-9mm-elastek-dry-hood",
+      "manufacturer": "BARE",
+      "model": "9mm Elastek Dry Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "9"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/hoods/9mm-elastek-dry-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/hoods/9mm-elastek-dry-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-aqua-trek-1-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Aqua-Trek 1 Pro Dry",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-1-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-1-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-aqua-trek-1-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Aqua-Trek 1 Tech Dry",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-aqua-trek-evo",
+      "manufacturer": "BARE",
+      "model": "Aqua-Trek Evo",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-evo-mens/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/quad-laminate-mens/aqua-trek-evo-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-bare-chillguard",
+      "manufacturer": "BARE",
+      "model": "BARE Chillguard",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/uv-protection/uv-protection-men/chillguard-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/uv-protection/uv-protection-men/chillguard-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-bare-sunguard",
+      "manufacturer": "BARE",
+      "model": "BARE Sunguard",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/uv-protection/uv-protection-men/bare-mens-sunguard/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/uv-protection/uv-protection-men/bare-mens-sunguard/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-cd4-pro-dry",
+      "manufacturer": "BARE",
+      "model": "CD4 Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/cd4-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/cd4-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-d6-hd-pro-dry",
+      "manufacturer": "BARE",
+      "model": "D6 HD Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/neoprene-mens-drysuits/d6-hd-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/neoprene-mens-drysuits/d6-hd-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-d6-pro-dry",
+      "manufacturer": "BARE",
+      "model": "D6 Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-drysuits/d6-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-drysuits/d6-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-d8-pro-dry",
+      "manufacturer": "BARE",
+      "model": "D8 Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/neoprene-mens-drysuits/d8-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/neoprene-mens-drysuits/d8-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-dry-gloves-set",
+      "manufacturer": "BARE",
+      "model": "Dry Gloves Set",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/dry-gloves-set/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/dry-gloves-set/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-eclips-hooded-rash-guard",
+      "manufacturer": "BARE",
+      "model": "Eclips Hooded Rash Guard",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/uv-protection/uv-protection-men/eclips-hooded-rash-guard-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/uv-protection/uv-protection-men/eclips-hooded-rash-guard-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-gloves",
+      "manufacturer": "BARE",
+      "model": "Exowear Gloves",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.baresports.com/products/womens-performance/womens-exowear-accessories/exowear-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-performance/womens-exowear-accessories/exowear-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-hood",
+      "manufacturer": "BARE",
+      "model": "Exowear Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.baresports.com/products/womens-performance/womens-exowear-accessories/exowear-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-performance/womens-exowear-accessories/exowear-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-hooded-vest",
+      "manufacturer": "BARE",
+      "model": "Exowear Hooded Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "hooded": true
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-performance/womens-exowear-tops/exowear-hooded-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-performance/womens-exowear-tops/exowear-hooded-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hooded",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-jacket",
+      "manufacturer": "BARE",
+      "model": "Exowear Jacket",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-performance/exowear-tops/exowear-tops-exowear-front-zip-jacket/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-performance/exowear-tops/exowear-tops-exowear-front-zip-jacket/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-long-sleeve-top",
+      "manufacturer": "BARE",
+      "model": "Exowear Long Sleeve Top",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-performance/exowear-tops/exowear-long-sleeve-top/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-performance/exowear-tops/exowear-long-sleeve-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-pants",
+      "manufacturer": "BARE",
+      "model": "Exowear Pants",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-performance/exowear-bottoms/exowear-pant/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-performance/exowear-bottoms/exowear-pant/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-shorts",
+      "manufacturer": "BARE",
+      "model": "Exowear Shorts",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-performance/exowear-bottoms/exowear-short/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-performance/exowear-bottoms/exowear-short/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-exowear-vest",
+      "manufacturer": "BARE",
+      "model": "Exowear Vest",
+      "equipmentType": "vest",
+      "links": {
+        "product": "https://www.baresports.com/products/womens-performance/womens-exowear-tops/exowear-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-performance/womens-exowear-tops/exowear-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-expedition-hd2-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Expedition HD2 Tech Dry",
+      "aliases": [
+        "Expedition HD2"
+      ],
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-drysuits/technical-drysuits/expedition-hd2-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-drysuits/technical-drysuits/expedition-hd2-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-force-1",
+      "manufacturer": "BARE",
+      "model": "Force 1",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/boots/force-1/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/boots/force-1/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-guardian-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Guardian Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-drysuits/hyper-comp-neoprene-womens-drysuits/guardian-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-drysuits/hyper-comp-neoprene-womens-drysuits/guardian-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-guardian-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Guardian Tech Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-drysuits/hyper-comp-neoprene-womens-drysuits/guardian-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-drysuits/hyper-comp-neoprene-womens-drysuits/guardian-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-hdc-tech-dry",
+      "manufacturer": "BARE",
+      "model": "HDC Tech Dry",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/hdc-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/hdc-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-hi-loft-polarwear-extreme",
+      "manufacturer": "BARE",
+      "model": "Hi-Loft Polarwear Extreme",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-layers/womens-dry-layers/womens-polarwear/hi-loft-polarwear-extreme-womens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-layers/womens-dry-layers/womens-polarwear/hi-loft-polarwear-extreme-womens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-k-glove",
+      "manufacturer": "BARE",
+      "model": "K-Glove",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.baresports.com/products/accessories/gloves/kevlar-glove/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/accessories/gloves/kevlar-glove/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-nex-gen-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Nex-Gen Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "seal_type": "latex"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/bilaminate-mens-drysuits/nex-gen-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/bilaminate-mens-drysuits/nex-gen-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-nex-gen-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Nex-Gen Tech Dry",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/bilaminate-mens-drysuits/nex-gen-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/bilaminate-mens-drysuits/nex-gen-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-nixie-ultra-2-0-3-2mm",
+      "manufacturer": "BARE",
+      "model": "Nixie Ultra 2.0 3/2mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-3_2mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-3_2mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-nixie-ultra-2-0-5mm",
+      "manufacturer": "BARE",
+      "model": "Nixie Ultra 2.0 5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-5mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-5mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-nixie-ultra-2-0-7mm",
+      "manufacturer": "BARE",
+      "model": "Nixie Ultra 2.0 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-7mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/womens-wetsuits/nixie-ultra-2_0/nixie-ultra-2_0-7mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-polar-stretch-mid-layer-full",
+      "manufacturer": "BARE",
+      "model": "Polar Stretch Mid-Layer Full",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-full-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-full-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-polar-stretch-mid-layer-pants",
+      "manufacturer": "BARE",
+      "model": "Polar Stretch Mid-Layer Pants",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-pants-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-pants-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-polar-stretch-mid-layer-top",
+      "manufacturer": "BARE",
+      "model": "Polar Stretch Mid-Layer Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-top-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-stretch-mid-layer-top-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-polar-xtreme-full",
+      "manufacturer": "BARE",
+      "model": "Polar Xtreme Full",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "primaloft"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-xtreme-full-mens/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/polar-undergarments-men/polar-xtreme-full-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-reactive-3mm",
+      "manufacturer": "BARE",
+      "model": "Reactive 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-wetsuits/reactive/reactive-3mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-wetsuits/reactive/reactive-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-reactive-5mm",
+      "manufacturer": "BARE",
+      "model": "Reactive 5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/reactive-5mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/5mm-wetsuits/reactive-5mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-reactive-7mm",
+      "manufacturer": "BARE",
+      "model": "Reactive 7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/reactive-7mm/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-wetsuits/7mm-wetsuits/reactive-7mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/05/BARE_Wetsuit_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-sentry-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Sentry Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/sentry-pro/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/sentry-pro/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-sentry-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Sentry Tech Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/sentry-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/hyper-comp-neoprene-mens-drysuits/sentry-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-trilam-commercial-hd-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Trilam Commercial HD Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-commercial-hd-pro-dry-drysuit/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-commercial-hd-pro-dry-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-trilam-pro-dry",
+      "manufacturer": "BARE",
+      "model": "Trilam Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-trilam-search-rescue-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Trilam Search & Rescue Tech Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-search-rescue-tech-dry-drysuit/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-search-rescue-tech-dry-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-trilam-tech-dry",
+      "manufacturer": "BARE",
+      "model": "Trilam Tech Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/trilam-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-ultrawarmth-base-layer-pants",
+      "manufacturer": "BARE",
+      "model": "Ultrawarmth Base Layer Pants",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/mens-ultrawarmth-base-layers/ultrawarmth-base-layer-pants/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/mens-ultrawarmth-base-layers/ultrawarmth-base-layer-pants/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-ultrawarmth-base-layer-top",
+      "manufacturer": "BARE",
+      "model": "Ultrawarmth Base Layer Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/mens-ultrawarmth-base-layers/ultrawarmth-base-layer-top/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-layers/mens-drysuit-layers/mens-ultrawarmth-base-layers/ultrawarmth-base-layer-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-x-mission-evolution",
+      "manufacturer": "BARE",
+      "model": "X-Mission Evolution",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/x-mission-evolution/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/mens-drysuits/trilaminate-mens-drysuits/x-mission-evolution/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-xcs2-pro-dry",
+      "manufacturer": "BARE",
+      "model": "XCS2 Pro Dry",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.baresports.com/products/all-drysuits/xcs2-pro-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-drysuits/xcs2-pro-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-xcs2-tech-dry",
+      "manufacturer": "BARE",
+      "model": "XCS2 Tech Dry",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.baresports.com/products/all-drysuits/xcs2-tech-dry/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+        "support": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.baresports.com/products/all-drysuits/xcs2-tech-dry/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2025/08/BA.07.05.0034EN-BARE-Drysuit-Manual-2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/user-manuals/bare-user-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

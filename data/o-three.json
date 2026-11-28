@@ -1,0 +1,796 @@
+{
+  "records": [
+    {
+      "id": "o-three-3mm-wetsuit-3-x-3-gbs-one-piece",
+      "manufacturer": "O'Three",
+      "model": "3mm Wetsuit 3 X 3 GBS One Piece",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/3mm-wetsuit-3-x-3-gbs-one-piece/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/3mm-wetsuit-3-x-3-gbs-one-piece/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-65-semi-dry",
+      "manufacturer": "O'Three",
+      "model": "65 Semi-Dry",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "6/5",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/65-semi-dry-diving-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/65-semi-dry-diving-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-90ninety",
+      "manufacturer": "O'Three",
+      "model": "90Ninety",
+      "aliases": [
+        "90 Ninety Trilaminate"
+      ],
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/drysuit-range/90-ninety-trilaminate-drysuit-2/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/drysuit-range/90-ninety-trilaminate-drysuit-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-90ninety-dt",
+      "manufacturer": "O'Three",
+      "model": "90Ninety DT",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/90-ninety-dt-trilaminate-size-to-be-confirmed/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/90-ninety-dt-trilaminate-size-to-be-confirmed/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-90ninety-hybrid",
+      "manufacturer": "O'Three",
+      "model": "90Ninety Hybrid",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/90-ninety-hybrid-trilaminate-size-to-be-confirmed/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/90-ninety-hybrid-trilaminate-size-to-be-confirmed/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-classic-semi-hood",
+      "manufacturer": "O'Three",
+      "model": "Classic Semi Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5/4"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/classic-semi-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/classic-semi-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-deepskin-short-john",
+      "manufacturer": "O'Three",
+      "model": "Deepskin Short John",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/deepskin-short-john/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/deepskin-short-john/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-deepskin-tech-vest",
+      "manufacturer": "O'Three",
+      "model": "Deepskin Tech Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "0.5",
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/deepskin-tech-vest-thermal-rash-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/deepskin-tech-vest-thermal-rash-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-extreme-condition-5mm-diving-gloves",
+      "manufacturer": "O'Three",
+      "model": "Extreme Condition 5mm Diving Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/extreme-condition-5mm-diving-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/extreme-condition-5mm-diving-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-extreme-condition-5mm-diving-mitts",
+      "manufacturer": "O'Three",
+      "model": "Extreme Condition 5mm Diving Mitts",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5",
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/extreme-condition-5mm-diving-mitts/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/extreme-condition-5mm-diving-mitts/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-extreme-hood-7mm",
+      "manufacturer": "O'Three",
+      "model": "Extreme Hood 7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7/5"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/extreme-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/extreme-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-ffg-full-flex-gloves-2mm",
+      "manufacturer": "O'Three",
+      "model": "FFG Full Flex Gloves 2mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/ffg-full-flex-gloves-2mm/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/ffg-full-flex-gloves-2mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-mf5",
+      "manufacturer": "O'Three",
+      "model": "MF5",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/drysuit-range/mf5-drysuit-2/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/drysuit-range/mf5-drysuit-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-msf500",
+      "manufacturer": "O'Three",
+      "model": "MSF500",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/drysuit-range/msf500-drysuit/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/drysuit-range/msf500-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-pbb-extreme-base-layer-system",
+      "manufacturer": "O'Three",
+      "model": "PBB eXtreme Base Layer System",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/pbb-extreme-base-layer-system/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/pbb-extreme-base-layer-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-pbb-plus-base-layer-system",
+      "manufacturer": "O'Three",
+      "model": "PBB Plus Base Layer System",
+      "aliases": [
+        "PBB+"
+      ],
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/pbb-plus-base-layer-system/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/pbb-plus-base-layer-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-port-10",
+      "manufacturer": "O'Three",
+      "model": "Port 10",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene",
+        "seal_type": "neoprene"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/drysuit-range/port-10-drysuit/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/drysuit-range/port-10-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-rash-vest",
+      "manufacturer": "O'Three",
+      "model": "Rash Vest",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50,
+        "dry_weight_kg": 0.3
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/othree-rash-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/othree-rash-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-ri-2-100",
+      "manufacturer": "O'Three",
+      "model": "Ri 2-100",
+      "equipmentType": "drysuit",
+      "links": {
+        "product": "https://www.othree.co.uk/drysuit-range/ri-2-100-drysuit/",
+        "manual": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+        "support": "https://www.othree.co.uk/drysuit-owners-manual/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/drysuit-range/ri-2-100-drysuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/wp-content/uploads/2022/08/owners-manual-online-v9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.othree.co.uk/drysuit-owners-manual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-shortie-wetsuit",
+      "manufacturer": "O'Three",
+      "model": "Shortie Wetsuit",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/shortie-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/shortie-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-thermal-plush-3-5mm-diving-gloves",
+      "manufacturer": "O'Three",
+      "model": "Thermal Plush 3.5mm Diving Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3.5"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/thermal-plush-3-5mm-diving-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/thermal-plush-3-5mm-diving-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-tri-season-gloves-3mm",
+      "manufacturer": "O'Three",
+      "model": "Tri-Season Gloves 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/tri-season-gloves-3mm-diving-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/tri-season-gloves-3mm-diving-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-tri-season-hood-3mm",
+      "manufacturer": "O'Three",
+      "model": "Tri-Season Hood 3mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/tri-season-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/tri-season-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-zipped-boot-flex",
+      "manufacturer": "O'Three",
+      "model": "Zipped Boot Flex",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/zipped-boot-flex/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/zipped-boot-flex/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o-three-zipperless-boot-flex",
+      "manufacturer": "O'Three",
+      "model": "Zipperless Boot Flex",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.othree.co.uk/shop/zipperless-boot-new/"
+      },
+      "sources": [
+        {
+          "url": "https://www.othree.co.uk/shop/zipperless-boot-new/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
