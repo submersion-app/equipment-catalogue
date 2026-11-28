@@ -1,0 +1,346 @@
+{
+  "records": [
+    {
+      "id": "garmin-descent-g1",
+      "manufacturer": "Garmin",
+      "model": "Descent G1",
+      "aliases": [
+        "Descent G1 Solar"
+      ],
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/766516/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-2A58ED2A-14A3-4161-ADB5-259E1781AF1B/EN-US/Descent_G1_Series_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=766516"
+      },
+      "firmwareId": "garmin-descent-g1",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/766516/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-2A58ED2A-14A3-4161-ADB5-259E1781AF1B/EN-US/Descent_G1_Series_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=766516",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-g2",
+      "manufacturer": "Garmin",
+      "model": "Descent G2",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "links": {
+        "product": "https://www.garmin.com/p/1558977/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-EA4C028F-6CC0-4957-9BB2-20B2E5DAE9CD/EN-US/Descent_G2_Series_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=1558977"
+      },
+      "firmwareId": "garmin-descent-g2",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/1558977/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-EA4C028F-6CC0-4957-9BB2-20B2E5DAE9CD/EN-US/Descent_G2_Series_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=1558977",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-mk2",
+      "manufacturer": "Garmin",
+      "model": "Descent Mk2",
+      "aliases": [
+        "Descent Mk2S"
+      ],
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/633356/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-120241CE-9583-49CD-A0BC-8839B887F7CA/EN-US/Descent_Mk2_Mk2s_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=633356"
+      },
+      "firmwareId": "garmin-descent-mk2",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/633356/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-120241CE-9583-49CD-A0BC-8839B887F7CA/EN-US/Descent_Mk2_Mk2s_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=633356",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-mk2i",
+      "manufacturer": "Garmin",
+      "model": "Descent Mk2i",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "links": {
+        "product": "https://www.garmin.com/p/632320/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-4A2D3019-BA14-49BD-B371-4214D187D493/EN-US/Descent_Mk2i_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=632320"
+      },
+      "firmwareId": "garmin-descent-mk2",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/632320/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-4A2D3019-BA14-49BD-B371-4214D187D493/EN-US/Descent_Mk2i_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=632320",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-mk3",
+      "manufacturer": "Garmin",
+      "model": "Descent Mk3",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/852183/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-9183E86B-2399-4CFC-AB50-EAFC6D6ED326/EN-US/Descent_Mk3_Series_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=852183"
+      },
+      "firmwareId": "garmin-descent-mk3",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/852183/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-9183E86B-2399-4CFC-AB50-EAFC6D6ED326/EN-US/Descent_Mk3_Series_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=852183",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-mk3i",
+      "manufacturer": "Garmin",
+      "model": "Descent Mk3i",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/852217/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-9183E86B-2399-4CFC-AB50-EAFC6D6ED326/EN-US/Descent_Mk3_Series_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=852217"
+      },
+      "firmwareId": "garmin-descent-mk3",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/852217/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-9183E86B-2399-4CFC-AB50-EAFC6D6ED326/EN-US/Descent_Mk3_Series_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=852217",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-x30",
+      "manufacturer": "Garmin",
+      "model": "Descent X30",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/1907168/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-EBD9D9CA-112E-4044-A2C9-354D565B9A10/EN-US/Descent_X30_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=1907168"
+      },
+      "firmwareId": "garmin-descent-x30",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/1907168/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-EBD9D9CA-112E-4044-A2C9-354D565B9A10/EN-US/Descent_X30_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=1907168",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garmin-descent-x50i",
+      "manufacturer": "Garmin",
+      "model": "Descent X50i",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.garmin.com/p/985238/",
+        "manual": "https://www8.garmin.com/manuals/webhelp/GUID-D6BA1847-E20D-4241-B08C-DF0D8B052B28/EN-US/Descent_X50i_OM_EN-US.pdf",
+        "support": "https://support.garmin.com/?productID=985238"
+      },
+      "firmwareId": "garmin-descent-x50i",
+      "sources": [
+        {
+          "url": "https://www.garmin.com/p/985238/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www8.garmin.com/manuals/webhelp/GUID-D6BA1847-E20D-4241-B08C-DF0D8B052B28/EN-US/Descent_X50i_OM_EN-US.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://support.garmin.com/?productID=985238",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

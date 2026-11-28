@@ -4,10 +4,19 @@
       "id": "halcyon-symbios-handset",
       "manufacturer": "Halcyon",
       "model": "Symbios Handset",
+      "aliases": [
+        "Symbios"
+      ],
       "equipmentType": "computer",
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://halcyon.net/products/symbios-computer",
+        "manual": "https://symbios.halcyon.net/files/Halcyon_Symbios_Handset_Manual-v2.1.26.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "firmwareId": "halcyon-symbios-handset",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -18,6 +27,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/products/symbios-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://symbios.halcyon.net/files/Halcyon_Symbios_Handset_Manual-v2.1.26.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -30,6 +63,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://halcyon.net/products/symbios-hud",
+        "support": "https://halcyon.net/support"
+      },
+      "firmwareId": "halcyon-symbios-handset",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -40,6 +78,22 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/products/symbios-hud",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]

@@ -21,7 +21,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from . import catalogue
-from .makers import maker, slug
+from .makers import MAKER_TYPE, maker, slug
 from .normalise import key
 
 SOURCE_URL = "https://github.com/submersion-app/libdivecomputer"
@@ -64,10 +64,14 @@ def _names(item: dict, name_key: str, aliases_key: str) -> set[str]:
     return {key(n) for n in [item.get(name_key, ""), *item.get(aliases_key, [])] if key(n)}
 
 
+def _type(row: Row) -> str:
+    return MAKER_TYPE.get((row.vendor, row.product), (TYPE, None))[0]
+
+
 def _find(records: list[dict], row: Row) -> dict | None:
     makers = {key(row.vendor), key(maker(row.vendor))}
     for item in records:
-        if (item.get("equipmentType") == TYPE
+        if (item.get("equipmentType") == _type(row)
                 and makers & _names(item, "manufacturer", "manufacturerAliases")
                 and key(row.product) in _names(item, "model", "aliases")):
             return item
@@ -79,13 +83,25 @@ def _covered_by_others(item: dict, field_name: str) -> bool:
                if s.get("publisher") != "libdivecomputer")
 
 
-def _apply(item: dict, row: Row, today: str) -> None:
-    fields = ["manufacturer", "model", "equipmentType"]
+def _snapshot(item: dict) -> tuple:
+    return (item.get("manufacturer"), item.get("model"), item.get("equipmentType"),
+            tuple(item.get("manufacturerAliases", [])),
+            (item.get("attributes") or {}).get("connectivity"))
+
+
+def _apply(item: dict, row: Row, today: str, before: tuple | None = None) -> None:
+    override = MAKER_TYPE.get((row.vendor, row.product))
+    fields = ["manufacturer", "model"] if override else ["manufacturer", "model", "equipmentType"]
     if row.vendor != item["manufacturer"]:
         aliases = item.setdefault("manufacturerAliases", [])
         if row.vendor not in aliases:
             aliases.append(row.vendor)
-    if not _covered_by_others(item, "attributes.connectivity"):
+    if override and not _covered_by_others(item, "equipmentType"):
+        item.setdefault("sources", []).append({
+            "url": override[1], "publisher": "manufacturer", "checked": today,
+            "fields": ["equipmentType"],
+        })
+    if item["equipmentType"] == TYPE and not _covered_by_others(item, "attributes.connectivity"):
         value = connectivity(row.transports)
         attributes = item.get("attributes", {})
         if value is None:
@@ -98,7 +114,11 @@ def _apply(item: dict, row: Row, today: str) -> None:
         else:
             item.pop("attributes", None)
     others = [s for s in item.get("sources", []) if s.get("publisher") != "libdivecomputer"]
+    previous = next((s for s in item.get("sources", []) if s.get("publisher") == "libdivecomputer"), None)
     ours = {"url": SOURCE_URL, "publisher": "libdivecomputer", "checked": today, "fields": fields}
+    if previous is not None and previous.get("fields") == fields and before == _snapshot(item):
+        # Nothing it gives changed: keep the date, so a re-run publishes no release.
+        ours["checked"] = previous["checked"]
     item["sources"] = [ours, *others]
 
 
@@ -119,17 +139,19 @@ def seed(descriptor: Path, data_dir: Path = catalogue.DATA_DIR, today: str | Non
     added = 0
     for row in parse_descriptors(descriptor.read_text(encoding="utf-8")):
         item = _find(every, row)
+        before = None if item is None else _snapshot(item)
         if item is None:
             name = maker(row.vendor)
             new_id = f"{slug(name)}-{slug(row.product)}"
             if new_id in ids:
-                new_id = f"{new_id}-{TYPE}"
-            item = {"id": new_id, "manufacturer": name, "model": row.product, "equipmentType": TYPE}
+                new_id = f"{new_id}-{_type(row)}"
+            item = {"id": new_id, "manufacturer": name, "model": row.product,
+                    "equipmentType": _type(row)}
             ids.add(new_id)
             every.append(item)
             by_file.setdefault(data_dir / f"{slug(name)}.json", []).append(item)
             added += 1
-        _apply(item, row, today)
+        _apply(item, row, today, before)
 
     for path, items in by_file.items():
         records = sorted((_ordered(i) for i in items), key=catalogue.sort_key)

@@ -65,6 +65,22 @@ class SeedTest(unittest.TestCase):
         self.assertIn("mares-puck-pro-plus", records)
         self.assertEqual(records["mares-puck-pro-plus"]["model"], "Puck Pro +")
 
+    def test_a_maker_type_overrides_libdivecomputer(self):
+        # The Liberty is a rebreather whose handsets are not sold on their
+        # own: the maker's word wins over libdivecomputer's "computer".
+        record = seeded()["divesoft-liberty"]
+        self.assertEqual(record["equipmentType"], "rebreather")
+        self.assertNotIn("attributes", record)
+        self.assertNotIn("divesoft-liberty-computer", seeded())
+
+    def test_an_unchanged_record_keeps_its_checked_date(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            seed(FIXTURE, data, today="2026-11-01")
+            seed(FIXTURE, data, today="2026-11-27")
+            records = {r["id"]: r for _, r in catalogue.load_records(data)}
+        self.assertEqual(records["shearwater-perdix-2"]["sources"][0]["checked"], "2026-11-01")
+
     def test_names_are_trimmed(self):
         self.assertEqual(seeded()["ratio-ix3m-gps-pro"]["model"], "iX3M GPS Pro")
 

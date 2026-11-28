@@ -181,6 +181,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Deep",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -190,6 +199,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -199,6 +233,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Easy",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -208,6 +251,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -217,6 +285,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Fancy",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -226,6 +303,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -235,6 +337,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Free",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -244,6 +355,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -253,6 +389,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Pro",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -262,6 +407,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -271,6 +441,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Reb",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -281,6 +460,31 @@
             "model",
             "equipmentType"
           ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
         }
       ]
     },
@@ -289,6 +493,15 @@
       "manufacturer": "Ratio",
       "model": "iDive Color Tech+",
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/color/index.htm"
+      },
+      "firmwareId": "ratio-idive-color",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -298,6 +511,31 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/27-idive-color-watch-dive-computers",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iDive_Color_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/color/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -436,6 +674,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -444,8 +688,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -458,6 +726,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -466,8 +740,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -480,6 +778,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -488,8 +792,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -502,6 +830,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -510,8 +844,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -524,6 +882,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -532,8 +896,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -546,6 +934,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -554,8 +948,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -568,6 +986,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -576,8 +1000,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -590,6 +1038,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -598,8 +1052,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -612,6 +1090,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -620,8 +1104,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -634,6 +1142,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -642,8 +1156,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -656,6 +1194,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+        "support": "https://www.ratio-computers.com/update/ix3m2/index.htm"
+      },
+      "firmwareId": "ratio-ix3m-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -664,8 +1208,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/us/en/24-ix3m-2-dive-computer",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_iX3M2_User_Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/ix3m2/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -1122,6 +1690,47 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ratio-wireless-transmitter",
+      "manufacturer": "Ratio",
+      "model": "Wireless Transmitter",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.ratio-computers.com/us/en/accessories-spare-parts-for-idive-and-ix3m/9-color-coded-wireless-transmitter-0762307939093.html",
+        "manual": "https://www.ratio-computers.com/support/support4/manual/EN_User_Manual_CC_Transmitter_2.1.pdf",
+        "support": "https://www.ratio-computers.com/update/transmitter/index.htm"
+      },
+      "firmwareId": "ratio-wireless-transmitter",
+      "sources": [
+        {
+          "url": "https://www.ratio-computers.com/us/en/accessories-spare-parts-for-idive-and-ix3m/9-color-coded-wireless-transmitter-0762307939093.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/support/support4/manual/EN_User_Manual_CC_Transmitter_2.1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.ratio-computers.com/update/transmitter/index.htm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]

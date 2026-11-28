@@ -12,4 +12,5 @@ static const dc_descriptor_t g_descriptors[] = {
 	{"Heinrichs Weikamp", "OSTC 2", DC_FAMILY_HW_OSTC, 0x11, DC_TRANSPORT_USB, NULL},
 	{"Mares", "Puck Pro +",        DC_FAMILY_MARES_ICONHD , 0x18, DC_TRANSPORT_SERIAL | DC_TRANSPORT_BLE, dc_filter_mares},
 	{"Ratio", "iX3M GPS Pro ", DC_FAMILY_DIVESYSTEM_IDIVE, 0x60, DC_TRANSPORT_SERIAL | DC_TRANSPORT_BLUETOOTH, NULL},
+	{"Divesoft", "Liberty", DC_FAMILY_DIVESOFT_FREEDOM, 0x10, DC_TRANSPORT_BLE, dc_filter_divesoft},
 };

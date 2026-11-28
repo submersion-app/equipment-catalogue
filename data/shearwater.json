@@ -4,7 +4,15 @@
       "id": "shearwater-nerd",
       "manufacturer": "Shearwater",
       "model": "Nerd",
+      "aliases": [
+        "NERD 1"
+      ],
       "equipmentType": "computer",
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Shearwater-NERD-UserManual-DocRevB.pdf?v=1710180964",
+        "support": "https://shearwater.com/pages/nerd-1-support"
+      },
+      "firmwareId": "shearwater-nerd",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -14,6 +22,22 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Shearwater-NERD-UserManual-DocRevB.pdf?v=1710180964",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/nerd-1-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -26,6 +50,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/nerd-2",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/NERD2Manual-RevG.pdf?v=1710194228",
+        "support": "https://shearwater.com/pages/nerd-2-support"
+      },
+      "firmwareId": "shearwater-nerd-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -34,8 +64,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/nerd-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/NERD2Manual-RevG.pdf?v=1710194228",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/nerd-2-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -48,6 +102,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Perdix-UserManual-RevE_5e53f5e4-a77a-444a-a20b-52f3c1de84e4.pdf?v=1710785997",
+        "support": "https://shearwater.com/pages/perdix-support"
+      },
+      "firmwareId": "shearwater-perdix",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -56,8 +115,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Perdix-UserManual-RevE_5e53f5e4-a77a-444a-a20b-52f3c1de84e4.pdf?v=1710785997",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/perdix-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -66,10 +141,19 @@
       "id": "shearwater-perdix-2",
       "manufacturer": "Shearwater",
       "model": "Perdix 2",
+      "aliases": [
+        "Perdix2"
+      ],
       "equipmentType": "computer",
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/perdix-2",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Perdix-2_Technical_Manual_RevB.pdf?v=1710185751",
+        "support": "https://shearwater.com/pages/perdix-2-support"
+      },
+      "firmwareId": "shearwater-perdix-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -78,8 +162,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/perdix-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Perdix-2_Technical_Manual_RevB.pdf?v=1710185751",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/perdix-2-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -92,6 +200,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/perdix-3",
+        "manual": "https://cdn.shopify.com/s/files/1/0711/0538/0397/files/Perdix_3_Operating_Instructions_RevB.pdf?v=1780080477",
+        "support": "https://shearwater.com/pages/perdix-3-support"
+      },
+      "firmwareId": "shearwater-perdix-3",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -100,8 +214,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/perdix-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0711/0538/0397/files/Perdix_3_Operating_Instructions_RevB.pdf?v=1780080477",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/perdix-3-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -114,6 +252,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PerdixAI_Operating_Instructions_RevC_cbbe1c22-a776-45f0-ba0e-e8ce7fff44c1.pdf?v=1710785968",
+        "support": "https://shearwater.com/pages/perdix-ai-support"
+      },
+      "firmwareId": "shearwater-perdix-ai",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -122,8 +265,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PerdixAI_Operating_Instructions_RevC_cbbe1c22-a776-45f0-ba0e-e8ce7fff44c1.pdf?v=1710785968",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/perdix-ai-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -136,6 +295,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/peregrine",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Peregrine_Manual-metric_2021.pdf?v=1710186733",
+        "support": "https://shearwater.com/pages/peregrine-support"
+      },
+      "firmwareId": "shearwater-peregrine",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -144,8 +309,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/peregrine",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Peregrine_Manual-metric_2021.pdf?v=1710186733",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/peregrine-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -158,25 +347,12 @@
       "attributes": {
         "connectivity": "ble"
       },
-      "sources": [
-        {
-          "url": "https://github.com/submersion-app/libdivecomputer",
-          "publisher": "libdivecomputer",
-          "checked": "2026-11-28",
-          "fields": [
-            "manufacturer",
-            "model",
-            "equipmentType",
-            "attributes.connectivity"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shearwater-petrel",
-      "manufacturer": "Shearwater",
-      "model": "Petrel",
-      "equipmentType": "computer",
+      "links": {
+        "product": "https://shearwater.com/products/peregrine-tx",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Peregrine_TX_Manual_RevC_51037c95-4e6b-4c53-b0cf-516a926361ce.pdf?v=1715718477",
+        "support": "https://shearwater.com/pages/peregrine-tx-support"
+      },
+      "firmwareId": "shearwater-peregrine-tx",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -186,6 +362,73 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/peregrine-tx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Peregrine_TX_Manual_RevC_51037c95-4e6b-4c53-b0cf-516a926361ce.pdf?v=1715718477",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/peregrine-tx-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shearwater-petrel",
+      "manufacturer": "Shearwater",
+      "model": "Petrel",
+      "aliases": [
+        "Petrel 1"
+      ],
+      "equipmentType": "computer",
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PetrelManual_DocRevD.pdf?v=1710795156",
+        "support": "https://shearwater.com/pages/petrel-2-support"
+      },
+      "firmwareId": "shearwater-petrel",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PetrelManual_DocRevD.pdf?v=1710795156",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/petrel-2-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -198,6 +441,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PetrelManual_DocRevD.pdf?v=1710795156",
+        "support": "https://shearwater.com/pages/petrel-2-support"
+      },
+      "firmwareId": "shearwater-petrel-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -206,8 +454,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/PetrelManual_DocRevD.pdf?v=1710795156",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/petrel-2-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -220,25 +484,12 @@
       "attributes": {
         "connectivity": "ble"
       },
-      "sources": [
-        {
-          "url": "https://github.com/submersion-app/libdivecomputer",
-          "publisher": "libdivecomputer",
-          "checked": "2026-11-28",
-          "fields": [
-            "manufacturer",
-            "model",
-            "equipmentType",
-            "attributes.connectivity"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shearwater-predator",
-      "manufacturer": "Shearwater",
-      "model": "Predator",
-      "equipmentType": "computer",
+      "links": {
+        "product": "https://shearwater.com/products/petrel-3",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Petrel-3_Technical_Manual_RevB.pdf?v=1710193368",
+        "support": "https://shearwater.com/pages/petrel-3-support"
+      },
+      "firmwareId": "shearwater-petrel-3",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -248,6 +499,70 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/petrel-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Petrel-3_Technical_Manual_RevB.pdf?v=1710193368",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/petrel-3-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shearwater-predator",
+      "manufacturer": "Shearwater",
+      "model": "Predator",
+      "equipmentType": "computer",
+      "links": {
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Predator_Manual_2_3_3.pdf?v=1710194276",
+        "support": "https://shearwater.com/pages/predator-support"
+      },
+      "firmwareId": "shearwater-predator",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Predator_Manual_2_3_3.pdf?v=1710194276",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/predator-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -260,6 +575,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/teric",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Teric_Manual_RevH5.pdf?v=1731106441",
+        "support": "https://shearwater.com/pages/teric-support"
+      },
+      "firmwareId": "shearwater-teric",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -268,8 +589,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/teric",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Teric_Manual_RevH5.pdf?v=1731106441",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/teric-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -282,6 +627,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/tern",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Tern_Manual_Rev_B-1.pdf?v=1709316814",
+        "support": "https://shearwater.com/pages/tern-support"
+      },
+      "firmwareId": "shearwater-tern",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -290,8 +641,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/tern",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/Tern_Manual_Rev_B-1.pdf?v=1709316814",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/tern-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -304,6 +679,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://shearwater.com/products/tern-tx",
+        "manual": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/TernTX_Manual_Rev_B.pdf?v=1709841056",
+        "support": "https://shearwater.com/pages/tern-tx-support"
+      },
+      "firmwareId": "shearwater-tern-tx",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -312,8 +693,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/products/tern-tx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0838/3732/1530/files/TernTX_Manual_Rev_B.pdf?v=1709841056",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://shearwater.com/pages/tern-tx-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
