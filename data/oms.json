@@ -615,6 +615,54 @@
       ]
     },
     {
+      "id": "oms-reefstream-fins",
+      "manufacturer": "OMS",
+      "model": "ReefStream Fins",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/reefstream-flosse/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/reefstream-flosse/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-reefstream-snorkel",
+      "manufacturer": "OMS",
+      "model": "ReefStream Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/reefstream-schnorchel-grau/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/reefstream-schnorchel-grau/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oms-sidestream-27",
       "manufacturer": "OMS",
       "model": "SideStream 27",
@@ -660,6 +708,32 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-slipstream",
+      "manufacturer": "OMS",
+      "model": "SlipStream",
+      "equipmentType": "fins",
+      "attributes": {
+        "dry_weight_kg": 2.404039561
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/slipstream-schwarz/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/slipstream-schwarz/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
           ]
         }
       ]
@@ -797,6 +871,84 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-tattoo-mask",
+      "manufacturer": "OMS",
+      "model": "Tattoo Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/tattoo-maske-schwarz/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/tattoo-maske-schwarz/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-tribe-fin",
+      "manufacturer": "OMS",
+      "model": "Tribe fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/tribe-flosse-schwarz/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/tribe-flosse-schwarz/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-tribe-mask",
+      "manufacturer": "OMS",
+      "model": "Tribe Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/tribe-maske-schwarz/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/tribe-maske-schwarz/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
           ]
         }
       ]
