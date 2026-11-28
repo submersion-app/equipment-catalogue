@@ -1,0 +1,1772 @@
+{
+  "records": [
+    {
+      "id": "kraken-sports-abyss-10000",
+      "manufacturer": "Kraken Sports",
+      "model": "Abyss 10000",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 10000,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/abyss-10000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/Abyss-10000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/abyss-10000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/Abyss-10000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-abyss-20-000",
+      "manufacturer": "Kraken Sports",
+      "model": "Abyss 20,000",
+      "aliases": [
+        "Abyss 20000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 20000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.4,
+        "buoyancy_kg": -0.565
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/abyss-20000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/Abyss-20000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/abyss-20000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/Abyss-20000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-abyss-6000",
+      "manufacturer": "Kraken Sports",
+      "model": "Abyss 6000",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 6000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.52,
+        "buoyancy_kg": -0.265
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/abyss-6000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2025/12/Abyss-6000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/abyss-6000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2025/12/Abyss-6000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-10000-wrgbu",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 10000 WRGBU",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 10000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.74,
+        "buoyancy_kg": -0.35
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-10000-wrgbu/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-10000-WRGBU-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-10000-wrgbu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-10000-WRGBU-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-12-000",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 12,000",
+      "aliases": [
+        "Hydra 12,000 Underwater Video Light"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 10000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.035,
+        "buoyancy_kg": -0.45
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-12000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/07/Hydra-12000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-12000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/07/Hydra-12000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-1800-plus-wsr",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 1800+WSR",
+      "aliases": [
+        "Hydra 1800+WSR Underwater Video Light"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1800,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.205,
+        "buoyancy_kg": -0.105
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-1800wsr/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-1800wsr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-18000",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 18000",
+      "aliases": [
+        "Kraken Hydra 18000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 15000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.4,
+        "buoyancy_kg": -0.62
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kraken-hydra-18000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/02/Hydra-18000-WRGBU-Manual-1.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kraken-hydra-18000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/02/Hydra-18000-WRGBU-Manual-1.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-20000-wrgbu",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 20000 WRGBU",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 17000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.4,
+        "buoyancy_kg": -0.62
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-20000-wrgbu/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-20000-wrgbu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-2200-wsr",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 2200 WSR",
+      "aliases": [
+        "Hydra 2200 WSR Underwater Video & Focus Light"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2200,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.205,
+        "buoyancy_kg": -0.105
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-2200-wsr/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-2200-wsr/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-3000-v2-wrgbu",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 3000 V2 WRGBU",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 3000,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-3000-v2-wrgbu/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-3000-WSRGBU-V2-Manual-1.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-3000-v2-wrgbu/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-3000-WSRGBU-V2-Manual-1.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-hydra-5000",
+      "manufacturer": "Kraken Sports",
+      "model": "Hydra 5000",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 5000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.52,
+        "buoyancy_kg": -0.265
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/hydra-5000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-5000-WRGBU-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/hydra-5000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/Hydra-5000-WRGBU-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-kr-s160",
+      "manufacturer": "Kraken Sports",
+      "model": "KR-S160",
+      "aliases": [
+        "Kraken KR-S160 Flash"
+      ],
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 16,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.21,
+        "buoyancy_kg": -0.3
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kr-s160-flash/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/07/KR-S160-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kr-s160-flash/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/07/KR-S160-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-kr-s40",
+      "manufacturer": "Kraken Sports",
+      "model": "KR-S40",
+      "aliases": [
+        "KR-S40 Compact Underwater Strobe"
+      ],
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 16,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.53,
+        "buoyancy_kg": -0.2
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kr-s40/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2026/08/kraken-KR-S40-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kr-s40/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2026/08/kraken-KR-S40-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-kr-s80",
+      "manufacturer": "Kraken Sports",
+      "model": "KR-S80",
+      "aliases": [
+        "KR-S80 Underwater Strobe"
+      ],
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.98,
+        "buoyancy_kg": -0.375
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kr-s80-flash/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/08/KR-S80-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kr-s80-flash/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/08/KR-S80-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-kr-s80-plus",
+      "manufacturer": "Kraken Sports",
+      "model": "KR-S80+",
+      "aliases": [
+        "KR-S80+ Underwater Strobe"
+      ],
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 32,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.96,
+        "buoyancy_kg": -0.355
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kr-s80-plus-underwater-strobe/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kr-s80-plus-underwater-strobe/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krh07-v2-pro",
+      "manufacturer": "Kraken Sports",
+      "model": "KRH07 V2 Pro",
+      "aliases": [
+        "Universal Smartphone Housing KRH07 V2 Pro"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 85.344,
+        "dry_weight_kg": 0.8618
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/universal-smartphone-housing-krh07-v2-pro/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2022/11/KRH07KRH08-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/universal-smartphone-housing-krh07-v2-pro/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2022/11/KRH07KRH08-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krh08-v2",
+      "manufacturer": "Kraken Sports",
+      "model": "KRH08 V2",
+      "aliases": [
+        "Universal Smartphone Housing KRH08 V2"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 85,
+        "dry_weight_kg": 0.8618
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/universal-smartphone-housing-krh08-v2/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2022/11/KRH07KRH08-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/universal-smartphone-housing-krh08-v2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2022/11/KRH07KRH08-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-01",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-01",
+      "aliases": [
+        "KRL-01 67MM Wide Wet Lens"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-01-67mm-wide-wet-lens/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-01-67mm-wide-wet-lens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-02",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-02",
+      "aliases": [
+        "KRL-02 52MM Wide Wet Lens"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-02-52mm-wide-wet-lens/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-02-52mm-wide-wet-lens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-03",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-03",
+      "aliases": [
+        "KRL-03 Macro lens +12 M67"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter"
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/macro-lens-12-m67-compactsmart-housing/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/macro-lens-12-m67-compactsmart-housing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-05s",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-05S",
+      "aliases": [
+        "KRL-05S +13 Diopter"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "76.92",
+        "dry_weight_kg": 0.41,
+        "buoyancy_kg": -0.28
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-05s-13-diopter/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-05s-13-diopter/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-06s",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-06S",
+      "aliases": [
+        "KRL-06S +23 Diopter"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "43.48",
+        "dry_weight_kg": 0.593,
+        "buoyancy_kg": -0.379
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-06s-23-diopter/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-06s-23-diopter/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-07",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-07",
+      "aliases": [
+        "KRL-07 Wide Angle lens for Smart Housing (M52)",
+        "KRL-07S"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.226,
+        "buoyancy_kg": -0.128
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/wide-angle-lens-for-smart-housing-m52/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/wide-angle-lens-for-smart-housing-m52/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-08s",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-08S",
+      "aliases": [
+        "KRL-08S +6 Macro Pro Series Diopter"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "166.67",
+        "dry_weight_kg": 0.367,
+        "buoyancy_kg": -0.212
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-08s-6-macro-pro-series-diopter/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-08s-6-macro-pro-series-diopter/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-09s",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-09S",
+      "aliases": [
+        "Wide Angle Conversion Lens KRL-09S"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 1.145
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/wide-angle-conversion-lens-krl-09s/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/wide-angle-conversion-lens-krl-09s/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-11",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-11",
+      "aliases": [
+        "KRL-11 Standard Wide Angle Lens 90° M52"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.24,
+        "buoyancy_kg": -0.08
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-11-standard-wide-angle-lens-90-m52/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-11-standard-wide-angle-lens-90-m52/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-krl-12",
+      "manufacturer": "Kraken Sports",
+      "model": "KRL-12",
+      "aliases": [
+        "KRL-12 Standard Wide Angle Lens 90° M67"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.335,
+        "buoyancy_kg": -0.035
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/krl-12-standard-wide-angle-lens-90-m67/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/krl-12-standard-wide-angle-lens-90-m67/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-ltd-12-000",
+      "manufacturer": "Kraken Sports",
+      "model": "LTD 12,000",
+      "aliases": [
+        "LTD 12000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 12000,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/ltd-12000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/ltd-12000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-ltd-3000",
+      "manufacturer": "Kraken Sports",
+      "model": "LTD 3000",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "burn_time_h": 0.8333,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.385,
+        "buoyancy_kg": -0.215
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/ltd-3000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/ltd-3000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-1000",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-1000",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.165
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-1000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-1000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-1200",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-1200",
+      "aliases": [
+        "NR-1200 Compact 1200-Lumen Dive Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 1.25,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.165
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-1200/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-1200/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-1800",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-1800",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "beam_type": "spot",
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.249,
+        "buoyancy_kg": -0.07
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-1800/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-1800/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-1800l",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-1800L",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "burn_time_h": 1.3333,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.26,
+        "buoyancy_kg": -0.085
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-1800l/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-1800l/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-1800z",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-1800Z",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "beam_type": "adjustable",
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.29,
+        "buoyancy_kg": -0.14
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-1800z/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-1800z/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-2000",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-2000",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2000,
+        "burn_time_h": 1.1667,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.23,
+        "buoyancy_kg": -0.065
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-2000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-2000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-2500",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-2500",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2500,
+        "beam_type": "spot",
+        "burn_time_h": 1.4167,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.4,
+        "buoyancy_kg": -0.19
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-2500/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-2500/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-4000",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-4000",
+      "aliases": [
+        "NR-4000 Canister Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4000,
+        "burn_time_h": 3,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.74,
+        "buoyancy_kg": -0.67
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-4000-canister-light/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-4000-canister-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-800",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-800",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 800,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.12
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-800/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-800/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-nr-lep01",
+      "manufacturer": "Kraken Sports",
+      "model": "NR-LEP01",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2500,
+        "burn_time_h": 1,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.388,
+        "buoyancy_kg": -0.211
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/nr-lep01/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/nr-lep01/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-ringlight-3000-v2",
+      "manufacturer": "Kraken Sports",
+      "model": "Ringlight 3000 V2",
+      "aliases": [
+        "Kraken Ringlight 3000 V2"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2400,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.33,
+        "buoyancy_kg": -0.14
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/kraken-ringlight-3000-v2/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/kraken-ringlight-3000-v2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-smart-housing-3-0-krh10",
+      "manufacturer": "Kraken Sports",
+      "model": "Smart Housing 3.0 KRH10",
+      "aliases": [
+        "KRH10"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 85
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/smart-housing-3-krh10/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/smart-housing-3-krh10/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-snoot-light-v2",
+      "manufacturer": "Kraken Sports",
+      "model": "Snoot Light V2",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 800,
+        "beam_type": "spot",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.24,
+        "buoyancy_kg": -0.105
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/snoot-light-v2/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/06/Snoot-V2-Manual.xls"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/snoot-light-v2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/06/Snoot-V2-Manual.xls",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-solar-flare-mini-10k",
+      "manufacturer": "Kraken Sports",
+      "model": "Solar Flare Mini 10K",
+      "aliases": [
+        "Solar Flare Mini 10000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "dry_weight_kg": 0.71,
+        "buoyancy_kg": -0.335
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/solar-flare-mini-10k/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/10/Solar-Flare-Mini-10000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/solar-flare-mini-10k/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/10/Solar-Flare-Mini-10000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-solar-flare-mini-18000",
+      "manufacturer": "Kraken Sports",
+      "model": "Solar Flare Mini 18000",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 18000,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/solar-flare-mini-18000/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2024/05/Solar-Flare-Mini-18000-Manual.xlsx"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/solar-flare-mini-18000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2024/05/Solar-Flare-Mini-18000-Manual.xlsx",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-spectrum-10-000",
+      "manufacturer": "Kraken Sports",
+      "model": "Spectrum 10,000",
+      "aliases": [
+        "Spectrum 10000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 10000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.73,
+        "buoyancy_kg": -0.34
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/spectrum-10000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/spectrum-10000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-spectrum-18000",
+      "manufacturer": "Kraken Sports",
+      "model": "Spectrum 18000",
+      "aliases": [
+        "Spectrum 18000 Underwater Video Light"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 18000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.99,
+        "buoyancy_kg": -0.47
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/spectrum-18000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/spectrum-18000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-spectrum-25-000",
+      "manufacturer": "Kraken Sports",
+      "model": "Spectrum 25,000",
+      "aliases": [
+        "Spectrum 25,000 Underwater Video Light",
+        "Spectrum 25000"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 25000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.41,
+        "buoyancy_kg": -0.62
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/spectrum-25000/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/spectrum-25000/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-tg-housing-v2",
+      "manufacturer": "Kraken Sports",
+      "model": "TG Housing V2",
+      "aliases": [
+        "KRH-TGV2",
+        "TG Housing V2 for OM System TG-6/TG-7"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/tg-housing-v2-krh-tgv2/"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/tg-housing-v2-krh-tgv2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kraken-sports-tg-pro",
+      "manufacturer": "Kraken Sports",
+      "model": "TG-PRO",
+      "aliases": [
+        "TG-PRO Housing for Olympus TG6/TG7"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 0.685
+      },
+      "links": {
+        "product": "https://krakensports.ca/product/tg-pro-housing-for-olympus-tg6-tg7/",
+        "manual": "https://krakensports.ca/wp-content/uploads/2023/11/TG-Pro-Manual-PDF.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://krakensports.ca/product/tg-pro-housing-for-olympus-tg6-tg7/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://krakensports.ca/wp-content/uploads/2023/11/TG-Pro-Manual-PDF.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}

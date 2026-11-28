@@ -157,6 +157,39 @@
       ]
     },
     {
+      "id": "dive-rite-bx2",
+      "manufacturer": "Dive Rite",
+      "model": "BX2",
+      "aliases": [
+        "BX2 Handheld Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "depth_rating_m": 149.9616,
+        "dry_weight_kg": 0.255145708
+      },
+      "links": {
+        "product": "https://diverite.com/products/lights/bx2-handheld-light/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/lights/bx2-handheld-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-compact-spg",
       "manufacturer": "Dive Rite",
       "model": "Compact SPG",
@@ -210,6 +243,49 @@
             "attributes.compass_type",
             "attributes.dry_weight_kg",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-cx3-plus",
+      "manufacturer": "Dive Rite",
+      "model": "CX3+",
+      "aliases": [
+        "CX3",
+        "CX3+ Handheld Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1900,
+        "burn_time_h": 3,
+        "depth_rating_m": 100.584
+      },
+      "links": {
+        "product": "https://diverite.com/products/lights/cx3-handheld-light/",
+        "manual": "https://diverite.com/wp-content/uploads/2025/06/CX3-Quick-Start-Guide-Reformatted2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/lights/cx3-handheld-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/06/CX3-Quick-Start-Guide-Reformatted2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.manual"
           ]
         }
       ]
@@ -282,6 +358,46 @@
             "attributes.lp_ports",
             "attributes.hp_ports",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-ex35",
+      "manufacturer": "Dive Rite",
+      "model": "EX35",
+      "aliases": [
+        "EX35 Lighting System",
+        "EX35 Primary Canister Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4300,
+        "beam_type": "spot",
+        "burn_time_h": 6,
+        "depth_rating_m": 152.4,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 1.927767573
+      },
+      "links": {
+        "manual": "https://diverite.com/wp-content/uploads/2024/10/EX35-User-Manual-Rev-A-January-2019.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/10/EX35-User-Manual-Rev-A-January-2019.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.manual"
           ]
         }
       ]
@@ -396,6 +512,128 @@
       ]
     },
     {
+      "id": "dive-rite-fx40",
+      "manufacturer": "Dive Rite",
+      "model": "FX40",
+      "aliases": [
+        "FX40 Handheld Primary Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2400,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 152.4
+      },
+      "links": {
+        "product": "https://diverite.com/products/lights/fx40-handheld-primary-light/",
+        "manual": "https://diverite.com/wp-content/uploads/2024/12/FX40-Quick-Start-Guide.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/lights/fx40-handheld-primary-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/12/FX40-Quick-Start-Guide.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-gx40",
+      "manufacturer": "Dive Rite",
+      "model": "GX40",
+      "aliases": [
+        "GX40 Primary Canister Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2400,
+        "depth_rating_m": 152.4
+      },
+      "links": {
+        "product": "https://diverite.com/products/lights/gx40-primary-canister-light/",
+        "manual": "https://diverite.com/wp-content/uploads/2025/11/GX40-Quick-Start-Guide.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/lights/gx40-primary-canister-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/11/GX40-Quick-Start-Guide.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-hp50",
+      "manufacturer": "Dive Rite",
+      "model": "HP50",
+      "aliases": [
+        "HP50 Light System"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "spot",
+        "depth_rating_m": 152.4
+      },
+      "links": {
+        "product": "https://diverite.com/hp50-light-system/",
+        "manual": "https://diverite.com/wp-content/uploads/2017/07/HP50-User-Manual-Rev-A-July-2017.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/hp50-light-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2017/07/HP50-User-Manual-Rev-A-July-2017.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-hydro-lite-bcd",
       "manufacturer": "Dive Rite",
       "model": "Hydro Lite BCD",
@@ -432,6 +670,46 @@
             "attributes.pocket_capacity_kg",
             "attributes.dry_weight_kg",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-lx20-plus",
+      "manufacturer": "Dive Rite",
+      "model": "LX20+",
+      "aliases": [
+        "LX20",
+        "LX20+ Cordless Primary Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1500,
+        "beam_type": "spot",
+        "burn_time_h": 2.25,
+        "depth_rating_m": 152.4,
+        "buoyancy_kg": -0.226796185,
+        "dry_weight_kg": 0.566990463
+      },
+      "links": {
+        "manual": "https://diverite.com/wp-content/uploads/2024/10/LX20-Cordless-Primary-Light-User-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/10/LX20-Cordless-Primary-Light-User-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.manual"
           ]
         }
       ]

@@ -1,0 +1,3193 @@
+{
+  "records": [
+    {
+      "id": "isotta-housing-for-alpha-1",
+      "manufacturer": "Isotta",
+      "model": "Housing for Alpha 1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-alpha-1",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-alpha-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-5d-mark-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS 5D Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-canon-eos-5d-mark-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-canon-eos-5d-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-5d-mark-iv",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS 5D Mark IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-canon-eos-5d-mark-iv",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-canon-eos-5d-mark-iv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r5",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r5-c",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R5 C",
+      "equipmentType": "housing",
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5-c",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5-c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r5-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R5 Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r5-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r6",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r6-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R6 Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-eos-r6-mark-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon EOS R6 Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6-mark-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-canon-eos-r6-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-powershot-g5-x-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon PowerShot G5 X Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g5-x-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g5-x-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-powershot-g7-x-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon PowerShot G7 X Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g7-x-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g7-x-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-canon-powershot-g7-x-mark-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Canon PowerShot G7 X Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g7-x-mark-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-canon-powershot-g7-x-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-dji-osmo-action-6",
+      "manufacturer": "Isotta",
+      "model": "Housing for DJI OSMO Action 6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-dji-osmo-action-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-dji-osmo-action-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-go-pro-hero8-black",
+      "manufacturer": "Isotta",
+      "model": "Housing for Go-Pro HERO8 Black",
+      "aliases": [
+        "Custodia per Go-Pro HERO8 Black"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/actioncam/custodia-per-go-pro-hero8-black",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-gopro-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/actioncam/custodia-per-go-pro-hero8-black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-gopro-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-go-pro-hero9-hero10-hero11-hero12-hero13-black",
+      "manufacturer": "Isotta",
+      "model": "Housing for Go-Pro HERO9/HERO10/HERO11/HERO12/HERO13 Black",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-go-pro-hero9-hero10-hero11-hero12-hero13-black",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-gopro-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-go-pro-hero9-hero10-hero11-hero12-hero13-black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-gopro-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-insta360-ace-pro-and-ace-pro-2",
+      "manufacturer": "Isotta",
+      "model": "Housing for INSTA360 Ace Pro and Ace Pro 2",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-insta360-acepro-acepro2"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/actioncam/housing-for-insta360-acepro-acepro2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-d500",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon D500",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d500",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d500",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-d7500",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon D7500",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.6
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d7500",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d7500",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-d780",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon D780",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.61
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d780",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d780",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-d810",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon D810",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.98
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d810",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/housing-for-nikon-d810",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-d850",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon D850",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 2.98,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/dslr-en/d850",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/dslr-en/d850",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-50ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 50II",
+      "aliases": [
+        "Custodia per Nikon Z 50II"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-nikon-z-50ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-nikon-z-50ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-6iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 6III",
+      "aliases": [
+        "Custodia per Nikon Z 6III"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-nikon-z-6iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-nikon-z-6iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-7-e-z-6",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 7 e Z 6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-7-e-z-6",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-7-e-z-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-7ii-e-z-6ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 7II e Z 6II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-7ii-e-z-6ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-7ii-e-z-6ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-8",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 8",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-8",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-z-9",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon Z 9",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-9",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-z-9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-nikon-zr",
+      "manufacturer": "Isotta",
+      "model": "Housing for Nikon ZR",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-zr",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-nikon-zr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-e-m1-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus E-M1 MARK II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m1-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m1-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-e-m1-mark-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus E-M1 MARK III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m1-mark-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m1-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-e-m5-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus E-M5 MARK II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m5-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m5-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-e-m5-mark-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus E-M5 MARK III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m5-mark-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-olympus-e-m5-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-tough-tg-5",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus Tough! TG-5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.83
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/custodia-per-olympus-tough-tg-5",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/custodia-per-olympus-tough-tg-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-olympus-tough-tg-6",
+      "manufacturer": "Isotta",
+      "model": "Housing for Olympus Tough! TG-6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.83
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-olympus-tough-tg-6",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-olympus-tough-tg-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-om-system-om-1",
+      "manufacturer": "Isotta",
+      "model": "Housing for OM System OM-1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-om-system-om-1",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-om-system-om-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-om-system-om-5",
+      "manufacturer": "Isotta",
+      "model": "Housing for OM System OM-5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-om-system-om-5",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-om-system-om-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-om-system-om-5-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for OM System OM-5 Mark II",
+      "aliases": [
+        "Custodia per OM System OM-5 Mark II"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-om-system-om-5-mark-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-om-system-om-5-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-om-system-tough-tg-7",
+      "manufacturer": "Isotta",
+      "model": "Housing for OM System Tough! TG-7",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.83
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-om-system-tough-tg-7",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-om-system-tough-tg-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-panasonic-lumix-dmc-lx10-and-lumix-dmc-lx15",
+      "manufacturer": "Isotta",
+      "model": "Housing for Panasonic Lumix DMC-LX10 and Lumix DMC-LX15",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.77
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-panasonic-lumix-dmc-lx10-and-lumix-dmc-lx15",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-panasonic-lumix-dmc-lx10-and-lumix-dmc-lx15",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-panasonic-lumix-gh5-lumix-dc-gh5s",
+      "manufacturer": "Isotta",
+      "model": "Housing for Panasonic Lumix GH5 / Lumix DC-GH5S",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.18
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-panasonic-lumix-gh5-lumix-dc-gh5s",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-panasonic-lumix-gh5-lumix-dc-gh5s",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-6600",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 6600",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-6600",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-6600",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7 III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7-iv",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7 IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7-iv",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7-iv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7-v",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7 V",
+      "aliases": [
+        "Custodia per Sony Alpha 7 V"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-sony-alpha-7-v",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-sony-alpha-7-v",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7r-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7R III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7r-iv",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7R IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-iv",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-iv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7r-v",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7R V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-v",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7r-v",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha-7s-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha 7S III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7s-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/housing-for-sony-alpha-7s-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-alpha1-ii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony Alpha1 II",
+      "aliases": [
+        "Custodia per Sony Alpha1 II"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.6
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-sony-alpha1-ii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/mirrorless-en/custodia-per-sony-alpha1-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-dslr-mirrorless-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-rx100-iii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony RX100 III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.06
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-iii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-rx100-iv",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony RX100 IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.06
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-iv",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-iv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-rx100-v-mva",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony RX100 V / MVA",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.06
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-v-mva",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-v-mva",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-rx100-vi",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony RX100 VI",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.06
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-vi",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-vi",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-housing-for-sony-rx100-vii",
+      "manufacturer": "Isotta",
+      "model": "Housing for Sony RX100 VII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.06
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-vii",
+        "manual": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/compact-en/housing-for-sony-rx100-vii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/images/pdf/user-manual-compact-eng.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-m67-short-port-for-housing-for-canon-powershot-g5-x",
+      "manufacturer": "Isotta",
+      "model": "M67 Short Port for Housing for Canon PowerShot G5 X",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-short-port-for-housing-for-canon-powershot-g5-x"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-short-port-for-housing-for-canon-powershot-g5-x",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-m67-short-port-for-housings-for-canon-powershot-g11-g12-and-g5-x-mark-ii",
+      "manufacturer": "Isotta",
+      "model": "M67 Short Port for Housings for Canon PowerShot G11, G12 and G5 X Mark II",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-short-port-for-housings-for-canon-powershot-g11,-g12-and-g5-x-mark-ii"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-short-port-for-housings-for-canon-powershot-g11,-g12-and-g5-x-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-m67-standard-port",
+      "manufacturer": "Isotta",
+      "model": "M67 Standard Port",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-standard-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-compact-en/m67-standard-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h103-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H103 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h103-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h103-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h110-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H110 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h110-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h110-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h111-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H111 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h111-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h111-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h114-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H114 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h114-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h114-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h117-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H117 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h117-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h117-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h121-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H121 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h121-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h121-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h130-b120",
+      "manufacturer": "Isotta",
+      "model": "MACRO Port M67 H130 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/macro-port-m67-h130-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/macro-port-m67-h130-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h137-b120",
+      "manufacturer": "Isotta",
+      "model": "MACRO Port M67 H137 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/macro-port-m67-h137-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/macro-port-m67-h137-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h34-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H34 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h34-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h34-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h39-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H39 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h39-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h39-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h40-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H40 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h40-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h40-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h43-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H43 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h43-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h43-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h49-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H49 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h49-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h49-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h53-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H53 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h53-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h53-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h53-b102-with-gear",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H53 B102 with gear",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h53-with-gear-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h53-with-gear-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h56-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H56 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h56-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h56-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h59-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H59 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h59-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h59-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h63-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H63 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h63-b120-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h63-b120-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h66-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H66 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h66-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h66-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h72-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H72 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h72-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h72-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h75-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H75 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h75-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h75-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h82-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H82 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h82-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h82-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h85-b102",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H85 B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h85-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h85-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h85-b102-with-gear",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H85 B102 with gear",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h85-with-gear-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/h85-with-gear-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h85-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H85 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h85-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h85-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-macro-port-m67-h92-b120",
+      "manufacturer": "Isotta",
+      "model": "Macro port M67 H92 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h92-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/h92-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-obl-marcro-m67-h98-b120",
+      "manufacturer": "Isotta",
+      "model": "Oblò Marcro M67 H98 B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/oblò-marcro-m67-h98-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/oblò-marcro-m67-h98-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-phase-one-xf-iq4",
+      "manufacturer": "Isotta",
+      "model": "Phase One XF IQ4",
+      "equipmentType": "housing",
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/professional/phase-one-xf-iq4"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/professional/phase-one-xf-iq4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-red-v-raptor-x",
+      "manufacturer": "Isotta",
+      "model": "RED V-RAPTOR [X]",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/professional/red-v-raptor-x"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/professional/red-v-raptor-x",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-red64",
+      "manufacturer": "Isotta",
+      "model": "RED64",
+      "aliases": [
+        "Strobe RED64"
+      ],
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.5,
+        "buoyancy_kg": -0.23
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/strobe/red64-strobe",
+        "manual": "https://www.isotecnic.it/download/manuals/flash.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/strobe/red64-strobe",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/download/manuals/flash.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-smartphone-housing",
+      "manufacturer": "Isotta",
+      "model": "Smartphone housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.0,
+        "buoyancy_kg": -0.3
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/housings/smartphone-en",
+        "manual": "https://www.isotecnic.it/download/manuals/smartphone-housings.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/housings/smartphone-en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.isotecnic.it/download/manuals/smartphone-housings.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-3-3-crystal-b120-h37",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 3,3” crystal B120 H37",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/3-3-h37-crystal-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/3-3-h37-crystal-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-3-3-crystal-b120-h40",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 3,3” Crystal B120 H40",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/3-3-h37-crystal-b120-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/3-3-h37-crystal-b120-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-4-5-crystal-b102",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 4,5” crystal B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/4,5-crystal-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/4,5-crystal-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-4-5-crystal-b102-h47",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 4,5” crystal B102 H47",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/4,5-crystal-h47-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/4,5-crystal-h47-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-4-5-crystal-b120",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 4,5” crystal B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/4-5-crystal-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/4-5-crystal-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-6-5-crystal-b102",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 6,5” crystal B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6,5-crystal-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6,5-crystal-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-6-5-crystal-b102-h38",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 6,5” crystal B102 H38",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6,5-crystal-h38-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6,5-crystal-h38-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-6-5-crystal-b120",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 6,5” Crystal B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 70
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/6-5-crystal-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/6-5-crystal-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-6-polycarbonate-b102",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 6” polycarbonate B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6-polycarbonate-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/6-polycarbonate-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-6-polycarbonate-b120",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 6” Polycarbonate B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/spherical-porthole-6-polycarbonate-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/spherical-porthole-6-polycarbonate-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-8-polycarbonate-b102",
+      "manufacturer": "Isotta",
+      "model": "Spherical porthole 8” polycarbonate B102",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/8-polycarbonate-b102"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b102-en/8-polycarbonate-b102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-8-polycarbonate-b120",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 8” Polycarbonate B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/8-polycarbonate-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/8-polycarbonate-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotta-spherical-porthole-9-crystal-b120",
+      "manufacturer": "Isotta",
+      "model": "Spherical Porthole 9” Crystal B120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 50
+      },
+      "links": {
+        "product": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/9-crystal-b120"
+      },
+      "sources": [
+        {
+          "url": "https://www.isotecnic.it/en/products-en/ports-en/ports-b120-en/9-crystal-b120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

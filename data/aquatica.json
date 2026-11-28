@@ -1,0 +1,707 @@
+{
+  "records": [
+    {
+      "id": "aquatica-plus-10-wet-close-up-lens",
+      "manufacturer": "Aquatica",
+      "model": "+10 Wet Close-Up lens",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/19353"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/19353",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-plus-5-wet-close-up-lens",
+      "manufacturer": "Aquatica",
+      "model": "+5 Wet Close-Up lens",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/19352"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/19352",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-4-glass-dome-port",
+      "manufacturer": "Aquatica",
+      "model": "4\" Glass Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18411"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18411",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-6-acrylic-dome-port",
+      "manufacturer": "Aquatica",
+      "model": "6\" Acrylic Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18409"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18409",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-8-acrylic-dome-port",
+      "manufacturer": "Aquatica",
+      "model": "8\" Acrylic Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18414"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18414",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-8-glass-dome-port",
+      "manufacturer": "Aquatica",
+      "model": "8\" Glass Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18408"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18408",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-9-25-glass-megadome-port",
+      "manufacturer": "Aquatica",
+      "model": "9.25\" Glass Megadome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18407"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18407",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a1",
+      "manufacturer": "Aquatica",
+      "model": "A1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20094"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20094",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a1-ii",
+      "manufacturer": "Aquatica",
+      "model": "A1 II",
+      "equipmentType": "housing",
+      "links": {
+        "product": "https://aquaticadigital.com/product/20100"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20100",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7-iv",
+      "manufacturer": "Aquatica",
+      "model": "A7 IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20095"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20095",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7-v",
+      "manufacturer": "Aquatica",
+      "model": "A7 V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20102"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7r-iii",
+      "manufacturer": "Aquatica",
+      "model": "A7R III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20085"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20085",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7r-iv",
+      "manufacturer": "Aquatica",
+      "model": "A7R IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20087"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20087",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7r-v",
+      "manufacturer": "Aquatica",
+      "model": "A7R V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20097"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20097",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7r-vi",
+      "manufacturer": "Aquatica",
+      "model": "A7r VI",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20104"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20104",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-a7s-iii",
+      "manufacturer": "Aquatica",
+      "model": "A7S III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20093"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20093",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-ad850",
+      "manufacturer": "Aquatica",
+      "model": "AD850",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 3.628739
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20084"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20084",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-af-macro-port",
+      "manufacturer": "Aquatica",
+      "model": "AF Macro Port",
+      "aliases": [
+        "AF Low Profile Macro Port"
+      ],
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18429"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18429",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-ar5",
+      "manufacturer": "Aquatica",
+      "model": "AR5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.94
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20091"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20091",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-ar5-ii",
+      "manufacturer": "Aquatica",
+      "model": "AR5 II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20099"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20099",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-az8",
+      "manufacturer": "Aquatica",
+      "model": "AZ8",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 3.29
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20098"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20098",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-az9",
+      "manufacturer": "Aquatica",
+      "model": "AZ9",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 5.443108
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20096"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20096",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-azr",
+      "manufacturer": "Aquatica",
+      "model": "AZr",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 2.0
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20101"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20101",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-insta-360-x5",
+      "manufacturer": "Aquatica",
+      "model": "INSTA 360 x5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 90.0,
+        "dry_weight_kg": 1.133981
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20105"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20105",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-macro-flat-port",
+      "manufacturer": "Aquatica",
+      "model": "Macro Flat Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/18432"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/18432",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatica-sony-a9-iii",
+      "manufacturer": "Aquatica",
+      "model": "Sony A9 III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100.0
+      },
+      "links": {
+        "product": "https://aquaticadigital.com/product/20103"
+      },
+      "sources": [
+        {
+          "url": "https://aquaticadigital.com/product/20103",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

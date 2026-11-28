@@ -1,0 +1,938 @@
+{
+  "records": [
+    {
+      "id": "light-monkey-10-20-variable-led",
+      "manufacturer": "Light Monkey",
+      "model": "10-20 Variable LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 5.25,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.041165665
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/10-20-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/10-20-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-10-20-variable-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "10-20 Variable LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 5.25,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.041165665
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/10-20-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/10-20-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-10-32-vf-led",
+      "manufacturer": "Light Monkey",
+      "model": "10-32 VF LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 3.333333333,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.041165665
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/10-32-vf-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/10-32-vf-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-10-32-vf-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "10-32 VF LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 3.333333333,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.041165665
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/10-32-vf-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/10-32-vf-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-20-variable-led",
+      "manufacturer": "Light Monkey",
+      "model": "15-20 Variable LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 7.916666667,
+        "buoyancy_kg": -0.793786648,
+        "dry_weight_kg": 2.381359943
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-20-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-20-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-20-variable-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "15-20 Variable LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 7.916666667,
+        "buoyancy_kg": -0.793786648,
+        "dry_weight_kg": 2.381359943
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-20-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-20-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-20-vrs-led-rebreather",
+      "manufacturer": "Light Monkey",
+      "model": "15-20 VRS LED Rebreather",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 2.336000706
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-20-vrs-rebreather"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-20-vrs-rebreather",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-32-vf-led",
+      "manufacturer": "Light Monkey",
+      "model": "15-32 VF LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 5.0,
+        "buoyancy_kg": -0.793786648,
+        "dry_weight_kg": 2.381359943
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-32-vf-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-32-vf-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-32-vf-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "15-32 VF LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 5.0,
+        "buoyancy_kg": -0.793786648,
+        "dry_weight_kg": 2.381359943
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-32-vf-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-32-vf-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-15-32-vfrs-led-rebreather",
+      "manufacturer": "Light Monkey",
+      "model": "15-32 VFRS LED Rebreather",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 5.0,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 2.336000706
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/15-32-vfrs-rebreather"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/15-32-vfrs-rebreather",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-2-watt-led",
+      "manufacturer": "Light Monkey",
+      "model": "2 Watt LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 125,
+        "burn_time_h": 6.0,
+        "depth_rating_m": 152.4
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/2-watt-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/2-watt-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-2-12-handy",
+      "manufacturer": "Light Monkey",
+      "model": "2-12 Handy",
+      "aliases": [
+        "2-12 Handy RS",
+        "2-12 LED v2.0"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 2.166666667,
+        "dry_weight_kg": 0.408233133
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/2-12-handy"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/2-12-handy",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-20-20-variable-led",
+      "manufacturer": "Light Monkey",
+      "model": "20-20 Variable LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 10.5,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 2.857631931
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/20-20-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/20-20-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-20-20-variable-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "20-20 Variable LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 10.5,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 2.857631931
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/20-20-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/20-20-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-20-32-vf-led",
+      "manufacturer": "Light Monkey",
+      "model": "20-32 VF LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 6.666666667,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 2.857631931
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/20-32-vf-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/20-32-vf-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-20-32-vf-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "20-32 VF LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 6.666666667,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 2.857631931
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/20-32-vf-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/20-32-vf-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-3-watt-led",
+      "manufacturer": "Light Monkey",
+      "model": "3 Watt LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 600,
+        "burn_time_h": 10.0,
+        "depth_rating_m": 152.4
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/3-watt-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/3-watt-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-30-20-variable-led",
+      "manufacturer": "Light Monkey",
+      "model": "30-20 Variable LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 15.75,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.902991168
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/30-20-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/30-20-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-30-20-variable-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "30-20 Variable LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 15.75,
+        "buoyancy_kg": -0.45359237,
+        "dry_weight_kg": 2.902991168
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/30-20-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/30-20-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-30-32-vf-led",
+      "manufacturer": "Light Monkey",
+      "model": "30-32 VF LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 10.0,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 3.129787353
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/30-32-vf-led"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/30-32-vf-led",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-30-32-vf-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "30-32 VF LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "beam_type": "adjustable",
+        "burn_time_h": 10.0,
+        "buoyancy_kg": -0.566990463,
+        "dry_weight_kg": 3.129787353
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/30-32-vf-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/30-32-vf-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-12-led-v2-0",
+      "manufacturer": "Light Monkey",
+      "model": "5-12 LED v2.0",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 5.0,
+        "dry_weight_kg": 1.079549841
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-12-ledv2"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-12-ledv2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-12-led-v2-0-sm",
+      "manufacturer": "Light Monkey",
+      "model": "5-12 LED v2.0 SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 5.0,
+        "dry_weight_kg": 1.079549841
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-12-led-v2-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-12-led-v2-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-12-rs-led-v2-0",
+      "manufacturer": "Light Monkey",
+      "model": "5-12 RS LED v2.0",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 5.0,
+        "dry_weight_kg": 1.079549841
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-12-led-v2-rs"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-12-led-v2-rs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-12-rs-led-v2-0-sm",
+      "manufacturer": "Light Monkey",
+      "model": "5-12 RS LED v2.0 SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 5.0,
+        "dry_weight_kg": 1.079549841
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-12-led-v2-sm-rs"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-12-led-v2-sm-rs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-20-vrs-led",
+      "manufacturer": "Light Monkey",
+      "model": "5-20 VRS LED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 2.5,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 1.161196467
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-20vrsled"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-20vrsled",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-5-20-vrs-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "5-20 VRS LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 2.5,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 1.161196467
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/5-20-vrs-led-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/5-20-vrs-led-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-7-20-vrs-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "7-20 VRS LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4770,
+        "burn_time_h": 4.166666667,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 1.247379018
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/7-20-vrs-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/7-20-vrs-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-monkey-7-32-vfrs-led-sm",
+      "manufacturer": "Light Monkey",
+      "model": "7-32 VFRS LED SM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8600,
+        "burn_time_h": 2.5,
+        "buoyancy_kg": -0.340194278,
+        "dry_weight_kg": 2.336000706
+      },
+      "links": {
+        "product": "https://www.lightmonkey.us/7-32-vfrs-sm"
+      },
+      "sources": [
+        {
+          "url": "https://www.lightmonkey.us/7-32-vfrs-sm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

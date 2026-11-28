@@ -1,0 +1,1977 @@
+{
+  "records": [
+    {
+      "id": "sea-sea-cx-compact-dome-port",
+      "manufacturer": "SEA&SEA",
+      "model": "CX Compact Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.36
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-dome-port-150",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Dome Port 150",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.41
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-dome-port-210",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Dome Port 210",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "dry_weight_kg": 1.31
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30152_dx_domeport210ar.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30152_dx_domeport210ar.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-dome-port-210-ar",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Dome Port 210 AR",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "dry_weight_kg": 1.31
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30152_dx_domeport210ar.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30152_dx_domeport210ar.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-glass-dome-port-170-ar",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Glass Dome Port 170 AR",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.82
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30141_dx_glassdome170ar.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30141_dx_glassdome170ar.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-glass-dome-port-200-ar",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Glass Dome Port 200 AR",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 1.62
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/domeport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30142_dx_glassdome200ar.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/domeport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30142_dx_glassdome200ar.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-15",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 15",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.308
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30139_dx_macroport_15.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30139_dx_macroport_15.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-15ii",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 15II",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.34
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/macroport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30146_dx_macroport15ii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/macroport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30146_dx_macroport15ii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-60",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 60",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.435
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30140_dx_macroport60.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30140_dx_macroport60.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-60ii",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 60II",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.47
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/macroport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30147_dx_macroport60ii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/macroport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30147_dx_macroport60ii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-87",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 87",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30119_ex_macroport_87.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30119_ex_macroport_87.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-macro-port-90ii",
+      "manufacturer": "SEA&SEA",
+      "model": "DX Macro Port 90II",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.55
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/macroport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30148_dx_macroport90ii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/macroport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30148_dx_macroport90ii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-dx-6g",
+      "manufacturer": "SEA&SEA",
+      "model": "DX-6G",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 55,
+        "dry_weight_kg": 0.412
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/dx-6g.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06666_dx-6g.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/dx-6g.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06666_dx-6g.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-fisheye-dome-port-240",
+      "manufacturer": "SEA&SEA",
+      "model": "Fisheye Dome Port 240",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 80,
+        "dry_weight_kg": 1.27
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30116_fisheye_domeport_240.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30116_fisheye_domeport_240.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-lx-1200sw-fs",
+      "manufacturer": "SEA&SEA",
+      "model": "LX-1200SW FS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1200,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.43,
+        "buoyancy_kg": -0.163
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/light/lx1200swfs.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_09134_lx1200swfs.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/light/lx1200swfs.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_09134_lx1200swfs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-lx-2400sw-fs",
+      "manufacturer": "SEA&SEA",
+      "model": "LX-2400SW FS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2400,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.43,
+        "buoyancy_kg": -0.163
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/light/lx2400swfs.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_09132_lx2400swfs.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/light/lx2400swfs.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_09132_lx2400swfs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-lx-4000sw-fs",
+      "manufacturer": "SEA&SEA",
+      "model": "LX-4000SW FS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 3860,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.43,
+        "buoyancy_kg": -0.163
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/light/lx4000swfs.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_09130_lx4000swfs.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/light/lx4000swfs.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_09130_lx4000swfs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-5d-mark-iv",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-5D Mark IV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.0
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-5dmkiv.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06181_mdx-5dmkiv.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-5dmkiv.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06181_mdx-5dmkiv.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-d850",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-D850",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-d850.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06187_mdx-d850.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-d850.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06187_mdx-d850.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-r",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-R",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-r.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_06190_mdx-r.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-r.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_06190_mdx-r.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-r5",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-R5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-r5.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06198_mdx-r5.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-r5.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06198_mdx-r5.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-r5ii",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-R5II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.97
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-r5ii.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06228_mdx-r5ii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-r5ii.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06228_mdx-r5ii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-z5ii-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-Z5II U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.89
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-z5iiu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06232_mdx-z5iiu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-z5iiu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06232_mdx-z5iiu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-z6ii-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-Z6II U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.89
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-z6iiu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06231_mdx-z6iiu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-z6iiu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06231_mdx-z6iiu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-z7",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-Z7",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-z7.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06189_mdx-z7.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-z7.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06189_mdx-z7.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-z7ii",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-Z7II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-z7ii.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06201_mdx-z7ii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-z7ii.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06201_mdx-z7ii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-z7ii-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-Z7II U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.89
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-z7iiu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06230_mdx-z7iiu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-z7iiu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06230_mdx-z7iiu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-1-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α1 U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a1u.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06211_mdx-a1u.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a1u.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06211_mdx-a1u.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7iii",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/mdx-a7iii.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06188_mdx-a7iii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/mdx-a7iii.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06188_mdx-a7iii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7iv-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7IV U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7ivu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06216_mdx-a7ivu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7ivu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06216_mdx-a7ivu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7riv-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7RIV U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7rivu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06215_mdx-a7rivu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7rivu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06215_mdx-a7rivu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7rv-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7RV U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7rvu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06214_mdx-a7rvu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7rvu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06214_mdx-a7rvu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7rvi-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7RVI U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7rviu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06237_mdx-a7rviu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7rviu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06237_mdx-a7rviu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7siii-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7SIII U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7siiiu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06213_mdx-a7siiiu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7siiiu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06213_mdx-a7siiiu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-7v-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α7V U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a7vu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06233_mdx-a7vu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a7vu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06233_mdx-a7vu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-mdx-9ii-u",
+      "manufacturer": "SEA&SEA",
+      "model": "MDX-α9II U",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.9
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/housing/mdx-a9iiu.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_06212_mdx-a9iiu.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/housing/mdx-a9iiu.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_06212_mdx-a9iiu.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ml-dome-port",
+      "manufacturer": "SEA&SEA",
+      "model": "ML Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.28
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30121_ml_domeport.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30121_ml_domeport.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ml-flat-port-33",
+      "manufacturer": "SEA&SEA",
+      "model": "ML Flat Port 33",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.22
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/standardport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30120_ml_flatport_33.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/standardport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30120_ml_flatport_33.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ml-flat-port-63",
+      "manufacturer": "SEA&SEA",
+      "model": "ML Flat Port 63",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.337
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/standardport.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/standardport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-nx-compact-dome-port",
+      "manufacturer": "SEA&SEA",
+      "model": "NX Compact Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.41
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_56601_nx_compact_domeport.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_56601_nx_compact_domeport.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-optical-dome-port-ii-165",
+      "manufacturer": "SEA&SEA",
+      "model": "Optical Dome Port II 165",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.938
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30136_optical_domeport_ii165.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30136_optical_domeport_ii165.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-optical-dome-port-ii-230",
+      "manufacturer": "SEA&SEA",
+      "model": "Optical Dome Port II 230",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.1
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30137_optical_domeport_ii230.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30137_optical_domeport_ii230.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-rdx-standard-port",
+      "manufacturer": "SEA&SEA",
+      "model": "RDX Standard Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/port/standardport.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30107_rdx_standard_port.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/port/standardport.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30107_rdx_standard_port.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-universal-dome-port-210",
+      "manufacturer": "SEA&SEA",
+      "model": "Universal Dome Port 210",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "dry_weight_kg": 1.31
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30205_universal_domeport_210.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30205_universal_domeport_210.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-universal-dome-port-210-ar",
+      "manufacturer": "SEA&SEA",
+      "model": "Universal Dome Port 210/AR",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.31
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30201_universal_domeport_210ar.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30201_universal_domeport_210ar.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-universal-dome-port-210-arii",
+      "manufacturer": "SEA&SEA",
+      "model": "Universal Dome Port 210/ARII",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "dry_weight_kg": 1.31
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/discon/discon_port.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_30204_universal_domeport_210arii.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/discon/discon_port.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_30204_universal_domeport_210arii.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-uwl-24bm",
+      "manufacturer": "SEA&SEA",
+      "model": "UWL-24BM",
+      "aliases": [
+        "SS UWL-24BM"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.697,
+        "buoyancy_kg": -0.265
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/lens/uwl-24bm.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/lens/uwl-24bm.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-01-solis",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-01 SOLIS",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 75,
+        "guide_number_m": 20,
+        "dry_weight_kg": 0.441,
+        "buoyancy_kg": -0.06
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/ys-01solis.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_03124_ys-01_solis.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/ys-01solis.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.guide_number_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_03124_ys-01_solis.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-03-solis",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-03 SOLIS",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 75,
+        "guide_number_m": 20
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/ys-03solis.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_03125_ys-03_solis.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/ys-03solis.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.guide_number_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_03125_ys-03_solis.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-d12s-cubee",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-D12S CUBee",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 60,
+        "dry_weight_kg": 0.242
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/cubee.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/cubee.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-d130r",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-D130R",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.715
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/ys-d130r.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_03133_ysd130r.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/ys-d130r.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_03133_ysd130r.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-d3-duo",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-D3 DUO",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.61,
+        "buoyancy_kg": 0.02
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/ys-d3duo.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_03129_ysd3duo.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/ys-d3duo.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_03129_ysd3duo.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-sea-ys-d3-mkii-lightning",
+      "manufacturer": "SEA&SEA",
+      "model": "YS-D3 MKII LIGHTNING",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100,
+        "guide_number_m": 33,
+        "dry_weight_kg": 0.61,
+        "buoyancy_kg": 0.02
+      },
+      "links": {
+        "product": "https://www.seaandsea.jp/product/strobe/ys-d3mkii_lightning.html",
+        "manual": "https://www.seaandsea.jp/support/download/manual/manual_en_03123_ys-d3_lightning.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.seaandsea.jp/product/strobe/ys-d3mkii_lightning.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.guide_number_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.seaandsea.jp/support/download/manual/manual_en_03123_ys-d3_lightning.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}
