@@ -1,0 +1,2700 @@
+{
+  "records": [
+    {
+      "id": "inon-d-200",
+      "manufacturer": "INON",
+      "model": "D-200",
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 20,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.577,
+        "buoyancy_kg": 0.004
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0002_manual_d-200_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0002_manual_d-200_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-d-200-type2",
+      "manufacturer": "INON",
+      "model": "D-200 Type2",
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 20,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.572,
+        "buoyancy_kg": -0.007
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200-2/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0002_manual_d-200_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200-2/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/d200-2/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0002_manual_d-200_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-dome-port-ii-protector-ii-set-m96",
+      "manufacturer": "INON",
+      "model": "Dome Port II･Protector II Set (M96)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.675
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#dome_port2-protector2"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#dome_port2-protector2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-gx-dome-port",
+      "manufacturer": "INON",
+      "model": "GX Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.361
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6003_manual_gx_dome_port_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6003_manual_gx_dome_port_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-gx-standard-port-ld",
+      "manufacturer": "INON",
+      "model": "GX Standard Port LD",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.167
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6009_manual_gx_standard_port_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6009_manual_gx_standard_port_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-gx-standard-port-m67",
+      "manufacturer": "INON",
+      "model": "GX Standard Port M67",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.142
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6009_manual_gx_standard_port_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6009_manual_gx_standard_port_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-le330h",
+      "manufacturer": "INON",
+      "model": "LE330h",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 330,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.2125,
+        "buoyancy_kg": -0.125
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/le330h.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2001_manual_le330h_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/le330h.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2001_manual_le330h_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-le600h-s",
+      "manufacturer": "INON",
+      "model": "LE600h-S",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 600,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.217,
+        "buoyancy_kg": -0.128
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/le600h-s.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2003_manual_le600h-s_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/le600h-s.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2003_manual_le600h-s_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-le600h-w",
+      "manufacturer": "INON",
+      "model": "LE600h-W",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 600,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.2175,
+        "buoyancy_kg": -0.131
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/le600h-w.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2005_manual_le600h-w_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/le600h-w.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2005_manual_le600h-w_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf1100h-ewf",
+      "manufacturer": "INON",
+      "model": "LF1100h-EWf",
+      "aliases": [
+        "LF1100h-Ewf"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1100,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.268,
+        "buoyancy_kg": -0.109
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/lf1100h-ewf.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2103_manual_lf1100h-ewf_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/lf1100h-ewf.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2103_manual_lf1100h-ewf_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf1300-ewf",
+      "manufacturer": "INON",
+      "model": "LF1300-EWf",
+      "aliases": [
+        "LF1300-Ewf"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1300,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.268,
+        "buoyancy_kg": -0.109
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/le_light/lf1300ewf.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2105_manual_lf1300-ewf_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/le_light/lf1300ewf.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2105_manual_lf1300-ewf_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf1400-s",
+      "manufacturer": "INON",
+      "model": "LF1400-S",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1400,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.3819,
+        "buoyancy_kg": -0.167
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/lf1400s.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2107_manual_lf1400-s_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/lf1400s.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2107_manual_lf1400-s_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf2400h-ew",
+      "manufacturer": "INON",
+      "model": "LF2400h-EW",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2400,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.3907,
+        "buoyancy_kg": -0.172
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/lf2400h-ew.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2109_manual_lf2400h-ew_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/lf2400h-ew.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2109_manual_lf2400h-ew_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf3100-ew",
+      "manufacturer": "INON",
+      "model": "LF3100-EW",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 3100,
+        "depth_rating_m": 120
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/le_light/lf3100ew.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2111_manual_lf3100-ew_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/le_light/lf3100ew.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2111_manual_lf3100-ew_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-lf650h-n",
+      "manufacturer": "INON",
+      "model": "LF650h-N",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 650,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.2702,
+        "buoyancy_kg": -0.134
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/le_light/lf650h-n.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2113_manual_lf650h-n_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/le_light/lf650h-n.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/02_light/2113_manual_lf650h-n_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-dome-port-110",
+      "manufacturer": "INON",
+      "model": "M86 Dome Port 110",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.313
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_dome_port_110"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_dome_port_110",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-port-07",
+      "manufacturer": "INON",
+      "model": "M86 Port 07",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.134
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_07"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_07",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-port-17",
+      "manufacturer": "INON",
+      "model": "M86 Port 17",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.164
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_17"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_17",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-port-49",
+      "manufacturer": "INON",
+      "model": "M86 Port 49",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.196
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_49"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_49",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-port-55",
+      "manufacturer": "INON",
+      "model": "M86 Port 55",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.213
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_55"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_55",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m86-port-82",
+      "manufacturer": "INON",
+      "model": "M86 Port 82",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.296
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_82"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html#m86_port_82",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-m96-dome-port-110",
+      "manufacturer": "INON",
+      "model": "M96 Dome Port 110",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.339
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-mrs-gx-macro-port-ld",
+      "manufacturer": "INON",
+      "model": "MRS GX Macro Port LD",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.239
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6015_manual_mrs_gx_macro_port_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6015_manual_mrs_gx_macro_port_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-mrs-gx-macro-port-m67",
+      "manufacturer": "INON",
+      "model": "MRS GX Macro Port M67",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro",
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.214
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6015_manual_mrs_gx_macro_port_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6015_manual_mrs_gx_macro_port_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-mrs-gx-standard-port-ld",
+      "manufacturer": "INON",
+      "model": "MRS GX Standard Port LD",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.216
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6004_manual_mrs_gx_standard_port_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6004_manual_mrs_gx_standard_port_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-mrs-gx-standard-port-m67",
+      "manufacturer": "INON",
+      "model": "MRS GX Standard Port M67",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 0.193
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6004_manual_mrs_gx_standard_port_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/lens.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6004_manual_mrs_gx_standard_port_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-s-220",
+      "manufacturer": "INON",
+      "model": "S-220",
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 22,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.348,
+        "buoyancy_kg": -0.05
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/strobe/s220/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0004_manual_s-220_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/strobe/s220/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/strobe/s220/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0004_manual_s-220_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-165-xd",
+      "manufacturer": "INON",
+      "model": "UCL-165 XD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "165",
+        "dry_weight_kg": 0.154,
+        "buoyancy_kg": -0.09
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl-165_xd/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1035_manual_ucl-165_xd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-165_xd/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-165_xd/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1035_manual_ucl-165_xd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-165ld",
+      "manufacturer": "INON",
+      "model": "UCL-165LD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "165",
+        "dry_weight_kg": 0.133,
+        "buoyancy_kg": -0.072
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl165ld/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1033_manual_ucl-165ld_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl165ld/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl165ld/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1033_manual_ucl-165ld_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-165m67",
+      "manufacturer": "INON",
+      "model": "UCL-165M67",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "165",
+        "dry_weight_kg": 0.14,
+        "buoyancy_kg": -0.073
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl165m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1031_manual_ucl-165m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl165m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl165m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1031_manual_ucl-165m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-330",
+      "manufacturer": "INON",
+      "model": "UCL-330",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "330",
+        "dry_weight_kg": 0.132,
+        "buoyancy_kg": -0.075
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl330/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1032_manual_ucl-330_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl330/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl330/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1032_manual_ucl-330_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-67-ld",
+      "manufacturer": "INON",
+      "model": "UCL-67 LD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "67",
+        "dry_weight_kg": 0.326,
+        "buoyancy_kg": -0.217
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl67ld/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1022_manual_ucl-67_ld_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl67ld/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl67ld/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1022_manual_ucl-67_ld_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-67-m67",
+      "manufacturer": "INON",
+      "model": "UCL-67 M67",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "67",
+        "dry_weight_kg": 0.34,
+        "buoyancy_kg": -0.227
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl67m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1021_manual_ucl-67_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl67m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl67m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1021_manual_ucl-67_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-67-xd",
+      "manufacturer": "INON",
+      "model": "UCL-67 XD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "67",
+        "dry_weight_kg": 0.359,
+        "buoyancy_kg": -0.243
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl-67_xd/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1025_manual_ucl-67_xd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-67_xd/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-67_xd/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1025_manual_ucl-67_xd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-90-ld",
+      "manufacturer": "INON",
+      "model": "UCL-90 LD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "90",
+        "dry_weight_kg": 0.311,
+        "buoyancy_kg": -0.202
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl90ld/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1024_manual_ucl-90_ld_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl90ld/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl90ld/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1024_manual_ucl-90_ld_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-90-m67",
+      "manufacturer": "INON",
+      "model": "UCL-90 M67",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "90",
+        "dry_weight_kg": 0.322,
+        "buoyancy_kg": -0.214
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl90m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1023_manual_ucl-90_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl90m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl90m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1023_manual_ucl-90_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-90-xd",
+      "manufacturer": "INON",
+      "model": "UCL-90 XD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "focal_length_mm": "90",
+        "dry_weight_kg": 0.343,
+        "buoyancy_kg": -0.228
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/ucl-90_xd/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1026_manual_ucl-90_xd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-90_xd/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.focal_length_mm",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/ucl-90_xd/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1026_manual_ucl-90_xd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g100-sd",
+      "manufacturer": "INON",
+      "model": "UCL-G100 SD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.174
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g100.html#ucl-g100_sd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1054_manual_ucl-g100_sd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g100.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g100.html#ucl-g100_sd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1054_manual_ucl-g100_sd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g100-zd",
+      "manufacturer": "INON",
+      "model": "UCL-G100 ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.18
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g100.html#ucl-g100_zd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1057_manual_ucl-g100_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g100.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g100.html#ucl-g100_zd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1057_manual_ucl-g100_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g165-ii-m55",
+      "manufacturer": "INON",
+      "model": "UCL-G165 II M55",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.222,
+        "buoyancy_kg": -0.139
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_m55",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1053_manual_ucl-g165-2_m55_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_m55",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1053_manual_ucl-g165-2_m55_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g165-ii-sd",
+      "manufacturer": "INON",
+      "model": "UCL-G165 II SD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.2,
+        "buoyancy_kg": -0.121
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_sd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1052_manual_ucl-g165-2_sd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_sd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1052_manual_ucl-g165-2_sd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g165-ii-zd",
+      "manufacturer": "INON",
+      "model": "UCL-G165 II ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.211,
+        "buoyancy_kg": -0.129
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_zd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1056_manual_ucl-g165-2_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g165-2.html#ucl-g165-2_zd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1056_manual_ucl-g165-2_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g55-sd",
+      "manufacturer": "INON",
+      "model": "UCL-G55 SD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.184
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g55.html#ucl-g55_sd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1055_manual_ucl-g55_sd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g55.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g55.html#ucl-g55_sd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1055_manual_ucl-g55_sd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ucl-g55-zd",
+      "manufacturer": "INON",
+      "model": "UCL-G55 ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter",
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ucl-g55.html#ucl-g55_zd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1058_manual_ucl-g55_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g55.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ucl-g55.html#ucl-g55_zd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1058_manual_ucl-g55_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ufl-g140-sd",
+      "manufacturer": "INON",
+      "model": "UFL-G140 SD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.3,
+        "buoyancy_kg": -0.153
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ufl-g140.html#ufl-g140_sd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1041_manual_ufl-g140_sd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-g140.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-g140.html#ufl-g140_sd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1041_manual_ufl-g140_sd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ufl-g140-zd",
+      "manufacturer": "INON",
+      "model": "UFL-G140 ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.305,
+        "buoyancy_kg": -0.155
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ufl-g140.html#ufl-g140_zd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1042_manual_ufl-g140_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-g140.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-g140.html#ufl-g140_zd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1042_manual_ufl-g140_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ufl-gr140-pro-zd",
+      "manufacturer": "INON",
+      "model": "UFL-GR140 Pro ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.475,
+        "buoyancy_kg": -0.262
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ufl-gr140.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1044_manual_ufl-gr140p_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-gr140.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1044_manual_ufl-gr140p_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ufl-gr140-zd",
+      "manufacturer": "INON",
+      "model": "UFL-GR140 ZD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.426,
+        "buoyancy_kg": -0.218
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/action/lens/ufl-gr140.html#ufl-gr140_zd",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1043_manual_ufl-gr140_zd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-gr140.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/action/lens/ufl-gr140.html#ufl-gr140_zd",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1043_manual_ufl-gr140_zd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-ufl-m150-zm80",
+      "manufacturer": "INON",
+      "model": "UFL-M150 ZM80",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.066,
+        "buoyancy_kg": -0.041
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/uflm150zm80/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1061_manual_ufl-m150_zm80_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/uflm150zm80/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/uflm150zm80/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1061_manual_ufl-m150_zm80_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-uwl-95-c24-m52",
+      "manufacturer": "INON",
+      "model": "UWL-95 C24 M52",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.605,
+        "buoyancy_kg": -0.388
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1001_manual_uwl-95_c24_m52_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1001_manual_uwl-95_c24_m52_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-uwl-95-c24-m67",
+      "manufacturer": "INON",
+      "model": "UWL-95 C24 M67",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.618,
+        "buoyancy_kg": -0.396
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1002_manual_uwl-95_c24_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/lens/uwl-95_c24_m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1002_manual_uwl-95_c24_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-uwl-95s-m52",
+      "manufacturer": "INON",
+      "model": "UWL-95S M52",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/uwl-95s_m52/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1010_manual_uwl-95s_m52_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_m52/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_m52/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1010_manual_uwl-95s_m52_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-uwl-95s-m67",
+      "manufacturer": "INON",
+      "model": "UWL-95S M67",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/uwl-95s_m67/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1011_manual_uwl-95s_m67_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_m67/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_m67/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1011_manual_uwl-95s_m67_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-uwl-95s-xd",
+      "manufacturer": "INON",
+      "model": "UWL-95S XD",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/lens/uwl-95s_xd/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1009_manual_uwl-95s_xd_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_xd/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_type"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/lens/uwl-95s_xd/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/01_lens/1009_manual_uwl-95s_xd_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-for-eos80d-vc",
+      "manufacturer": "INON",
+      "model": "X-2 for EOS80D VC",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/housing/x2_eos80d/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6021_manual_x-2_for_eos80d_vc_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/housing/x2_eos80d/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/housing/x2_eos80d/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6021_manual_x-2_for_eos80d_vc_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-for-gx9-vc",
+      "manufacturer": "INON",
+      "model": "X-2 for GX9 VC",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.172
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/X2_GX9/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6001_manual_x-2_for_gx9_vc_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/X2_GX9/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6001_manual_x-2_for_gx9_vc_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-r5",
+      "manufacturer": "INON",
+      "model": "X-2 R5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.777
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6051_manual_x-2_r5_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6051_manual_x-2_r5_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-r5-mark-ii",
+      "manufacturer": "INON",
+      "model": "X-2 R5 Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.71
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r5-m2/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6054_manual_x-2_r5-m2_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r5-m2/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6054_manual_x-2_r5-m2_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-r6",
+      "manufacturer": "INON",
+      "model": "X-2 R6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.73
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r6/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6052_manual_x-2_r6_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6052_manual_x-2_r6_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-r6-mark-ii",
+      "manufacturer": "INON",
+      "model": "X-2 R6 Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.71
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r6-m2/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6053_manual_x-2_r6-m2_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6-m2/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6-m2/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6053_manual_x-2_r6-m2_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-x-2-r6-mark-iii",
+      "manufacturer": "INON",
+      "model": "X-2 R6 Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 75,
+        "dry_weight_kg": 1.71
+      },
+      "links": {
+        "product": "https://www.inon.jp/products/housing/x2_r6-m3/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6055_manual_x2_r6-m3_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6-m3/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/products/housing/x2_r6-m3/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/06_housing/6055_manual_x2_r6-m3_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-z-330",
+      "manufacturer": "INON",
+      "model": "Z-330",
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 33,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.637,
+        "buoyancy_kg": -0.048
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0001_manual_z-330_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0001_manual_z-330_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inon-z-330-type2",
+      "manufacturer": "INON",
+      "model": "Z-330 Type2",
+      "equipmentType": "strobe",
+      "attributes": {
+        "guide_number_m": 33,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.635,
+        "buoyancy_kg": -0.061
+      },
+      "links": {
+        "product": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330_type2/top.html",
+        "manual": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0001_manual_z-330_en.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330_type2/spec.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.guide_number_m",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/customer/discontinued/strobe/strobe/z330_type2/top.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.inon.jp/pdf-dl/_userdata/manual/00_strobe/0001_manual_z-330_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}

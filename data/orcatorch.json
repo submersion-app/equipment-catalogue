@@ -1,0 +1,1753 @@
+{
+  "records": [
+    {
+      "id": "orcatorch-d500-plus",
+      "manufacturer": "OrcaTorch",
+      "model": "D500+",
+      "aliases": [
+        "D500"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.216
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D500.html?lang=en-US"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D500.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d510",
+      "manufacturer": "OrcaTorch",
+      "model": "D510",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 900,
+        "burn_time_h": 4,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.313
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D510.html?lang=en-US"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D510.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d511",
+      "manufacturer": "OrcaTorch",
+      "model": "D511",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2200,
+        "beam_type": "spot",
+        "burn_time_h": 3.1667,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.274
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D511.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/2a/2aac6cc37d-d511-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D511.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/2a/2aac6cc37d-d511-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d520",
+      "manufacturer": "OrcaTorch",
+      "model": "D520",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.129
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D520.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/4f/4fbe877e4f-520-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D520.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/4f/4fbe877e4f-520-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-neutral-white",
+      "manufacturer": "OrcaTorch",
+      "model": "D530 Neutral White",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530-neutral-white.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530-neutral-white.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-blue",
+      "manufacturer": "OrcaTorch",
+      "model": "D530-BLUE",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530-blue.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530-blue.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-cold-white",
+      "manufacturer": "OrcaTorch",
+      "model": "D530-Cold White",
+      "aliases": [
+        "D530"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1500,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D530.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/07/07311f50c8-orcatorch-d530.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D530.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/07/07311f50c8-orcatorch-d530.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-green",
+      "manufacturer": "OrcaTorch",
+      "model": "D530-GREEN",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530-green.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530-green.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-red",
+      "manufacturer": "OrcaTorch",
+      "model": "D530-RED",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 210,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530-red.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530-red.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530-uv",
+      "manufacturer": "OrcaTorch",
+      "model": "D530-UV",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530-uv.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530-uv.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/20/20bacd468b-d530-single-colors-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-blue",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-BLUE",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 55,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530v-blue.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530v-blue.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-cold-white",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-Cold White",
+      "aliases": [
+        "D530V"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1200,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.145
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D530V.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D530V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-green",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-GREEN",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 265,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530v-green.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/36/36f3624865-d530v-single-color-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530v-green.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/36/36f3624865-d530v-single-color-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-neutral-white",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-Neutral White",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1000,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.145
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530v-neutral-white.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530v-neutral-white.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-red",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-RED",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 160,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530v-red.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530v-red.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d530v-uv",
+      "manufacturer": "OrcaTorch",
+      "model": "D530V-UV",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d530v-uv.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d530v-uv.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/fb/fbd22e98b7-d530v.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d550",
+      "manufacturer": "OrcaTorch",
+      "model": "D550",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.2
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D550.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/c9/c933134c3a-d550-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D550.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/c9/c933134c3a-d550-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d560",
+      "manufacturer": "OrcaTorch",
+      "model": "D560",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 700,
+        "burn_time_h": 1.1667,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.055
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D560.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/2f/2f525b9df3-d560.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D560.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/2f/2f525b9df3-d560.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d570-gl",
+      "manufacturer": "OrcaTorch",
+      "model": "D570-GL",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1500,
+        "burn_time_h": 1.3333,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.179
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D570-GL.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/28/28a67c1758-d570-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D570-GL.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/28/28a67c1758-d570-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d570-rl",
+      "manufacturer": "OrcaTorch",
+      "model": "D570-RL",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1500,
+        "burn_time_h": 1.85,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.176
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D570-RL.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/28/28a67c1758-d570-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D570-RL.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/28/28a67c1758-d570-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d580",
+      "manufacturer": "OrcaTorch",
+      "model": "D580",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 530,
+        "burn_time_h": 3.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.123
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D580.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/f7/f7158a9d3a-d580-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D580.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/f7/f7158a9d3a-d580-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d611",
+      "manufacturer": "OrcaTorch",
+      "model": "D611",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2400,
+        "burn_time_h": 2.1667,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.58
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D611.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/b2/b2b2ea157f-d611-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D611.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/b2/b2b2ea157f-d611-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d611v",
+      "manufacturer": "OrcaTorch",
+      "model": "D611V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2400,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.58
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D611V.html?lang=en-US"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D611V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d620-v2-0",
+      "manufacturer": "OrcaTorch",
+      "model": "D620 V2.0",
+      "aliases": [
+        "D620"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2700,
+        "burn_time_h": 2.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.681
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D620.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/51/51aea22e13-d620-v20-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D620.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/51/51aea22e13-d620-v20-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d620v",
+      "manufacturer": "OrcaTorch",
+      "model": "D620V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2700,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.681
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D620V.html?lang=en-US"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D620V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d630-v2-0",
+      "manufacturer": "OrcaTorch",
+      "model": "D630 V2.0",
+      "aliases": [
+        "D630"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4600,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 1.42,
+        "buoyancy_kg": -0.6
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D630.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/69/69fc46446f-orcatorch-d630-v202.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D630.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/69/69fc46446f-orcatorch-d630-v202.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d700",
+      "manufacturer": "OrcaTorch",
+      "model": "D700",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1700,
+        "burn_time_h": 1.8333,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.135
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D700.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/25/253f35dc51-d700-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D700.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/25/253f35dc51-d700-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d710",
+      "manufacturer": "OrcaTorch",
+      "model": "D710",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.152
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D710.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/0f/0f97b9e10f-d710-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D710.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/0f/0f97b9e10f-d710-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d710v-mk2",
+      "manufacturer": "OrcaTorch",
+      "model": "D710V MK2",
+      "aliases": [
+        "D710V"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2300,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/d710v-video-light.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/e5/e576f98d95-orcatorch-d710v-mk2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/d710v-video-light.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/e5/e576f98d95-orcatorch-d710v-mk2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d720",
+      "manufacturer": "OrcaTorch",
+      "model": "D720",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D720.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/33/33a9736633-d720-user-manal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D720.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/33/33a9736633-d720-user-manal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d800",
+      "manufacturer": "OrcaTorch",
+      "model": "D800",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2100,
+        "burn_time_h": 3.3333,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.462
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D800.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/13/130ebe9262-d800.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D800.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/13/130ebe9262-d800.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d810",
+      "manufacturer": "OrcaTorch",
+      "model": "D810",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 950,
+        "burn_time_h": 3.1667,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.262
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D810.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/a9/a9a36d1410-d810.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D810.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/a9/a9a36d1410-d810.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d810v",
+      "manufacturer": "OrcaTorch",
+      "model": "D810V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 950,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.262
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D810V.html?lang=en-US"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D810V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d820v",
+      "manufacturer": "OrcaTorch",
+      "model": "D820V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1600,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.25
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D820V.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/11/11e341b22d-d820v-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D820V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/11/11e341b22d-d820v-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d850",
+      "manufacturer": "OrcaTorch",
+      "model": "D850",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2500,
+        "burn_time_h": 3.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.453,
+        "buoyancy_kg": -0.355
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D850.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/65/65d4429e3b-d850-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D850.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/65/65d4429e3b-d850-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d860",
+      "manufacturer": "OrcaTorch",
+      "model": "D860",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4200,
+        "burn_time_h": 1,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.773,
+        "buoyancy_kg": -0.345
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D860-Dive-Light.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/9d/9d03bf2b5b-d860-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D860-Dive-Light.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/9d/9d03bf2b5b-d860-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d900v",
+      "manufacturer": "OrcaTorch",
+      "model": "D900V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2200,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.43,
+        "buoyancy_kg": -0.215
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D900V-Video-Light.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/c3/c332f879d0-d900v-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D900V-Video-Light.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/c3/c332f879d0-d900v-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d910v",
+      "manufacturer": "OrcaTorch",
+      "model": "D910V",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 5000,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.43,
+        "buoyancy_kg": -0.215
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D910V.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/41/41b117d479-d910v-dive-light-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D910V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/41/41b117d479-d910v-dive-light-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d920",
+      "manufacturer": "OrcaTorch",
+      "model": "D920",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 5000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D920.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/ed/ed71c8ddfa-orcatorch-d920-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D920.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/ed/ed71c8ddfa-orcatorch-d920-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-d950v-2-0",
+      "manufacturer": "OrcaTorch",
+      "model": "D950V 2.0",
+      "aliases": [
+        "D950V"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 10500,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 1.065,
+        "buoyancy_kg": -0.495
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/D950V.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/63/63d5403c49-d950v-20-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/D950V.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/63/63d5403c49-d950v-20-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-dc710",
+      "manufacturer": "OrcaTorch",
+      "model": "DC710",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "beam_type": "spot",
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.181
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/dc710.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/61/6161297805-dc710-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/dc710.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/61/6161297805-dc710-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-flexdive-series",
+      "manufacturer": "OrcaTorch",
+      "model": "FlexDive Series",
+      "aliases": [
+        "FlexDive Modular Lighting System"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/flexdive.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/59/59e1caad9f-orcatorch-flexdive-series.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/flexdive.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/59/59e1caad9f-orcatorch-flexdive-series.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-mazu-td01",
+      "manufacturer": "OrcaTorch",
+      "model": "Mazu TD01",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1200,
+        "burn_time_h": 1.75,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.1362
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/mazutd01.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/bf/bf85c02f86-mazu-td01-dive-headlamp-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/mazutd01.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/bf/bf85c02f86-mazu-td01-dive-headlamp-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-orca-7",
+      "manufacturer": "OrcaTorch",
+      "model": "Orca 7",
+      "aliases": [
+        "ORCA7"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "beam_type": "spot",
+        "burn_time_h": 1.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.125
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/orca7.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/b6/b6f33bd4a0-orcatorch-orca7-user-manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/orca7.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/b6/b6f33bd4a0-orcatorch-orca7-user-manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orcatorch-zd710-mk2",
+      "manufacturer": "OrcaTorch",
+      "model": "ZD710 MK2",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.orcatorch.com/product/ZD710.html?lang=en-US",
+        "manual": "https://www.orcatorch.com/uploadfiles/files/06/066c40e9a3-zd710-mk2-user-mannal.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcatorch.com/product/ZD710.html?lang=en-US",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.orcatorch.com/uploadfiles/files/06/066c40e9a3-zd710-mk2-user-mannal.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}

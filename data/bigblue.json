@@ -1,0 +1,3616 @@
+{
+  "records": [
+    {
+      "id": "bigblue-al1200np-ir",
+      "manufacturer": "Bigblue",
+      "model": "AL1200NP-IR",
+      "equipmentType": "light",
+      "attributes": {
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.076,
+        "dry_weight_kg": 0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/infrared-narrow-beamsku-al1200np-ir/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/infrared-narrow-beamsku-al1200np-ir/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1200wp-ir",
+      "manufacturer": "Bigblue",
+      "model": "AL1200WP-IR",
+      "equipmentType": "light",
+      "attributes": {
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.076,
+        "dry_weight_kg": 0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/infrared-wide-beam/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/infrared-wide-beam/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300np",
+      "manufacturer": "Bigblue",
+      "model": "AL1300NP",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.076,
+        "dry_weight_kg": 0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300np/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300np/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300npgs",
+      "manufacturer": "Bigblue",
+      "model": "AL1300NPGS",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "buoyancy_kg": -0.109,
+        "dry_weight_kg": 0.213
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-narrow-beamsku-al1300npgs/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-narrow-beamsku-al1300npgs/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300npgsm",
+      "manufacturer": "Bigblue",
+      "model": "AL1300NPGSM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.095,
+        "dry_weight_kg": 0.188
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-narrow-beam-gsm-with-green-dot-light-black-aqua-or-od-green-sku-al1300npgsm/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-narrow-beam-gsm-with-green-dot-light-black-aqua-or-od-green-sku-al1300npgsm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300npt",
+      "manufacturer": "Bigblue",
+      "model": "AL1300NPT",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.087,
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-narrow-beam-with-tail-switch/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-narrow-beam-with-tail-switch/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300rafo",
+      "manufacturer": "Bigblue",
+      "model": "AL1300RAFO",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1300,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.129,
+        "dry_weight_kg": 0.242
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-auto-flash-off-red-ledsku-al1300rafo/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-auto-flash-off-red-ledsku-al1300rafo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300wp",
+      "manufacturer": "Bigblue",
+      "model": "AL1300WP",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.084,
+        "dry_weight_kg": 0.162
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-lightsku-al1300wp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-lightsku-al1300wp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300wp-videolight",
+      "manufacturer": "Bigblue",
+      "model": "AL1300WP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1300,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.084,
+        "dry_weight_kg": 0.162
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-lightsku-al1300wp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-lightsku-al1300wp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300wpt",
+      "manufacturer": "Bigblue",
+      "model": "AL1300WPT",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.088,
+        "dry_weight_kg": 0.177
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-light-with-tail-switchsku-al1300wpt/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-light-with-tail-switchsku-al1300wpt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300wpt-videolight",
+      "manufacturer": "Bigblue",
+      "model": "AL1300WPT",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1300,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.088,
+        "dry_weight_kg": 0.177
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-light-with-tail-switchsku-al1300wpt/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-wide-beam-light-with-tail-switchsku-al1300wpt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300xwp",
+      "manufacturer": "Bigblue",
+      "model": "AL1300XWP",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.084,
+        "dry_weight_kg": 0.16
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-extra-wide-beam-led-dive-lightsku-al1300xwp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-extra-wide-beam-led-dive-lightsku-al1300xwp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1300xwp-videolight",
+      "manufacturer": "Bigblue",
+      "model": "AL1300XWP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1300,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.084,
+        "dry_weight_kg": 0.16
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-extra-wide-beam-led-dive-lightsku-al1300xwp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-extra-wide-beam-led-dive-lightsku-al1300xwp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1800np-ii",
+      "manufacturer": "Bigblue",
+      "model": "AL1800NP-II",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.113,
+        "dry_weight_kg": 0.235
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1800-lumen-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1800-lumen-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1800wp",
+      "manufacturer": "Bigblue",
+      "model": "AL1800WP",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.12,
+        "dry_weight_kg": 0.228
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1800-lumen-wide-beam-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1800-lumen-wide-beam-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al1800wp-videolight",
+      "manufacturer": "Bigblue",
+      "model": "AL1800WP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1800,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.12,
+        "dry_weight_kg": 0.228
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1800-lumen-wide-beam-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1800-lumen-wide-beam-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al2000xwp-tc",
+      "manufacturer": "Bigblue",
+      "model": "AL2000XWP-TC",
+      "aliases": [
+        "Black Molly VI"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.105,
+        "dry_weight_kg": 0.218
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/black-molly-2000-lumen-video-lightsku-al2000xwp-tc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/black-molly-2000-lumen-video-lightsku-al2000xwp-tc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al250",
+      "manufacturer": "Bigblue",
+      "model": "AL250",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 250
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/250-lumen-narrow-beam-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/250-lumen-narrow-beam-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al2900xwp",
+      "manufacturer": "Bigblue",
+      "model": "AL2900XWP",
+      "aliases": [
+        "Black Molly VII"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2900,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.105,
+        "dry_weight_kg": 0.218
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/black-molly-v-2900-lumen-video-lightsku-al2900xwp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/black-molly-v-2900-lumen-video-lightsku-al2900xwp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al2900xwpb-light",
+      "manufacturer": "Bigblue",
+      "model": "AL2900XWPB",
+      "aliases": [
+        "Black Molly VIIB"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2900,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.105,
+        "dry_weight_kg": 0.218
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-extra-wide-beam-w-built-in-blue-red-lightsku-al2900xwpb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-extra-wide-beam-w-built-in-blue-red-lightsku-al2900xwpb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al2900xwpb",
+      "manufacturer": "Bigblue",
+      "model": "AL2900XWPB",
+      "aliases": [
+        "Black Molly VIIB"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2900,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.105,
+        "dry_weight_kg": 0.218
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-extra-wide-beam-w-built-in-blue-red-lightsku-al2900xwpb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-extra-wide-beam-w-built-in-blue-red-lightsku-al2900xwpb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al450nmt-ii",
+      "manufacturer": "Bigblue",
+      "model": "AL450NMT-II",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 450,
+        "burn_time_h": 4,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.07,
+        "dry_weight_kg": 0.15
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/450-lumen-narrow-beam-dive-lightsku-al450nmt-ii/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/450-lumen-narrow-beam-dive-lightsku-al450nmt-ii/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-al450wmt",
+      "manufacturer": "Bigblue",
+      "model": "AL450WMT",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 450,
+        "burn_time_h": 4,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.074,
+        "dry_weight_kg": 0.16
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/450-lumen-wide-beam-dive-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/450-lumen-wide-beam-dive-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb11000p",
+      "manufacturer": "Bigblue",
+      "model": "CB11000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.273,
+        "dry_weight_kg": 0.654
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-lightsku-cb11000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-lightsku-cb11000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb11000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB11000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.679
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-light-remote-control-ready-with-built-in-blue-lightsku-cb11000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-light-remote-control-ready-with-built-in-blue-lightsku-cb11000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb11000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB11000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.283,
+        "dry_weight_kg": 0.679
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-light-w-remote-control-and-blue-lightsku-cb11000p-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-light-w-remote-control-and-blue-lightsku-cb11000p-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb12000p",
+      "manufacturer": "Bigblue",
+      "model": "CB12000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 12000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.273,
+        "dry_weight_kg": 0.654
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/12-000-lumen-video-light-sku-cb12000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/12-000-lumen-video-light-sku-cb12000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb12000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB12000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 12000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.283,
+        "dry_weight_kg": 0.679
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/12-000-lumen-video-light-remote-control-ready-with-built-in-blue-light-sku-cb12000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/12-000-lumen-video-light-remote-control-ready-with-built-in-blue-light-sku-cb12000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb12000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB12000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 12000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.283,
+        "dry_weight_kg": 0.679
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/12-000-lumen-video-light-w-remote-control-and-blue-light-sku-cb12000pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/12-000-lumen-video-light-w-remote-control-and-blue-light-sku-cb12000pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb16500p",
+      "manufacturer": "Bigblue",
+      "model": "CB16500P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 16500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.317,
+        "dry_weight_kg": 0.776
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/16500-lumen-warm-white-video-lightsku-cb16500p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/16500-lumen-warm-white-video-lightsku-cb16500p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb16500pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB16500PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 16500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.304,
+        "dry_weight_kg": 0.787
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/16500-lumen-video-light-remote-control-ready-w-blue-lightsku-cb16500pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/16500-lumen-video-light-remote-control-ready-w-blue-lightsku-cb16500pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb16500pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB16500PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 16500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.304,
+        "dry_weight_kg": 0.787
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/16500-lumen-video-light-w-remote-control-and-blue-lightsku-cb16500pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/16500-lumen-video-light-w-remote-control-and-blue-lightsku-cb16500pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb33000p",
+      "manufacturer": "Bigblue",
+      "model": "CB33000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 33000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/33000-lumen-warm-white-video-lightsku-cb33000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/33000-lumen-warm-white-video-lightsku-cb33000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb33000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB33000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 33000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/33-000-lumen-video-light-w-built-in-blue-red-led-remote-control-ready-sku-cb33000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/33-000-lumen-video-light-w-built-in-blue-red-led-remote-control-ready-sku-cb33000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb33000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB33000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 33000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/33-000-lumen-remote-control-video-light-w-built-in-blue-red-led-sku-cb33000pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/33-000-lumen-remote-control-video-light-w-built-in-blue-red-led-sku-cb33000pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4000p",
+      "manufacturer": "Bigblue",
+      "model": "CB4000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB4000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB4000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.168
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4000-lumen-video-lightsku-cb4000pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4500p",
+      "manufacturer": "Bigblue",
+      "model": "CB4500P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.168,
+        "dry_weight_kg": 0.393
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4500-lumen-video-light-sku-cb4500p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4500-lumen-video-light-sku-cb4500p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4500pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "CB4500PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.177,
+        "dry_weight_kg": 0.41
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4500-lumen-video-light-w-built-in-blue-red-led-remote-control-ready-sku-cb4500pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4500-lumen-video-light-w-built-in-blue-red-led-remote-control-ready-sku-cb4500pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb4500pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "CB4500PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.177,
+        "dry_weight_kg": 0.41
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4500-lumen-video-light-w-remote-control-and-blue-light-sku-cb4500pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4500-lumen-video-light-w-remote-control-and-blue-light-sku-cb4500pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb60000p",
+      "manufacturer": "Bigblue",
+      "model": "CB60000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 60000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -1.107,
+        "dry_weight_kg": 3.766
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/60000-lumen-warm-white-video-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/60000-lumen-warm-white-video-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb7200p",
+      "manufacturer": "Bigblue",
+      "model": "CB7200P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 7200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.272
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/7200-lumen-video-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/7200-lumen-video-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb7200pb",
+      "manufacturer": "Bigblue",
+      "model": "CB7200PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 7200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.272
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/7200-lumen-video-lightsku-cb7200pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/7200-lumen-video-lightsku-cb7200pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb8000p",
+      "manufacturer": "Bigblue",
+      "model": "CB8000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 8000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.272,
+        "dry_weight_kg": 0.653
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/8000-lumen-video-light-sku-cb8000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/8000-lumen-video-light-sku-cb8000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cb8000pb",
+      "manufacturer": "Bigblue",
+      "model": "CB8000PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 8000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.272,
+        "dry_weight_kg": 0.653
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/8000-lumen-video-light-w-built-in-blue-red-led-sku-cb8000pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/8000-lumen-video-light-w-built-in-blue-red-led-sku-cb8000pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cf1300p",
+      "manufacturer": "Bigblue",
+      "model": "CF1300P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "beam_type": "adjustable",
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.121,
+        "dry_weight_kg": 0.245
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1300-lumen-adjustable-beamsku-cf1300p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1300-lumen-adjustable-beamsku-cf1300p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cf1800p",
+      "manufacturer": "Bigblue",
+      "model": "CF1800P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1800,
+        "beam_type": "adjustable",
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.146,
+        "dry_weight_kg": 0.301
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/1800-lumen-adjustable-beamsku-cf1800p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/1800-lumen-adjustable-beamsku-cf1800p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-cf450m",
+      "manufacturer": "Bigblue",
+      "model": "CF450M",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 450,
+        "beam_type": "adjustable",
+        "burn_time_h": 4,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.081,
+        "dry_weight_kg": 0.193
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/450-lumen-adjustable-beam-dive-lightsku-cf450-ii-copy/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/450-lumen-adjustable-beam-dive-lightsku-cf450-ii-copy/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl1000n",
+      "manufacturer": "Bigblue",
+      "model": "HL1000N",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.074,
+        "dry_weight_kg": 0.205
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-1000n/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-1000n/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl1000xw",
+      "manufacturer": "Bigblue",
+      "model": "HL1000XW",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.076,
+        "dry_weight_kg": 0.207
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-1000xw/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-1000xw/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl1000xw-videolight",
+      "manufacturer": "Bigblue",
+      "model": "HL1000XW",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.076,
+        "dry_weight_kg": 0.207
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-1000xw/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-1000xw/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl1000xwn",
+      "manufacturer": "Bigblue",
+      "model": "HL1000XWN",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.086,
+        "dry_weight_kg": 0.219
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-1000-lumen-extra-wide-beamsku-hl1000xwn/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-1000-lumen-extra-wide-beamsku-hl1000xwn/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl1000xwn-videolight",
+      "manufacturer": "Bigblue",
+      "model": "HL1000XWN",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 1000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.086,
+        "dry_weight_kg": 0.219
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-1000-lumen-extra-wide-beamsku-hl1000xwn/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-1000-lumen-extra-wide-beamsku-hl1000xwn/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl450n",
+      "manufacturer": "Bigblue",
+      "model": "HL450N",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 450,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.056,
+        "dry_weight_kg": 0.187
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-450n/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-450n/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl450xw",
+      "manufacturer": "Bigblue",
+      "model": "HL450XW",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 450,
+        "burn_time_h": 2,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.058,
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-450xw/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-450xw/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-hl450xw-videolight",
+      "manufacturer": "Bigblue",
+      "model": "HL450XW",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 450,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.058,
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/head-light-450xw/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/head-light-450xw/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-rgb-white-ii",
+      "manufacturer": "Bigblue",
+      "model": "RGB-WHITE-II",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.084,
+        "dry_weight_kg": 0.162
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/red-green-blue-white-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/red-green-blue-white-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl2900p",
+      "manufacturer": "Bigblue",
+      "model": "TL2900P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2900,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.188,
+        "dry_weight_kg": 0.359
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-narrow-beam-tech-light-black-blue-or-pink/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-narrow-beam-tech-light-black-blue-or-pink/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl3800p",
+      "manufacturer": "Bigblue",
+      "model": "TL3800P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3800,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.217,
+        "dry_weight_kg": 0.447
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/3800-lumen-narrow-beam-tech-lightsku-tl3800p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/3800-lumen-narrow-beam-tech-lightsku-tl3800p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl3800p-supreme",
+      "manufacturer": "Bigblue",
+      "model": "TL3800P-SUPREME",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3800,
+        "burn_time_h": 3,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.221,
+        "dry_weight_kg": 0.517
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/3800-lumen-tech-light-with-extended-battery-life/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/3800-lumen-tech-light-with-extended-battery-life/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl3800p-supreme-pro",
+      "manufacturer": "Bigblue",
+      "model": "TL3800P-SUPREME-PRO",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3800,
+        "burn_time_h": 5,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.269,
+        "dry_weight_kg": 0.64
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/3800-lumen-tech-light-with-extended-battery-lifesku-tl3800p-supreme-pro/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/3800-lumen-tech-light-with-extended-battery-lifesku-tl3800p-supreme-pro/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl3800pm",
+      "manufacturer": "Bigblue",
+      "model": "TL3800PM",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3800,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.19,
+        "dry_weight_kg": 0.363
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/3800-lumen-narrow-beam-tech-light-tl3800pm-sku-tl3800pm/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/3800-lumen-narrow-beam-tech-light-tl3800pm-sku-tl3800pm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl4000p",
+      "manufacturer": "Bigblue",
+      "model": "TL4000P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4000-lumen-tech-light-backmount-eod-black-blue-or-pink-sku-tl4000p-eod-backmount/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4000-lumen-tech-light-backmount-eod-black-blue-or-pink-sku-tl4000p-eod-backmount/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl4000p-videolight",
+      "manufacturer": "Bigblue",
+      "model": "TL4000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4000-lumen-tech-light-backmount-eod-black-blue-or-pink-sku-tl4000p-eod-backmount/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4000-lumen-tech-light-backmount-eod-black-blue-or-pink-sku-tl4000p-eod-backmount/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl5200p",
+      "manufacturer": "Bigblue",
+      "model": "TL5200P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 5200,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/tl5200-lumen-cave-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/tl5200-lumen-cave-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl8000p-mini",
+      "manufacturer": "Bigblue",
+      "model": "TL8000P-MINI",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8000,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.302,
+        "dry_weight_kg": 0.746
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/8000-lumen-narrow-beam-tech-light-minisku-tl8000p-mini/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/8000-lumen-narrow-beam-tech-light-minisku-tl8000p-mini/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-tl9000p",
+      "manufacturer": "Bigblue",
+      "model": "TL9000P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 9000,
+        "burn_time_h": 2,
+        "depth_rating_m": 150,
+        "buoyancy_kg": -0.313,
+        "dry_weight_kg": 0.83
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-narrow-beam-tech-lightsku-tl9000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-narrow-beam-tech-lightsku-tl9000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl11000p",
+      "manufacturer": "Bigblue",
+      "model": "VL11000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.173,
+        "dry_weight_kg": 0.457
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-lightsku-vl11000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-lightsku-vl11000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl11000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "VL11000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.184,
+        "dry_weight_kg": 0.467
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-light-blue-rc-readysku-vl11000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-light-blue-rc-readysku-vl11000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl11000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "VL11000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.184,
+        "dry_weight_kg": 0.467
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-video-light-blue-rcp-ready/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-video-light-blue-rcp-ready/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl15000p-plus",
+      "manufacturer": "Bigblue",
+      "model": "VL15000P-PLUS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 15000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.242,
+        "dry_weight_kg": 0.619
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/15000-lumen-video-lightskuvl15000p-plus/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/15000-lumen-video-lightskuvl15000p-plus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl15000p-tc-plus",
+      "manufacturer": "Bigblue",
+      "model": "VL15000P-TC-PLUS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 15000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.245,
+        "dry_weight_kg": 0.622
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/15000-lumen-tri-color-video-lightsku-vl15000p-tc-plus/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/15000-lumen-tri-color-video-lightsku-vl15000p-tc-plus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl15000pbrc-plus",
+      "manufacturer": "Bigblue",
+      "model": "VL15000PBRC-PLUS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 15000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.255,
+        "dry_weight_kg": 0.632
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/15000-lumen-video-light-w-built-in-blue-red-led-remote-control-readysku-vl15000pb-rc-plus/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/15000-lumen-video-light-w-built-in-blue-red-led-remote-control-readysku-vl15000pb-rc-plus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl20000p-pro-mini",
+      "manufacturer": "Bigblue",
+      "model": "VL20000P-PRO-MINI",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 20000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.298,
+        "dry_weight_kg": 0.757
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/20000-lumen-video-lightsku-vl20000p-pro-mini/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/20000-lumen-video-lightsku-vl20000p-pro-mini/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl20000p-pro-mini-tc",
+      "manufacturer": "Bigblue",
+      "model": "VL20000P-PRO-MINI-TC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 20000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.313,
+        "dry_weight_kg": 0.772
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/20000-lumen-tri-color-video-lightsku-vl20000p-pro-mini-tc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/20000-lumen-tri-color-video-lightsku-vl20000p-pro-mini-tc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl20000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "VL20000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 20000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.291,
+        "dry_weight_kg": 0.774
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/20000-lumen-video-light-w-built-in-blue-red-led-remote-control-readysku-vl20000pb-rc/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/20000-lumen-video-light-w-built-in-blue-red-led-remote-control-readysku-vl20000pb-rc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl20000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "VL20000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 20000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.291,
+        "dry_weight_kg": 0.774
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/20000-lumen-remote-control-video-light-w-built-in-blue-red-led-sku-vl20000pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/20000-lumen-remote-control-video-light-w-built-in-blue-red-led-sku-vl20000pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl36000p",
+      "manufacturer": "Bigblue",
+      "model": "VL36000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 36000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl36000pb-rc",
+      "manufacturer": "Bigblue",
+      "model": "VL36000PB-RC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 36000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl36000pb-rcp",
+      "manufacturer": "Bigblue",
+      "model": "VL36000PB-RCP",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 36000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.597,
+        "dry_weight_kg": 1.391
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000pb-rcp/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/36000-lumen-pro-video-lightvl36000pb-rcp/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl4600p",
+      "manufacturer": "Bigblue",
+      "model": "VL4600P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4600,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.167,
+        "dry_weight_kg": 0.318
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4600-lumen-video-light-black-blue-or-pink/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4600-lumen-video-light-black-blue-or-pink/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl4600pb",
+      "manufacturer": "Bigblue",
+      "model": "VL4600PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4600,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.167,
+        "dry_weight_kg": 0.318
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4600-lumen-video-light-vl4600pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4600-lumen-video-light-vl4600pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl6200p",
+      "manufacturer": "Bigblue",
+      "model": "VL6200P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 6200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.163,
+        "dry_weight_kg": 0.381
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/6200-lumen-video-lightsku-vl6200p/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/6200-lumen-video-lightsku-vl6200p/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl65000p",
+      "manufacturer": "Bigblue",
+      "model": "VL65000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 65000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -1.107,
+        "dry_weight_kg": 3.766
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/65000-lumen-pro-video-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/65000-lumen-pro-video-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vl9000p-tc",
+      "manufacturer": "Bigblue",
+      "model": "VL9000P-TC",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 9000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.173,
+        "dry_weight_kg": 0.457
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-tri-color-video-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-tri-color-video-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl11000p",
+      "manufacturer": "Bigblue",
+      "model": "VTL11000P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 11000,
+        "burn_time_h": 2.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.203,
+        "dry_weight_kg": 0.548
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-dual-beam-video-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-dual-beam-video-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl11000p-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL11000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 11000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.203,
+        "dry_weight_kg": 0.548
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/11000-lumen-dual-beam-video-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/11000-lumen-dual-beam-video-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl13500p-max",
+      "manufacturer": "Bigblue",
+      "model": "VTL13500P-MAX",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 13500,
+        "burn_time_h": 2.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.245,
+        "dry_weight_kg": 0.686
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/13500-lumen-wide-beam-2900-lumen-spot-beam-blacksku-vtl13500p-max/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/13500-lumen-wide-beam-2900-lumen-spot-beam-blacksku-vtl13500p-max/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl13500p-max-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL13500P-MAX",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 13500,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.245,
+        "dry_weight_kg": 0.686
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/13500-lumen-wide-beam-2900-lumen-spot-beam-blacksku-vtl13500p-max/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/13500-lumen-wide-beam-2900-lumen-spot-beam-blacksku-vtl13500p-max/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl2900p",
+      "manufacturer": "Bigblue",
+      "model": "VTL2900P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2900,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.117,
+        "dry_weight_kg": 0.339
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl2900p-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL2900P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2900,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.117,
+        "dry_weight_kg": 0.339
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl2900pb",
+      "manufacturer": "Bigblue",
+      "model": "VTL2900PB",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2900,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.117,
+        "dry_weight_kg": 0.339
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow-2/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl2900pb-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL2900PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 2900,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.117,
+        "dry_weight_kg": 0.339
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow-2/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/2900-lumen-dual-beam-light-wide-narrow-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl30000p-max",
+      "manufacturer": "Bigblue",
+      "model": "VTL30000P-MAX",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 30000,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.605,
+        "dry_weight_kg": 1.47
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/30000-lumen-dueal-beam-lightvtl30000psku-vtl30000p-max/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/30000-lumen-dueal-beam-lightvtl30000psku-vtl30000p-max/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl30000p-max-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL30000P-MAX",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 30000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.605,
+        "dry_weight_kg": 1.47
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/30000-lumen-dueal-beam-lightvtl30000psku-vtl30000p-max/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/30000-lumen-dueal-beam-lightvtl30000psku-vtl30000p-max/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200p",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4200,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.432
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200p-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.432
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200pb",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200PB",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4200,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.432
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-w-built-in-blue/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-w-built-in-blue/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200pb-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.432
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-w-built-in-blue/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-w-built-in-blue/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200ps",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200PS",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4200,
+        "burn_time_h": 3,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.199,
+        "dry_weight_kg": 0.506
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-supreme-extended-battery-sku-vtl4200ps/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-supreme-extended-battery-sku-vtl4200ps/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl4200ps-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL4200PS",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 4200,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.199,
+        "dry_weight_kg": 0.506
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-supreme-extended-battery-sku-vtl4200ps/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/4200-lumen-dual-beam-light-wide-narrow-supreme-extended-battery-sku-vtl4200ps/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl7000p-max",
+      "manufacturer": "Bigblue",
+      "model": "VTL7000P-MAX",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 7000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/7000-lumen-dual-beam-video-tech-light-side-mountsku-vtl7000p-max-sidemount-eod/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/7000-lumen-dual-beam-video-tech-light-side-mountsku-vtl7000p-max-sidemount-eod/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl7000p-max-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL7000P-MAX",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 7000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/7000-lumen-dual-beam-video-tech-light-side-mountsku-vtl7000p-max-sidemount-eod/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/7000-lumen-dual-beam-video-tech-light-side-mountsku-vtl7000p-max-sidemount-eod/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl8000p-max",
+      "manufacturer": "Bigblue",
+      "model": "VTL8000P-MAX",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 8000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/8000-lumen-dual-beam-video-tech-light-back-mount-eod23-black-blue-or-pink-sku-vtl8000p-max-eod23-backmount/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/8000-lumen-dual-beam-video-tech-light-back-mount-eod23-black-blue-or-pink-sku-vtl8000p-max-eod23-backmount/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl8000p-max-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL8000P-MAX",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 8000,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/8000-lumen-dual-beam-video-tech-light-back-mount-eod23-black-blue-or-pink-sku-vtl8000p-max-eod23-backmount/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/8000-lumen-dual-beam-video-tech-light-back-mount-eod23-black-blue-or-pink-sku-vtl8000p-max-eod23-backmount/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000p",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000P",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 9000,
+        "burn_time_h": 3,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.203,
+        "dry_weight_kg": 0.548
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000p-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000P",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 9000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.203,
+        "dry_weight_kg": 0.548
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-light/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-light/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000p-max",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000P-MAX",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 9000
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-wide-beam-2900-lumen-spot-beam-black/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-wide-beam-2900-lumen-spot-beam-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000p-max-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000P-MAX",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 9000
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-wide-beam-2900-lumen-spot-beam-black/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-wide-beam-2900-lumen-spot-beam-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000pb",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000PB",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 9000,
+        "burn_time_h": 3,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.55
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-lightsku-vtl9000pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-lightsku-vtl9000pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigblue-vtl9000pb-videolight",
+      "manufacturer": "Bigblue",
+      "model": "VTL9000PB",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 9000,
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.205,
+        "dry_weight_kg": 0.55
+      },
+      "links": {
+        "product": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-lightsku-vtl9000pb/"
+      },
+      "sources": [
+        {
+          "url": "https://bigbluedivelights.com/products/9000-lumen-dual-beam-video-tech-lightsku-vtl9000pb/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

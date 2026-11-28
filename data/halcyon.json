@@ -270,6 +270,168 @@
       ]
     },
     {
+      "id": "halcyon-flare-exp",
+      "manufacturer": "Halcyon",
+      "model": "Flare EXP",
+      "equipmentType": "light",
+      "links": {
+        "product": "https://halcyon.net/products/flare-exp-dive-light"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/flare-exp-dive-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-flare-exp-plus",
+      "manufacturer": "Halcyon",
+      "model": "Flare EXP Plus",
+      "aliases": [
+        "Flare EXP+"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "burn_time_h": 2.5,
+        "dry_weight_kg": 0.57
+      },
+      "links": {
+        "product": "https://halcyon.net/products/halcyon-flare-exp-plus-dive-light"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/halcyon-flare-exp-plus-dive-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.burn_time_h",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-focus",
+      "manufacturer": "Halcyon",
+      "model": "Focus",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 300
+      },
+      "links": {
+        "manual": "https://media.halcyon.net/folder/Halcyon-Lights-Manual.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-Lights-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-focus-2-0-corded",
+      "manufacturer": "Halcyon",
+      "model": "Focus 2.0 Corded",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "depth_rating_m": 300
+      },
+      "links": {
+        "product": "https://halcyon.net/products/focus-2-0-primary-light-corded",
+        "manual": "https://media.halcyon.net/folder/Halcyon-Lights-Manual.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/focus-2-0-primary-light-corded",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-Lights-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-focus-2-0-handheld",
+      "manufacturer": "Halcyon",
+      "model": "Focus 2.0 Handheld",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "burn_time_h": 2.5
+      },
+      "links": {
+        "product": "https://halcyon.net/products/halcyon-focus-2-0-primary-light-handheld"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/halcyon-focus-2-0-primary-light-handheld",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-h-50d",
       "manufacturer": "Halcyon",
       "model": "H-50D",
@@ -490,6 +652,143 @@
             "equipmentType",
             "attributes.instrument_type",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-mini-photon",
+      "manufacturer": "Halcyon",
+      "model": "Mini Photon",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://halcyon.net/products/halcyon-photon-and-mini-photon-lights",
+        "manual": "https://media.halcyon.net/folder/Photon-Mini-Photon-User-Manual-v1.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/halcyon-photon-and-mini-photon-lights",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Photon-Mini-Photon-User-Manual-v1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-phaser",
+      "manufacturer": "Halcyon",
+      "model": "Phaser",
+      "aliases": [
+        "Phaser Dive Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.82
+      },
+      "links": {
+        "product": "https://halcyon.net/products/halcyon-phaser-light",
+        "manual": "https://media.halcyon.net/folder/Halcyon_Phaser-Light-Manual-v1.26.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/halcyon-phaser-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon_Phaser-Light-Manual-v1.26.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-photon",
+      "manufacturer": "Halcyon",
+      "model": "Photon",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://halcyon.net/products/halcyon-photon-and-mini-photon-lights",
+        "manual": "https://media.halcyon.net/folder/Photon-Mini-Photon-User-Manual-v1.pdf",
+        "support": "https://halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://halcyon.net/products/halcyon-photon-and-mini-photon-lights",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Photon-Mini-Photon-User-Manual-v1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]
