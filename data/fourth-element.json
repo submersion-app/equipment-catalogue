@@ -1,0 +1,1615 @@
+{
+  "records": [
+    {
+      "id": "fourth-element-3mm-hood-neoprene",
+      "manufacturer": "Fourth Element",
+      "model": "3mm Hood Neoprene",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/3mm-hood-neoprene/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/3mm-hood-neoprene/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-3mm-neoprene-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "3mm Neoprene Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/3mm-neoprene-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/3mm-neoprene-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-4mm-mitts-neoprene",
+      "manufacturer": "Fourth Element",
+      "model": "4mm Mitts Neoprene",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "4"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/4mm-mitts-neoprene/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/4mm-mitts-neoprene/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-5mm-hood-neoprene",
+      "manufacturer": "Fourth Element",
+      "model": "5mm Hood Neoprene",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/5mm-hood-neoprene/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/5mm-hood-neoprene/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-5mm-kevlar-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "5mm Kevlar Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/5mm-kevlar-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/5mm-kevlar-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-5mm-kevlar-hydrolock-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "5mm Kevlar Hydrolock Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5/4"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/5mm-kevlar-hydrolock-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/5mm-kevlar-hydrolock-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-5mm-neoprene-hydrolock-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "5mm Neoprene Hydrolock Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5/4"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/5mm-neoprene-hydrolock-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/5mm-neoprene-hydrolock-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-7mm-cold-water-hood",
+      "manufacturer": "Fourth Element",
+      "model": "7mm Cold Water Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://fourthelement.com/product/7mm-coldwater-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/7mm-coldwater-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-7mm-hood-neoprene",
+      "manufacturer": "Fourth Element",
+      "model": "7mm Hood Neoprene",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://fourthelement.com/product/7mm-hood-neoprene/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/7mm-hood-neoprene/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-7mm-neoprene-hydrolock-mitt",
+      "manufacturer": "Fourth Element",
+      "model": "7mm Neoprene Hydrolock Mitt",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "three_finger"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/7mm-neoprene-hydrolock-mitt/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/7mm-neoprene-hydrolock-mitt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-amphibian-boots",
+      "manufacturer": "Fourth Element",
+      "model": "Amphibian Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5",
+        "sole_type": "hard"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/amphibian-boots/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/amphibian-boots/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-aquanaut-freediving-mask",
+      "manufacturer": "Fourth Element",
+      "model": "Aquanaut Freediving Mask",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://fourthelement.com/product/aquanaut-freediving-mask-contrast/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/aquanaut-freediving-mask-contrast/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-leggings",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic Leggings",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-leggings-2/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-leggings-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-one-piece",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic One Piece",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-one-piece/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-one-piece/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-top",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-top-2/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-top-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-x-jacket",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic X Jacket",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-x-jacket/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-x-jacket/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-x-leggings",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic X Leggings",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-x-leggings/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-x-leggings/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-arctic-x-one-piece",
+      "manufacturer": "Fourth Element",
+      "model": "Arctic X One Piece",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-arctic-x-one-piece/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-arctic-x-one-piece/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-argonaut-3-0",
+      "manufacturer": "Fourth Element",
+      "model": "Argonaut 3.0",
+      "aliases": [
+        "Argonaut 3"
+      ],
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://fourthelement.com/argonaut-3/",
+        "manual": "https://argonaut.fourthelement.com/resources/argonaut-handbook-web.pdf",
+        "support": "https://argonaut.fourthelement.com/repairs-returns"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/argonaut-3/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://argonaut.fourthelement.com/resources/argonaut-handbook-web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://argonaut.fourthelement.com/repairs-returns",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-dry-snorkel",
+      "manufacturer": "Fourth Element",
+      "model": "Dry Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/dry-snorkel-black/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/dry-snorkel-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-float-snorkel",
+      "manufacturer": "Fourth Element",
+      "model": "Float Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "foldable"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/float-freediving-snorkel-black-grey/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/float-freediving-snorkel-black-grey/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-g1-glove-liner",
+      "manufacturer": "Fourth Element",
+      "model": "G1 Glove Liner",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "1.5",
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/g1-glove-liner/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/g1-glove-liner/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-halo-a-r",
+      "manufacturer": "Fourth Element",
+      "model": "Halo A°R",
+      "aliases": [
+        "Halo AR"
+      ],
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "extreme"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-halo-ar/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-halo-ar/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.insulation_level",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-halo-a-r-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "Halo A°R Gloves",
+      "aliases": [
+        "Halo AR Gloves"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/halo-ar-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/halo-ar-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-heavy-duty-dry-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "Heavy Duty Dry Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/heavy-duty-dry-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/heavy-duty-dry-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-hooded-vest-5-3mm",
+      "manufacturer": "Fourth Element",
+      "model": "Hooded Vest 5/3mm",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "5/3",
+        "hooded": true,
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-hooded-vest-5-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-hooded-vest-5-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-j2-base-layer-bra-top",
+      "manufacturer": "Fourth Element",
+      "model": "J2 Base Layer Bra Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "light"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/womens-j2-bra-top/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/fourth-element-undergarments/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.insulation_level"
+          ]
+        },
+        {
+          "url": "https://fourthelement.com/product/womens-j2-bra-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-j2-base-layer-leggings",
+      "manufacturer": "Fourth Element",
+      "model": "J2 Base Layer Leggings",
+      "aliases": [
+        "J2 Leggings"
+      ],
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "light"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-j2-base-layer-leggings/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/fourth-element-undergarments/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.insulation_level"
+          ]
+        },
+        {
+          "url": "https://fourthelement.com/product/mens-j2-base-layer-leggings/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-j2-base-layer-long-sleeve-top",
+      "manufacturer": "Fourth Element",
+      "model": "J2 Base Layer Long Sleeve Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "light"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-j2-long-sleeve-top/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/fourth-element-undergarments/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.insulation_level"
+          ]
+        },
+        {
+          "url": "https://fourthelement.com/product/mens-j2-long-sleeve-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-j2-base-layer-short-sleeve-top",
+      "manufacturer": "Fourth Element",
+      "model": "J2 Base Layer Short Sleeve Top",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "light"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-j2-base-layer-short-sleeve-top/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/fourth-element-undergarments/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.insulation_level"
+          ]
+        },
+        {
+          "url": "https://fourthelement.com/product/mens-j2-base-layer-short-sleeve-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-j2-base-layer-shorts",
+      "manufacturer": "Fourth Element",
+      "model": "J2 Base Layer Shorts",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "light"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-j2-shorts/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/fourth-element-undergarments/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.insulation_level"
+          ]
+        },
+        {
+          "url": "https://fourthelement.com/product/mens-j2-shorts/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-long-sleeve-hydro-t",
+      "manufacturer": "Fourth Element",
+      "model": "Long Sleeve Hydro-T",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-long-sleeve-hydro-t-black/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-long-sleeve-hydro-t-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-navigator-mask",
+      "manufacturer": "Fourth Element",
+      "model": "Navigator Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/navigator-mask-classic-fit-clarity/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/navigator-mask-classic-fit-clarity/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-pelagic-boots",
+      "manufacturer": "Fourth Element",
+      "model": "Pelagic Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/pelagic-boots/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/pelagic-boots/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-proteus-ii-3mm",
+      "manufacturer": "Fourth Element",
+      "model": "Proteus II 3mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-proteus-ii-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-proteus-ii-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-proteus-ii-5mm",
+      "manufacturer": "Fourth Element",
+      "model": "Proteus II 5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-proteus-ii-5mm-diving-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-proteus-ii-5mm-diving-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rec-fin",
+      "manufacturer": "Fourth Element",
+      "model": "Rec Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/rec-fin-black-grey/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/rec-fin-black-grey/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rf-freediving-socks",
+      "manufacturer": "Fourth Element",
+      "model": "RF Freediving Socks",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/rf-socks/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/rf-socks/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rf1-freediving-vest",
+      "manufacturer": "Fourth Element",
+      "model": "RF1 Freediving Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "3",
+        "hooded": true,
+        "vest_layer": "over_suit"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-rf1-freediving-neoprene-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-rf1-freediving-neoprene-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rf1-warm-water-freediving-wetsuit",
+      "manufacturer": "Fourth Element",
+      "model": "RF1 Warm Water Freediving Wetsuit",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-warm-water-freediving-suit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-warm-water-freediving-suit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rf2-cold-water-freediving-wetsuit",
+      "manufacturer": "Fourth Element",
+      "model": "RF2 Cold Water Freediving Wetsuit",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "6/5/4",
+        "suit_style": "two_piece"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-cold-water-freediving-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-cold-water-freediving-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-rock-hopper",
+      "manufacturer": "Fourth Element",
+      "model": "Rock Hopper",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://fourthelement.com/product/rock-hopper/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/rock-hopper/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-scout",
+      "manufacturer": "Fourth Element",
+      "model": "Scout",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/scout-black-skirt-clarity-lens/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/scout-black-skirt-clarity-lens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-seeker-mask",
+      "manufacturer": "Fourth Element",
+      "model": "Seeker Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/seeker-mask-clarity-black/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/seeker-mask-clarity-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-short-sleeve-hydro-t",
+      "manufacturer": "Fourth Element",
+      "model": "Short Sleeve Hydro-T",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/womens-short-sleeve-hydro-t-ocean-blue/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/womens-short-sleeve-hydro-t-ocean-blue/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-splash-snorkel",
+      "manufacturer": "Fourth Element",
+      "model": "Splash Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/splash-snorkel-black/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/splash-snorkel-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-surface-hood-3mm",
+      "manufacturer": "Fourth Element",
+      "model": "Surface Hood 3mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/surface-hood-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/surface-hood-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-surface-suit-4-3mm",
+      "manufacturer": "Fourth Element",
+      "model": "Surface Suit 4/3mm",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-surface-suit-4-3mm/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-surface-suit-4-3mm/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-tech-fin",
+      "manufacturer": "Fourth Element",
+      "model": "Tech Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented",
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/tech-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/tech-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-thermocline-fin-socks",
+      "manufacturer": "Fourth Element",
+      "model": "Thermocline Fin Socks",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://fourthelement.com/product/thermocline-fin-socks/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/thermocline-fin-socks/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-thermocline-hood",
+      "manufacturer": "Fourth Element",
+      "model": "Thermocline Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://fourthelement.com/product/thermocline-hood/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/thermocline-hood/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-thermocline-hood-with-skirt",
+      "manufacturer": "Fourth Element",
+      "model": "Thermocline Hood with Skirt",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://fourthelement.com/product/thermocline-hood-with-skirt/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/thermocline-hood-with-skirt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-thermocline-one-piece",
+      "manufacturer": "Fourth Element",
+      "model": "Thermocline One Piece",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-thermocline-one-piece-3/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-thermocline-one-piece-3/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-thermocline-vest",
+      "manufacturer": "Fourth Element",
+      "model": "Thermocline Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-thermocline-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-thermocline-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-x-core-vest",
+      "manufacturer": "Fourth Element",
+      "model": "X-Core Vest",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "insulation_level": "heavy"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/mens-x-core-vest/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-x-core-vest/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.insulation_level",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xenos-arc-3mm",
+      "manufacturer": "Fourth Element",
+      "model": "Xenos ARC 3mm",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-xenos-arc-3mm-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-xenos-arc-3mm-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xenos-arc-5mm",
+      "manufacturer": "Fourth Element",
+      "model": "Xenos ARC 5mm",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-xenos-arc-5mm-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-xenos-arc-5mm-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xenos-arc-7mm",
+      "manufacturer": "Fourth Element",
+      "model": "Xenos ARC 7mm",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-xenos-arc-7mm-wetsuit/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-xenos-arc-7mm-wetsuit/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xerotherm-gloves",
+      "manufacturer": "Fourth Element",
+      "model": "Xerotherm Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/xerotherm-gloves/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/xerotherm-gloves/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xerotherm-leggings",
+      "manufacturer": "Fourth Element",
+      "model": "Xerotherm Leggings",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-xerotherm-leggings-blk/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-xerotherm-leggings-blk/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-element-xerotherm-long-sleeve-top",
+      "manufacturer": "Fourth Element",
+      "model": "Xerotherm Long Sleeve Top",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://fourthelement.com/product/mens-xerotherm-long-sleeve-top/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/mens-xerotherm-long-sleeve-top/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

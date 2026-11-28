@@ -1,0 +1,4254 @@
+{
+  "records": [
+    {
+      "id": "nauticam-230mm-optical-glass-wide-angle-port-ii",
+      "manufacturer": "Nauticam",
+      "model": "230mm Optical-Glass Wide Angle Port II",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.67,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/230mm-optical-glass-fisheye-dome-port-ii",
+        "manual": "https://drive.google.com/file/d/1ALGikiIx5Jx0GTaHufBnipdI50jqBof1/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/230mm-optical-glass-fisheye-dome-port-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ALGikiIx5Jx0GTaHufBnipdI50jqBof1/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-4-33-acrylic-fisheye-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "4.33'' Acrylic Fisheye Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/4-33-acrylic-dome-port",
+        "manual": "https://drive.google.com/file/d/1_zY6aDndbH5IyjgQRlgsqeljRdo6f9sB/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/4-33-acrylic-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1_zY6aDndbH5IyjgQRlgsqeljRdo6f9sB/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-4-33-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "4.33'' Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/e-mount-4-33-fisheye-port-for-sel16f28-with-fisheye-converter-vcl-ecf1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/e-mount-4-33-fisheye-port-for-sel16f28-with-fisheye-converter-vcl-ecf1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-arri-alexa-35-camera-housing",
+      "manufacturer": "Nauticam",
+      "model": "ARRI ALEXA 35 Camera Housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 11.6,
+        "depth_rating_m": 80
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-arri-alexa-35-camera-housing-excl-port-and-extension"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-arri-alexa-35-camera-housing-excl-port-and-extension",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-cmc-1",
+      "manufacturer": "Nauticam",
+      "model": "CMC-1",
+      "aliases": [
+        "Compact Macro Convertor 1"
+      ],
+      "equipmentType": "lens",
+      "links": {
+        "product": "https://www.nauticam.com/products/compact-macro-convertor-1-cmc-1-4-5x-magnification"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/compact-macro-convertor-1-cmc-1-4-5x-magnification",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-cmc-2",
+      "manufacturer": "Nauticam",
+      "model": "CMC-2",
+      "aliases": [
+        "Compact Macro Convertor 2"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/compact-macro-convertor-2-cmc-2-2-8x-magnification"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/compact-macro-convertor-2-cmc-2-2-8x-magnification",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-e16-pancake-port",
+      "manufacturer": "Nauticam",
+      "model": "E16 Pancake Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/e16-pancake-port-with-67mm-thread"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/e16-pancake-port-with-67mm-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-fcp",
+      "manufacturer": "Nauticam",
+      "model": "FCP",
+      "aliases": [
+        "FCP-1",
+        "N120/N100 Fisheye Conversion Port"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 3.2,
+        "buoyancy_kg": -0.4
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-n100-fisheye-conversion-port-with-integrated-float-collar-fcp-170-deg-fov-with-compatible-28mm-lenses",
+        "manual": "https://drive.google.com/file/d/1lnSX-BA0M1Z_u9VqoMYyaAQmUK6JhHR8/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-n100-fisheye-conversion-port-with-integrated-float-collar-fcp-170-deg-fov-with-compatible-28mm-lenses",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1lnSX-BA0M1Z_u9VqoMYyaAQmUK6JhHR8/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-insta360-x5-housing",
+      "manufacturer": "Nauticam",
+      "model": "Insta360 X5 Housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 0.762
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-housing-for-insta360-x5",
+        "manual": "https://drive.google.com/file/d/1ILAE1oVs_-0zXeJAysQkvsT4lE69nRhE/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-housing-for-insta360-x5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ILAE1oVs_-0zXeJAysQkvsT4lE69nRhE/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-mfo-1",
+      "manufacturer": "Nauticam",
+      "model": "MFO-1",
+      "aliases": [
+        "Mid-range Focus Optimizer 1"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 0.218,
+        "buoyancy_kg": -0.15,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/mid-range-focus-optimizer-1-mfo-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/mid-range-focus-optimizer-1-mfo-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-mfo-3ii",
+      "manufacturer": "Nauticam",
+      "model": "MFO-3II",
+      "aliases": [
+        "Mid-range Focus Optimizer 3-II"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 0.602,
+        "buoyancy_kg": -0.12,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/mid-range-focus-optimizer-3-mfo-3"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/mid-range-focus-optimizer-3-mfo-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-mwl-1",
+      "manufacturer": "Nauticam",
+      "model": "MWL-1",
+      "aliases": [
+        "Macro to Wide Angle Lens 1"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 1.2,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-to-wide-angle-lens-1-mwl-1-150-deg-fov-with-full-frame-60mm-macro-lens"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-to-wide-angle-lens-1-mwl-1-150-deg-fov-with-full-frame-60mm-macro-lens",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-140mm-glass-fisheye-port-with-removable-shade-ii",
+      "manufacturer": "Nauticam",
+      "model": "N100 140mm Glass Fisheye Port with Removable Shade II",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-140mm-glass-fisheye-port-with-removable-shade-ii"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-140mm-glass-fisheye-port-with-removable-shade-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-180mm-optical-glass-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N100 180mm Optical-Glass Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-180mm-optical-glass-wide-angle-port",
+        "manual": "https://drive.google.com/file/d/1SGiL6B6U6gjdRf8pAVcGD3l42KOo-j04/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-180mm-optical-glass-wide-angle-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1SGiL6B6U6gjdRf8pAVcGD3l42KOo-j04/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-13-with-67mm-thread",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 13 with 67mm Thread",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-13-with-67mm-thread"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-13-with-67mm-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-23",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 23",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-23",
+        "manual": "https://drive.google.com/file/d/1CtnIOB3BWNfS3UrP13zEe2RWgRKqJ2RE/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-23",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1CtnIOB3BWNfS3UrP13zEe2RWgRKqJ2RE/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-29",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 29",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-27-for-nikkor-z-dx-16-50mm-f-3-5-6-3-vr",
+        "manual": "https://drive.google.com/file/d/1pzeS17C540ma_WCULuMDW5fdL0_49HNS/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-27-for-nikkor-z-dx-16-50mm-f-3-5-6-3-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1pzeS17C540ma_WCULuMDW5fdL0_49HNS/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-32",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 32",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-32-for-sony-fe-28mm-f2-to-use-with-83201-wwl-1-for-na-a7ii-a9",
+        "manual": "https://drive.google.com/file/d/1yOkAKabiXypMvwKPpNdxC_MLTR55yu8q/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-32-for-sony-fe-28mm-f2-to-use-with-83201-wwl-1-for-na-a7ii-a9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1yOkAKabiXypMvwKPpNdxC_MLTR55yu8q/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-45-with-focus-knob",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 45 with Focus Knob",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-45-with-focus-knob",
+        "manual": "https://drive.google.com/file/d/1eqjAuRyQbazThYDkdThLO0zsoLvzdktJ/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-45-with-focus-knob",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1eqjAuRyQbazThYDkdThLO0zsoLvzdktJ/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-50",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 50",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-50",
+        "manual": "https://drive.google.com/file/d/1RecHT0-KgknqqnDYm8x507BKyvykLYWK/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-50",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1RecHT0-KgknqqnDYm8x507BKyvykLYWK/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-66-with-m77-thread",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 66 with M77 Thread",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.58,
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-66-with-m77-thread-for-sony-fe-28-70mm-f3-5-5-6-oss-for-na-a7ii-a9",
+        "manual": "https://drive.google.com/file/d/1k_qrNake2o65aU9lqExhGks4qKTrxBVU/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-66-with-m77-thread-for-sony-fe-28-70mm-f3-5-5-6-oss-for-na-a7ii-a9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1k_qrNake2o65aU9lqExhGks4qKTrxBVU/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-flat-port-74-with-m77-thread",
+      "manufacturer": "Nauticam",
+      "model": "N100 Flat Port 74 With M77 Thread",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-flat-port-74-with-m77-thread-for-sony-fe-28-70mm-f3-5-5-6-oss-for-na-a7",
+        "manual": "https://drive.google.com/file/d/1k_qrNake2o65aU9lqExhGks4qKTrxBVU/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-flat-port-74-with-m77-thread-for-sony-fe-28-70mm-f3-5-5-6-oss-for-na-a7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1k_qrNake2o65aU9lqExhGks4qKTrxBVU/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-macro-port-105",
+      "manufacturer": "Nauticam",
+      "model": "N100 Macro Port 105",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-macro-port-105-for-sony-fe-90mm-f2-8-macro-g-oss-for-na-a7ii-a9"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-macro-port-105-for-sony-fe-90mm-f2-8-macro-g-oss-for-na-a7ii-a9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-macro-port-110",
+      "manufacturer": "Nauticam",
+      "model": "N100 Macro Port 110",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-macro-port-110-for-sony-fe-90mm-f2-8-macro-g-oss-for-a7-r-s",
+        "manual": "https://drive.google.com/file/d/1vnHE0Fbi8x3zB_0D5Tg2SeBror4CoKBv/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-macro-port-110-for-sony-fe-90mm-f2-8-macro-g-oss-for-a7-r-s",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1vnHE0Fbi8x3zB_0D5Tg2SeBror4CoKBv/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-macro-port-125",
+      "manufacturer": "Nauticam",
+      "model": "N100 Macro Port 125",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-macro-port-125-for-sony-fe-100mm-f2-8",
+        "manual": "https://drive.google.com/file/d/1_3vacJjSNmTb2l1sgxAu5BnoPZCV4lA9/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-macro-port-125-for-sony-fe-100mm-f2-8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1_3vacJjSNmTb2l1sgxAu5BnoPZCV4lA9/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-macro-port-125-with-buoyancy-collar",
+      "manufacturer": "Nauticam",
+      "model": "N100 Macro Port 125 with Buoyancy Collar",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-macro-port-125-for-sony-fe-100mm-f2-8-with-buoyancy-collar"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-macro-port-125-for-sony-fe-100mm-f2-8-with-buoyancy-collar",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n100-macro-port-55",
+      "manufacturer": "Nauticam",
+      "model": "N100 Macro Port 55",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.36,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-macro-port-55",
+        "manual": "https://drive.google.com/file/d/1YkIuPqhAiGD3H3u_ZjE9SPi_zCUV9Ntb/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-macro-port-55",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1YkIuPqhAiGD3H3u_ZjE9SPi_zCUV9Ntb/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-140mm-optical-glass-fisheye-port-with-removable-shade-ii",
+      "manufacturer": "Nauticam",
+      "model": "N120 140mm Optical Glass Fisheye Port with Removable Shade II",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-140mm-optical-glass-fisheye-port-with-removable-shade-ii"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-140mm-optical-glass-fisheye-port-with-removable-shade-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-140mm-optical-glass-fisheye-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N120 140mm Optical-Glass Fisheye Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.45,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-140mm-optical-glass-fisheye-port-with-removable-shade"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-140mm-optical-glass-fisheye-port-with-removable-shade",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-180mm-optical-glass-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N120 180mm Optical-Glass Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "dry_weight_kg": 1.34,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/180mm-optical-glass-wide-angle-port",
+        "manual": "https://drive.google.com/file/d/1m7LccrI7JzwY4IKqdg32joUedn3yU8KI/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/180mm-optical-glass-wide-angle-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1m7LccrI7JzwY4IKqdg32joUedn3yU8KI/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-8-5-acrylic-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N120 8.5'' Acrylic Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/8-5-acrylic-dome-port-with-shade-and-neoprene-cover",
+        "manual": "https://drive.google.com/file/d/1lKDJypj0KoA8EnZoUS1dd_zmxnc4Fxsf/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/8-5-acrylic-dome-port-with-shade-and-neoprene-cover",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1lKDJypj0KoA8EnZoUS1dd_zmxnc4Fxsf/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-flat-port-27",
+      "manufacturer": "Nauticam",
+      "model": "N120 Flat Port 27",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-flat-port-27-for-canon-rf-24-50mm-f4-5-6-3-is-stm"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-flat-port-27-for-canon-rf-24-50mm-f4-5-6-3-is-stm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-105-m67",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 105 (M67)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-105-m67"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-105-m67",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-115-m67",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 115 (M67)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-115-m67"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-115-m67",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-12",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 12",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-12",
+        "manual": "https://drive.google.com/file/d/1pGtqt_r6TY5ZLqlFgf0m84iwR1KSSP4N/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-12",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1pGtqt_r6TY5ZLqlFgf0m84iwR1KSSP4N/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-31-bm",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 31 (BM)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-31-bm-for-nikon-z-24-50mm"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-31-bm-for-nikon-z-24-50mm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-41",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 41",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-41",
+        "manual": "https://drive.google.com/file/d/1PxaaMC9wozHWlCsN1R8xpeLQIE4VROGJ/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-41",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1PxaaMC9wozHWlCsN1R8xpeLQIE4VROGJ/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-47-bm",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 47 (BM)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-47-bm-for-canon-rf-24-50mm"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-47-bm-for-canon-rf-24-50mm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-6",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 6",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-6",
+        "manual": "https://drive.google.com/file/d/1wQzocgQ8tSTH8GraPOi_G3Sen0hulUxo/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1wQzocgQ8tSTH8GraPOi_G3Sen0hulUxo/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-60",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 60",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-60",
+        "manual": "https://drive.google.com/file/d/1GcVNu2Q__JA0f4C4-57-Ap5ZJ2D9ZVqI/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-60",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1GcVNu2Q__JA0f4C4-57-Ap5ZJ2D9ZVqI/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-80",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 80",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-80",
+        "manual": "https://drive.google.com/file/d/1JZlj4ToA6tpJuQNeMGccj94gdyXhdSb6/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-80",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JZlj4ToA6tpJuQNeMGccj94gdyXhdSb6/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-87",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 87",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-87",
+        "manual": "https://drive.google.com/file/d/16pTFpzwobjG9YzrnA1k08UZNleWBA9QL/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-87",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/16pTFpzwobjG9YzrnA1k08UZNleWBA9QL/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-94",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 94",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 150,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-94",
+        "manual": "https://drive.google.com/file/d/1XJyV1Fe6lV-1ndghDguYCxsmjUV8jG3b/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-94",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1XJyV1Fe6lV-1ndghDguYCxsmjUV8jG3b/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n120-macro-port-94-with-buoyancy-collar-m67",
+      "manufacturer": "Nauticam",
+      "model": "N120 Macro Port 94 with Buoyancy Collar (M67)",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-macro-port-94-with-buoyancy-collar-m67"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-macro-port-94-with-buoyancy-collar-m67",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-180mm-optical-glass-flat-port-65",
+      "manufacturer": "Nauticam",
+      "model": "N200 180mm Optical-Glass Flat Port 65",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 40,
+        "dry_weight_kg": 2.78,
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-180mm-glass-flat-port-depth-rating-40m"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-180mm-glass-flat-port-depth-rating-40m",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-250mm-optical-glass-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N200 250mm Optical-Glass Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 45,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-250mm-optical-glass-wide-angle-port-depth-rating-45m"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-250mm-optical-glass-wide-angle-port-depth-rating-45m",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-250mm-optical-glass-wide-angle-dome-port-deep-version",
+      "manufacturer": "Nauticam",
+      "model": "N200 250mm Optical-Glass Wide-Angle Dome Port (Deep Version)",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-250mm-optical-glass-wide-angle-port-deep-version-depth-rating-100m"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-250mm-optical-glass-wide-angle-port-deep-version-depth-rating-100m",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-8-5-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N200 8.5'' Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-8-5-acrylic-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-8-5-acrylic-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-macro-port-40",
+      "manufacturer": "Nauticam",
+      "model": "N200 Macro Port 40",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-macro-port-40-with-m67-thread"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-macro-port-40-with-m67-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n200-wacp-2",
+      "manufacturer": "Nauticam",
+      "model": "N200 WACP-2",
+      "aliases": [
+        "N200 0.57x Wide Angle Conversion Port - 2"
+      ],
+      "equipmentType": "lens",
+      "links": {
+        "product": "https://www.nauticam.com/products/n200-0-57x-wide-angle-conversion-port-2-wacp-2-140-deg-fov-with-compatible-14mm-lenes-incl-float-collar"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n200-0-57x-wide-angle-conversion-port-2-wacp-2-140-deg-fov-with-compatible-14mm-lenes-incl-float-collar",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-3-5-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N50 3.5'' Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n50-3-5-acrylic-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n50-3-5-acrylic-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-short-port-17-with-bayonet-mount",
+      "manufacturer": "Nauticam",
+      "model": "N50 Short Port 17 with Bayonet Mount",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n50-short-port-17-with-bayonet-mount"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n50-short-port-17-with-bayonet-mount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-short-port-22-with-bayonet-mount",
+      "manufacturer": "Nauticam",
+      "model": "N50 Short Port 22 with Bayonet Mount",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n50-short-port-22-with-bayonet-mount",
+        "manual": "https://drive.google.com/open?id=1TvAiyjBZr37FO0fceSj7Pcsu9l536vww"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n50-short-port-22-with-bayonet-mount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/open?id=1TvAiyjBZr37FO0fceSj7Pcsu9l536vww",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-short-port-with-bayonet-mount",
+      "manufacturer": "Nauticam",
+      "model": "N50 Short Port with Bayonet Mount",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.nauticam.com/products/m50-short-port-with-bayonet-mount-to-use-with-wwl-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/m50-short-port-with-bayonet-mount-to-use-with-wwl-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-short-port-with-m67-thread",
+      "manufacturer": "Nauticam",
+      "model": "N50 Short Port with M67 Thread",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n50-short-port-with-m67-thread-for-wet-wide-angle-lenses-widest-focal-length-only"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n50-short-port-with-m67-thread-for-wet-wide-angle-lenses-widest-focal-length-only",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n50-standard-port",
+      "manufacturer": "Nauticam",
+      "model": "N50 Standard Port",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.nauticam.com/products/n50-standard-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n50-standard-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-140mm-optical-glass-fisheye-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N85 140mm Optical-Glass Fisheye Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-140mm-optical-glass-fisheye-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-140mm-optical-glass-fisheye-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-4-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N85 4'' Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/4-wide-angle-port-for-olympus-m-zuiko-digital-ed-9-18mm-f4-0-5-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/4-wide-angle-port-for-olympus-m-zuiko-digital-ed-9-18mm-f4-0-5-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-4-33-acrylic-fisheye-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N85 4.33'' Acrylic Fisheye Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/4-33-dome-port-for-lumix-g-fisheye-8mm-f3-5"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/4-33-dome-port-for-lumix-g-fisheye-8mm-f3-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-6-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N85 6'' Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/6-wide-angle-port-for-lumix-g-vario-7-14mm-f4-asph"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/6-wide-angle-port-for-lumix-g-vario-7-14mm-f4-asph",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-7-acrylic-wide-angle-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "N85 7\" Acrylic Wide-Angle Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/7-acrylic-dome-port-for-sony-e-mount-10-18mm-f4"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/7-acrylic-dome-port-for-sony-e-mount-10-18mm-f4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-120",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 120",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-macro-port-120",
+        "manual": "https://drive.google.com/file/d/1xulxzVJv1jNKafcRXBz22TefO4Pns5t5"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-macro-port-120",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1xulxzVJv1jNKafcRXBz22TefO4Pns5t5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-35",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 35",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-35-for-panasonic-lumix-g-x-vario-pz-14-42mm-lens-with-m67-thread"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-35-for-panasonic-lumix-g-x-vario-pz-14-42mm-lens-with-m67-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-40-with-knob",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 40 with Knob",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-macro-port-40-with-knob-for-selp1650-to-use-on-wwl-c-wwl-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-macro-port-40-with-knob-for-selp1650-to-use-on-wwl-c-wwl-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-45",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 45",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-45-for-leica-dg-macro-elmarit-45mm-f2-8-asph"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-45-for-leica-dg-macro-elmarit-45mm-f2-8-asph",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-45-with-focus-zoom-knob",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 45 with Focus/Zoom Knob",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-45-with-focus-zoom-knob-for-sony-e-mount-30mm-f-3-5-macro-sony-e-mount-pz-16-50mm-f3-5-5-6-oss"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-45-with-focus-zoom-knob-for-sony-e-mount-30mm-f-3-5-macro-sony-e-mount-pz-16-50mm-f3-5-5-6-oss",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-56-with-focus-knob",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 56 with Focus Knob",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-macro-port-56-with-focus-knob"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-macro-port-56-with-focus-knob",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-macro-port-65",
+      "manufacturer": "Nauticam",
+      "model": "N85 Macro Port 65",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/macro-port-65-for-olympus-m-zuiko-digital-ed-60mm-f2-8-macro-with-m67-thread",
+        "manual": "https://drive.google.com/file/d/1EU-ByaIP8JWAYlPM122WNuwVbF6iKvNt/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/macro-port-65-for-olympus-m-zuiko-digital-ed-60mm-f2-8-macro-with-m67-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1EU-ByaIP8JWAYlPM122WNuwVbF6iKvNt/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-pancake-port-24-with-bayonet-mount",
+      "manufacturer": "Nauticam",
+      "model": "N85 Pancake Port 24 (With Bayonet Mount)",
+      "equipmentType": "port",
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-pancake-port-24-with-m67-thread",
+        "manual": "https://drive.google.com/file/d/1nAycHi9sZBJWVW_c2SHFz9joz_CozL4M/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-pancake-port-24-with-m67-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1nAycHi9sZBJWVW_c2SHFz9joz_CozL4M/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-n85-power-zoom-macro-port-29",
+      "manufacturer": "Nauticam",
+      "model": "N85 Power Zoom Macro Port 29",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 100,
+        "port_type": "macro"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n85-power-zoom-macro-port-29-to-use-with-83201-wwl-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n85-power-zoom-macro-port-29-to-use-with-83201-wwl-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a6700",
+      "manufacturer": "Nauticam",
+      "model": "NA-A6700",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a6700-housing-for-sony-a6700-camera",
+        "manual": "https://drive.google.com/file/d/1E5akXHEWqhHis8nQxOnYlju5m_KEeoln/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a6700-housing-for-sony-a6700-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1E5akXHEWqhHis8nQxOnYlju5m_KEeoln/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7c",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7C",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.78
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7c-housing-for-sony-a7c-camera",
+        "manual": "https://drive.google.com/file/d/1G7g0E13iKPg6YxH7nhaT2zXNfimdIWgt/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7c-housing-for-sony-a7c-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1G7g0E13iKPg6YxH7nhaT2zXNfimdIWgt/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7cii",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7CII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.9
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7cii-housing-for-sony-a7cii-r-camera",
+        "manual": "https://drive.google.com/file/d/1U-EKcUpFyoksptRp6Qw7u6Npqc0BXPZp/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7cii-housing-for-sony-a7cii-r-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1U-EKcUpFyoksptRp6Qw7u6Npqc0BXPZp/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7rv",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7RV",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7rv-housing-for-sony-%ce%b17r-v-camera",
+        "manual": "https://drive.google.com/file/d/1RD5Po2KT7upVSHm6s28VN0rBx-bVP8Xa/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7rv-housing-for-sony-%ce%b17r-v-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1RD5Po2KT7upVSHm6s28VN0rBx-bVP8Xa/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7rvi",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7RVI",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.86
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7rvi-housing-for-sony-%ce%b17rvi-camera",
+        "manual": "https://drive.google.com/file/d/1P2uUOCO4nRqyP5gqhGpAhhZJKM4JgcIg/view"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7rvi-housing-for-sony-%ce%b17rvi-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1P2uUOCO4nRqyP5gqhGpAhhZJKM4JgcIg/view",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7siii",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7SIII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7siii-housing-for-sony-a7siii-camera",
+        "manual": "https://drive.google.com/file/d/1H1dYkK44kz8tLJ9wwY4y7HwnBLwpxeZ1/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7siii-housing-for-sony-a7siii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1H1dYkK44kz8tLJ9wwY4y7HwnBLwpxeZ1/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-a7v",
+      "manufacturer": "Nauticam",
+      "model": "NA-A7V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a7v-housing-for-sony-%ce%b17-v-camera",
+        "manual": "https://drive.google.com/file/d/1Sk4k5BzIEmEcV7mt43EYGvBbXUHDpOFy/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a7v-housing-for-sony-%ce%b17-v-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Sk4k5BzIEmEcV7mt43EYGvBbXUHDpOFy/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-c400",
+      "manufacturer": "Nauticam",
+      "model": "NA-C400",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 80,
+        "dry_weight_kg": 6.64
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-c400-housing-for-canon-c400-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-c400-housing-for-canon-c400-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-c50",
+      "manufacturer": "Nauticam",
+      "model": "NA-C50",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 3.74
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-c50-housing-for-canon-c50-camera",
+        "manual": "https://drive.google.com/file/d/1KmEj8Ymwy9G0JxsoV8gMUHuCbZ9K6QRm/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-c50-housing-for-canon-c50-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1KmEj8Ymwy9G0JxsoV8gMUHuCbZ9K6QRm/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-cv1",
+      "manufacturer": "Nauticam",
+      "model": "NA-CV1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-cv1-for-canon-powershot-v1-digital-camera",
+        "manual": "https://drive.google.com/file/d/1n90KxIUkF7tSG_1U7rNPyNsYNna4eRs9/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-cv1-for-canon-powershot-v1-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1n90KxIUkF7tSG_1U7rNPyNsYNna4eRs9/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-e2f-cinema",
+      "manufacturer": "Nauticam",
+      "model": "NA-E2F Cinema",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.58
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-e2f-cinema-housing-for-z-cam-e2-s6-f6-f8-cinema-camera",
+        "manual": "https://drive.google.com/file/d/10PAeO65tP0D6rc0gEm2BLDd5x7vcmW-4/view"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-e2f-cinema-housing-for-z-cam-e2-s6-f6-f8-cinema-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/10PAeO65tP0D6rc0gEm2BLDd5x7vcmW-4/view",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-fx3",
+      "manufacturer": "Nauticam",
+      "model": "NA-FX3",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.97
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-fx3-housing-for-sony-fx3-full-frame-cinema-line-camera",
+        "manual": "https://drive.google.com/file/d/1Zmk-jhVh-aZgRSu1lVPw1mPEgQRx5Rzn/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-fx3-housing-for-sony-fx3-full-frame-cinema-line-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Zmk-jhVh-aZgRSu1lVPw1mPEgQRx5Rzn/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-fx5",
+      "manufacturer": "Nauticam",
+      "model": "NA-FX5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.1
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-na-fx5-housing-for-sony-fx5-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-na-fx5-housing-for-sony-fx5-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-g7xiii",
+      "manufacturer": "Nauticam",
+      "model": "NA-G7XIII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.95
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-g7xiii-housing-for-canon-powershot-g7x-mark-iii-camera",
+        "manual": "https://drive.google.com/file/d/1zmEMZCVvzjowrlFU01bJCTKBMPk8vUx4/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-g7xiii-housing-for-canon-powershot-g7x-mark-iii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1zmEMZCVvzjowrlFU01bJCTKBMPk8vUx4/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-gfx100ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-GFX100II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.4
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-gfx100ii-housing-for-fujifilm-gfx100ii-camera",
+        "manual": "https://drive.google.com/file/d/18Xg2wa_i4cHCWwaDY4TV3oqzodhdpKpx/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-gfx100ii-housing-for-fujifilm-gfx100ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/18Xg2wa_i4cHCWwaDY4TV3oqzodhdpKpx/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-gfx100s",
+      "manufacturer": "Nauticam",
+      "model": "NA-GFX100S",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.23
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-gfx100s-housing-for-fujifilm-gfx100s-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-gfx100s-housing-for-fujifilm-gfx100s-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-gh6",
+      "manufacturer": "Nauticam",
+      "model": "NA-GH6",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.8
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-gh6-housing-for-panasonic-lumix-gh6-camera",
+        "manual": "https://drive.google.com/file/d/1VPetD98Sc2LebnlwJodNERgtAn1sUgtV/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-gh6-housing-for-panasonic-lumix-gh6-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1VPetD98Sc2LebnlwJodNERgtAn1sUgtV/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-l10",
+      "manufacturer": "Nauticam",
+      "model": "NA-L10",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.46
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-l10-for-panasonic-lumix-l10-camera",
+        "manual": "https://drive.google.com/file/d/1pUVhnzuVnwjWOdb8hPkd9syYIOaz54S5/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-l10-for-panasonic-lumix-l10-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1pUVhnzuVnwjWOdb8hPkd9syYIOaz54S5/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-om1",
+      "manufacturer": "Nauticam",
+      "model": "NA-OM1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-om1-housing-for-olympus-om-1-camera",
+        "manual": "https://drive.google.com/file/d/1w8zIX7rzFLaoRVmsEIPm8wCn-jVJUClf/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-om1-housing-for-olympus-om-1-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1w8zIX7rzFLaoRVmsEIPm8wCn-jVJUClf/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-om5ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-OM5II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.3
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-om5ii-housing-for-olympus-om-5ii-camera",
+        "manual": "https://drive.google.com/file/d/1oTfG7Ka4zp5Uf3XjPdX7S52gEBU_RHg-/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-om5ii-housing-for-olympus-om-5ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1oTfG7Ka4zp5Uf3XjPdX7S52gEBU_RHg-/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r1",
+      "manufacturer": "Nauticam",
+      "model": "NA-R1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.94
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r1-housing-for-canon-eos-r1-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r1-housing-for-canon-eos-r1-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r3",
+      "manufacturer": "Nauticam",
+      "model": "NA-R3",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.6
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r3-housing-for-canon-eos-r3-camera",
+        "manual": "https://drive.google.com/file/d/1cpo5suneGWc4HPJoEj5szs00C4cS1vY7/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r3-housing-for-canon-eos-r3-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1cpo5suneGWc4HPJoEj5szs00C4cS1vY7/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r5",
+      "manufacturer": "Nauticam",
+      "model": "NA-R5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.5
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r5-housing-for-canon-eos-r5-camera",
+        "manual": "https://drive.google.com/file/d/1WazbcpaRlDK0w1WxYlwI6HcX52HHnb31/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r5-housing-for-canon-eos-r5-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WazbcpaRlDK0w1WxYlwI6HcX52HHnb31/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r50",
+      "manufacturer": "Nauticam",
+      "model": "NA-R50",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.3
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-na-r50-housing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-na-r50-housing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r5c",
+      "manufacturer": "Nauticam",
+      "model": "NA-R5C",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 4.3
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r5c-housing-for-canon-eos-r5-c-camera",
+        "manual": "https://drive.google.com/file/d/1-rTRdPSPhiHKCiHdOpv2wnz2K-daNCpC/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r5c-housing-for-canon-eos-r5-c-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1-rTRdPSPhiHKCiHdOpv2wnz2K-daNCpC/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r5ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-R5II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.64
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r5ii-housing-for-canon-eos-r5ii-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r5ii-housing-for-canon-eos-r5ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r6ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-R6II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r6ii-housing-for-canon-eos-r6-ii-camera",
+        "manual": "https://drive.google.com/file/d/1YUz3EvsxcC0vRRuFQGLkI96QMrHzNAam/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r6ii-housing-for-canon-eos-r6-ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1YUz3EvsxcC0vRRuFQGLkI96QMrHzNAam/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r6iii",
+      "manufacturer": "Nauticam",
+      "model": "NA-R6III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.6
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r6iii-housing-for-canon-eos-r6iii-camera",
+        "manual": "https://drive.google.com/file/d/1ZgR1E3qA8xNx7X6e4R0UDu-dfcF3RqZk/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r6iii-housing-for-canon-eos-r6iii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ZgR1E3qA8xNx7X6e4R0UDu-dfcF3RqZk/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r6v",
+      "manufacturer": "Nauticam",
+      "model": "NA-R6V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.96
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r6v-housing-for-canon-eos-r6v-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r6v-housing-for-canon-eos-r6v-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-r7",
+      "manufacturer": "Nauticam",
+      "model": "NA-R7",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.3
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-r7-housing-for-canon-eos-r7-camera",
+        "manual": "https://drive.google.com/file/d/16Bc4vCNUiAJ59To4oQZHw-GSnSQ3_mOW/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-r7-housing-for-canon-eos-r7-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/16Bc4vCNUiAJ59To4oQZHw-GSnSQ3_mOW/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-rx100v",
+      "manufacturer": "Nauticam",
+      "model": "NA-RX100V",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.85
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-rx100v-housing-for-sony-cyber-shot-dsc-rx100-v-digital-camera",
+        "manual": "https://drive.google.com/file/d/0BzggKvdoNvhkMG4ycVc0T3o2ZlU/view?usp=sharing&resourcekey=0-YdVrXIBVfIEdnP-gJz_sCw"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-rx100v-housing-for-sony-cyber-shot-dsc-rx100-v-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/0BzggKvdoNvhkMG4ycVc0T3o2ZlU/view?usp=sharing&resourcekey=0-YdVrXIBVfIEdnP-gJz_sCw",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-rx100vii",
+      "manufacturer": "Nauticam",
+      "model": "NA-RX100VII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.09
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-rx100vii-housing-for-son-dsc-rx100-vii-digital-camera",
+        "manual": "https://drive.google.com/open?id=1yd_jZ782DvF9pTyZD1UH_vYZNzgXnz1Z"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-rx100vii-housing-for-son-dsc-rx100-vii-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/open?id=1yd_jZ782DvF9pTyZD1UH_vYZNzgXnz1Z",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-s1rii",
+      "manufacturer": "Nauticam",
+      "model": "NA-S1RII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.25
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-s1rii-housing-for-panasonic-lumix-s1r-ii-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-s1rii-housing-for-panasonic-lumix-s1r-ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-s5ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-S5II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.4
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/s5ii-underwater-housing-for-panasonic-lumix-s5ii-x-camera",
+        "manual": "https://drive.google.com/file/d/1bIBqEGmT_RVqd-xSClx8RaDOeSK3Fsnj/view?usp=share_link"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/s5ii-underwater-housing-for-panasonic-lumix-s5ii-x-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1bIBqEGmT_RVqd-xSClx8RaDOeSK3Fsnj/view?usp=share_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-shx1",
+      "manufacturer": "Nauticam",
+      "model": "NA-SHX1",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 80,
+        "dry_weight_kg": 6.32
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-shx1-housing-for-panasonic-lumix-shx1-cinema-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-shx1-housing-for-panasonic-lumix-shx1-cinema-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-tg7",
+      "manufacturer": "Nauticam",
+      "model": "NA-TG7",
+      "equipmentType": "housing",
+      "links": {
+        "product": "https://www.nauticam.com/products/na-tg7-housing-for-olympus-tough-tg-6-7-camera-bm",
+        "manual": "https://drive.google.com/file/d/1wmz6RbHHgeweQFJqTZKnn3jgJfqw6l6S/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-tg7-housing-for-olympus-tough-tg-6-7-camera-bm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1wmz6RbHHgeweQFJqTZKnn3jgJfqw6l6S/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-x2dii",
+      "manufacturer": "Nauticam",
+      "model": "NA-X2DII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.27
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-x2dii-for-hasselblad-x2dii-100c-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-x2dii-for-hasselblad-x2dii-100c-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-xt5",
+      "manufacturer": "Nauticam",
+      "model": "NA-XT5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-xt5-housing-for-fujifilm-x-t5-camera",
+        "manual": "https://drive.google.com/file/d/1Autq0Epxdwigg5lirj1QJXhUQ3OaSHkn/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-xt5-housing-for-fujifilm-x-t5-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Autq0Epxdwigg5lirj1QJXhUQ3OaSHkn/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z50",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z50",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z50-housing-for-nikon-z-50-camera",
+        "manual": "https://drive.google.com/file/d/130KZaXghKDNNrsABcuSdP3lfhLIqo8E8/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z50-housing-for-nikon-z-50-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/130KZaXghKDNNrsABcuSdP3lfhLIqo8E8/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z50ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z50II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 1.95
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z50ii-housing-for-nikon-z-50-ii-camera",
+        "manual": "https://drive.google.com/file/d/1ZYrVf1FTji0nuR9_UJqB9O16YTsntsJm/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z50ii-housing-for-nikon-z-50-ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ZYrVf1FTji0nuR9_UJqB9O16YTsntsJm/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z5ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z5II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.42
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z5ii-housing-for-nikon-z5ii-camera",
+        "manual": "https://drive.google.com/file/d/1Dg2c5QPAXB0KHCcMLNy9XPNagxIRy6Gp/view"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z5ii-housing-for-nikon-z5ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Dg2c5QPAXB0KHCcMLNy9XPNagxIRy6Gp/view",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z6iii",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z6III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z6iii-housing-for-nikon-z6iii-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z6iii-housing-for-nikon-z6iii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z7ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z7II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.1
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z7ii-housing-for-nikon-z7ii-6ii-camera",
+        "manual": "https://drive.google.com/file/d/1eNOJkCAidEJfps1HXugxI2g4r0vkWBQj/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z7ii-housing-for-nikon-z7ii-6ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1eNOJkCAidEJfps1HXugxI2g4r0vkWBQj/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z8",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z8",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.4
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z8-underwater-housing-for-the-nikon-z8-camera",
+        "manual": "https://drive.google.com/file/d/1d7prbibjf9PfTQwiZg3UDit01qnWON7_/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z8-underwater-housing-for-the-nikon-z8-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1d7prbibjf9PfTQwiZg3UDit01qnWON7_/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-z9",
+      "manufacturer": "Nauticam",
+      "model": "NA-Z9",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 3.76
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-z9-housing-for-nikon-z9-camera",
+        "manual": "https://drive.google.com/file/d/1wTNtdugjlxIeo4t9z2M5yOPFXCG-uSiO/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-z9-housing-for-nikon-z9-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1wTNtdugjlxIeo4t9z2M5yOPFXCG-uSiO/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-zr",
+      "manufacturer": "Nauticam",
+      "model": "NA-ZR",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.45
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-zr-housing-for-nikon-zr-camera",
+        "manual": "https://drive.google.com/file/d/1yY38kadppipqCu4UyT4vW7WTELBcDPJ_/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-zr-housing-for-nikon-zr-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1yY38kadppipqCu4UyT4vW7WTELBcDPJ_/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-1",
+      "manufacturer": "Nauticam",
+      "model": "NA-α1",
+      "aliases": [
+        "NA-A1"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a1-housing-for-sony-%ce%b11-camera",
+        "manual": "https://drive.google.com/file/d/1S6qgi_kqBlKlZ_3DMBpHCZHKBO0pflNE/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a1-housing-for-sony-%ce%b11-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1S6qgi_kqBlKlZ_3DMBpHCZHKBO0pflNE/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-1ii",
+      "manufacturer": "Nauticam",
+      "model": "NA-α1II",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 2.65
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-%ce%b11ii-housing-for-sony-%ce%b11ii-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-%ce%b11ii-housing-for-sony-%ce%b11ii-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-na-2020",
+      "manufacturer": "Nauticam",
+      "model": "NA-α2020",
+      "aliases": [
+        "NA-a2020"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 100,
+        "dry_weight_kg": 2.71
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/na-a2020-housing-for-sony-a9ii-a7riv-camera-with-hdmi-2-0-support",
+        "manual": "https://drive.google.com/file/d/1hDG7T_QC9iNBwP1kFNXoZiizahEx0-d6/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/na-a2020-housing-for-sony-a9ii-a7riv-camera-with-hdmi-2-0-support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1hDG7T_QC9iNBwP1kFNXoZiizahEx0-d6/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-red-komodo-6k-housing",
+      "manufacturer": "Nauticam",
+      "model": "RED KOMODO 6K Housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 80
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-komodo-housing-for-red-komodo-6k"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-komodo-housing-for-red-komodo-6k",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-red-komodo-x-housing",
+      "manufacturer": "Nauticam",
+      "model": "RED KOMODO-X Housing",
+      "equipmentType": "housing",
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-komodo-x-housing-for-red-komodo-x"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-komodo-x-housing-for-red-komodo-x",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-red-v-raptor-housing",
+      "manufacturer": "Nauticam",
+      "model": "RED V-RAPTOR Housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 80,
+        "dry_weight_kg": 4.9
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-raptor-housing-for-red-digital-cinema-v-raptor-8k-vv"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-raptor-housing-for-red-digital-cinema-v-raptor-8k-vv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-smc-2",
+      "manufacturer": "Nauticam",
+      "model": "SMC-2",
+      "aliases": [
+        "Super Macro Convertor 2"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 0.54
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/super-macro-convertor-2-4x-magnification"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/super-macro-convertor-2-4x-magnification",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-smc-3",
+      "manufacturer": "Nauticam",
+      "model": "SMC-3",
+      "aliases": [
+        "Super Macro Convertor 3"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 0.307,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/super-macro-convertor-3-2-3x-magnification"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/super-macro-convertor-3-2-3x-magnification",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wacp-1b",
+      "manufacturer": "Nauticam",
+      "model": "WACP-1B",
+      "aliases": [
+        "N120/N100 0.36x Wide Angle Conversion Port"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 3.7
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n120-n100-0-36x-wide-angle-conversion-port-with-integrated-float-collar-and-interchangeable-port-mounting-ring",
+        "manual": "https://drive.google.com/file/d/1fRLtKGuWf9OBzfHJ3N-bH0ZYxJsHVqDo/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n120-n100-0-36x-wide-angle-conversion-port-with-integrated-float-collar-and-interchangeable-port-mounting-ring",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1fRLtKGuWf9OBzfHJ3N-bH0ZYxJsHVqDo/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wacp-1bd",
+      "manufacturer": "Nauticam",
+      "model": "WACP-1BD",
+      "equipmentType": "lens",
+      "links": {
+        "product": "https://www.nauticam.com/products/wacp-1bd-n120-n100-0-36x-wide-angle-conversion-port-with-integrated-float-collar-and-interchangeable-port-mounting-ring-deep-version-to-150-meters"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/wacp-1bd-n120-n100-0-36x-wide-angle-conversion-port-with-integrated-float-collar-and-interchangeable-port-mounting-ring-deep-version-to-150-meters",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wacp-2",
+      "manufacturer": "Nauticam",
+      "model": "WACP-2",
+      "aliases": [
+        "0.57x Wide Angle Conversion Port 2"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 7.35
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/wide-angle-conversion-port-2-wacp-2-140-deg-fov-with-compatible-14mm-lenses-incl-float-collar"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/wide-angle-conversion-port-2-wacp-2-140-deg-fov-with-compatible-14mm-lenses-incl-float-collar",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wacp-c",
+      "manufacturer": "Nauticam",
+      "model": "WACP-C",
+      "aliases": [
+        "N100 0.36x Compact Wide Angle Conversion Port"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 2.24,
+        "buoyancy_kg": -0.1
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/n100-0-36x-wide-angle-conversion-port-compact-wacp-c",
+        "manual": "https://drive.google.com/file/d/1b5Xzv1CNVH8chOqstviImJkzIbLkmTvz/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/n100-0-36x-wide-angle-conversion-port-compact-wacp-c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.buoyancy_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1b5Xzv1CNVH8chOqstviImJkzIbLkmTvz/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-weapon-lt-housing",
+      "manufacturer": "Nauticam",
+      "model": "Weapon LT Housing",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 80,
+        "dry_weight_kg": 5.5
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/nauticam-weapon-lt-housing-for-red-dsmc2-camera-system-n120-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/nauticam-weapon-lt-housing-for-red-dsmc2-camera-system-n120-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wet-mate-dome-port",
+      "manufacturer": "Nauticam",
+      "model": "Wet-mate Dome Port",
+      "equipmentType": "lens",
+      "links": {
+        "product": "https://www.nauticam.com/products/wet-mate-dome-port-67mm-thread"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/wet-mate-dome-port-67mm-thread",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wwl-1b",
+      "manufacturer": "Nauticam",
+      "model": "WWL-1B",
+      "aliases": [
+        "Wet Wide Lens 1B"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 1.35,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/wet-wide-lens-1b-wwl-1b-130-deg-fov-with-compatible-28mm-lenses-incl-float-collar",
+        "manual": "https://drive.google.com/file/d/1nTeIRT-6BWaLuCe2hcNJqXWybopPeHod/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/wet-wide-lens-1b-wwl-1b-130-deg-fov-with-compatible-28mm-lenses-incl-float-collar",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1nTeIRT-6BWaLuCe2hcNJqXWybopPeHod/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauticam-wwl-c",
+      "manufacturer": "Nauticam",
+      "model": "WWL-C",
+      "aliases": [
+        "Wet Wide Lens for Compact Cameras"
+      ],
+      "equipmentType": "lens",
+      "attributes": {
+        "dry_weight_kg": 1.05,
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.nauticam.com/products/wet-wide-lens-compact-wwl-c-130-deg-fov-with-compatible-24mm-lenses",
+        "manual": "https://drive.google.com/file/d/1BCh5uS9spHXVhsjT85jwXBD99yxdEkt8/view?usp=sharing"
+      },
+      "sources": [
+        {
+          "url": "https://www.nauticam.com/products/wet-wide-lens-compact-wwl-c-130-deg-fov-with-compatible-24mm-lenses",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1BCh5uS9spHXVhsjT85jwXBD99yxdEkt8/view?usp=sharing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}

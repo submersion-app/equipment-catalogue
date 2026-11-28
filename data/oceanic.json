@@ -1,6 +1,216 @@
 {
   "records": [
     {
+      "id": "oceanic-accel",
+      "manufacturer": "Oceanic",
+      "model": "Accel",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/accel-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/accel-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-alpha-10-plus-cdx",
+      "manufacturer": "Oceanic",
+      "model": "ALPHA 10 + CDX",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/alpha-10/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/alpha-10/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-alpha-10-octopus",
+      "manufacturer": "Oceanic",
+      "model": "Alpha 10 Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/alpha-10-octopus/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/alpha-10-octopus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-alpha-8-octo",
+      "manufacturer": "Oceanic",
+      "model": "Alpha 8 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/alpha-8-octopus/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/alpha-8-octopus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-alpha-8-sport",
+      "manufacturer": "Oceanic",
+      "model": "Alpha 8 Sport",
+      "equipmentType": "regulator",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/alpha-8/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/alpha-8/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-arid",
+      "manufacturer": "Oceanic",
+      "model": "Arid",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/arid/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/arid/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-atmos",
+      "manufacturer": "Oceanic",
+      "model": "Atmos",
+      "equipmentType": "bcd",
+      "attributes": {
+        "pocket_capacity_kg": 9.0718474
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/atmos/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/atmos/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oceanic-atom-1-0",
       "manufacturer": "Oceanic",
       "model": "Atom 1.0",
@@ -73,6 +283,28 @@
       ]
     },
     {
+      "id": "oceanic-cyanea",
+      "manufacturer": "Oceanic",
+      "model": "Cyanea",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/cyanea/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/cyanea/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oceanic-datamask",
       "manufacturer": "Oceanic",
       "model": "Datamask",
@@ -86,6 +318,113 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-delta-5-plus-edx",
+      "manufacturer": "Oceanic",
+      "model": "DELTA 5 + EDX",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "environmentally_sealed": true,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/cold-water-regulators/delta-5/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/cold-water-regulators/delta-5/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-discovery",
+      "manufacturer": "Oceanic",
+      "model": "Discovery",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/discovery/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/discovery/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-duo",
+      "manufacturer": "Oceanic",
+      "model": "Duo",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/duo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/duo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-enzo",
+      "manufacturer": "Oceanic",
+      "model": "Enzo",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/silicone-dive-mask/enzo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/silicone-dive-mask/enzo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
@@ -207,6 +546,274 @@
       ]
     },
     {
+      "id": "oceanic-hera",
+      "manufacturer": "Oceanic",
+      "model": "Hera",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/womens-hera-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/womens-hera-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-manta-ray",
+      "manufacturer": "Oceanic",
+      "model": "Manta Ray",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/manta-ray/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/manta-ray/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-compass-bungee",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Compass Bungee",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-bungee/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-bungee/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-compass-clip-mount",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Compass Clip Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-lanyard/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-lanyard/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-compass-hose-mount",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Compass Hose Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-hose-mount/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-hose-mount/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-compass-module",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Compass Module",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/04-197xxxx/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/04-197xxxx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-compass-wrist",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Compass Wrist",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-wrist/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/maxview-compass-wrist/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-depth-gauge-module",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Depth Gauge Module",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "depth_gauge"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/04-197xxx/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/04-197xxx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-pressure-gauge",
+      "manufacturer": "Oceanic",
+      "model": "Maxview Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/04-197xx/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/04-197xx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-maxview-spg",
+      "manufacturer": "Oceanic",
+      "model": "Maxview SPG",
+      "aliases": [
+        "Maxview SPG w/hose"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/04-197x/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/04-197x/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oceanic-oc1",
       "manufacturer": "Oceanic",
       "model": "OC1",
@@ -220,6 +827,104 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-oceanic-plus-console",
+      "manufacturer": "Oceanic",
+      "model": "Oceanic+ Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/gauges/oceanic-plus-console/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/gauges/oceanic-plus-console/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-oceanpro",
+      "manufacturer": "Oceanic",
+      "model": "OceanPro",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/oceanpro-1000d/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/oceanpro-1000d/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-oceansport",
+      "manufacturer": "Oceanic",
+      "model": "OceanSport",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/oceansport/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/oceansport/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -256,6 +961,156 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-photon-air",
+      "manufacturer": "Oceanic",
+      "model": "Photon Air",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 4.5359237
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/photon/photon-air-mens/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/photon/photon-air-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-photon-pro",
+      "manufacturer": "Oceanic",
+      "model": "Photon Pro",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 9.0718474
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/bcds/photon/photon-pro-mens/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/bcds/photon/photon-pro-mens/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/03/Oceanic-BCManual-2025-REV6-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-pocket-snorkel",
+      "manufacturer": "Oceanic",
+      "model": "Pocket Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "foldable",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/pocket-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/pocket-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-predator",
+      "manufacturer": "Oceanic",
+      "model": "Predator",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/silicone-dive-mask/predator-mask/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/silicone-dive-mask/predator-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-predator-snorkel",
+      "manufacturer": "Oceanic",
+      "model": "Predator",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": false
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/predator-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/predator-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
           ]
         }
       ]
@@ -354,6 +1209,176 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-shadow",
+      "manufacturer": "Oceanic",
+      "model": "Shadow",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/frameless-dive-mask/shadow/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/frameless-dive-mask/shadow/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-shadow-mini",
+      "manufacturer": "Oceanic",
+      "model": "Shadow Mini",
+      "aliases": [
+        "Mini Shadow"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/masks/frameless-dive-mask/shadow-mini/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/masks/frameless-dive-mask/shadow-mini/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-slimline-3-octo",
+      "manufacturer": "Oceanic",
+      "model": "Slimline 3 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/slimline-3-octo/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/slimline-3-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-ultra-dry",
+      "manufacturer": "Oceanic",
+      "model": "Ultra Dry",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/dry-snorkels/ultra-dry-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/dry-snorkels/ultra-dry-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-ultra-dry-2",
+      "manufacturer": "Oceanic",
+      "model": "Ultra Dry 2",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/dry-snorkels/ultra-dry-2-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/dry-snorkels/ultra-dry-2-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-ultra-sd",
+      "manufacturer": "Oceanic",
+      "model": "Ultra SD",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/snorkels/ultra-sd-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/snorkels/ultra-sd-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
           ]
         }
       ]
@@ -507,6 +1532,62 @@
       ]
     },
     {
+      "id": "oceanic-viper-2-fins-full-foot",
+      "manufacturer": "Oceanic",
+      "model": "Viper 2 Fins, Full Foot",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot",
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/fins/viper-2-fins-full-foot/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/fins/viper-2-fins-full-foot/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-viper-2-fins-open-heel",
+      "manufacturer": "Oceanic",
+      "model": "Viper 2 Fins, Open Heel",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel",
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/viper-2-fin-open-heel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/fins/open-heel-fins/viper-2-fin-open-heel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oceanic-vt-4-1",
       "manufacturer": "Oceanic",
       "model": "VT 4.1",
@@ -592,6 +1673,47 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-zeo-plus-fdxi",
+      "manufacturer": "Oceanic",
+      "model": "ZEO + FDXi",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "environmentally_sealed": true,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.oceanicworldwide.com/product/regulators/cold-water-regulators/zeo/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.oceanicworldwide.com/product/regulators/cold-water-regulators/zeo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/OC.01.05.001-Oceanic-Regulator-Manual-2025-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]

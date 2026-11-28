@@ -290,6 +290,46 @@
       ]
     },
     {
+      "id": "mares-2nd-skin-shorty",
+      "manufacturer": "Mares",
+      "model": "2nd Skin Shorty",
+      "aliases": [
+        "2nd Skin Shorty - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "1.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/2nd-skin-shorty-412371",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/2nd-skin-shorty-412371",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-2s",
       "manufacturer": "Mares",
       "model": "2S",
@@ -478,6 +518,85 @@
       ]
     },
     {
+      "id": "mares-active-heating-pants",
+      "manufacturer": "Mares",
+      "model": "Active Heating Pants",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/active-heating-pants-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/active-heating-pants-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-active-heating-vest",
+      "manufacturer": "Mares",
+      "model": "Active Heating Vest",
+      "equipmentType": "vest",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/active-heating-vest-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602365-r8wedvw9xlww08k8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/active-heating-vest-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602365-r8wedvw9xlww08k8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-active-pro-heating-vest",
+      "manufacturer": "Mares",
+      "model": "Active Pro Heating Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/active-pro-heating-vest-412179"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/active-pro-heating-vest-412179",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-airlab",
       "manufacturer": "Mares",
       "model": "Airlab",
@@ -491,6 +610,44 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-amara-gloves",
+      "manufacturer": "Mares",
+      "model": "Amara Gloves",
+      "aliases": [
+        "Amara 2mm Gloves"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/amara-gloves-41",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/amara-gloves-41",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -574,6 +731,394 @@
       ]
     },
     {
+      "id": "mares-avanti-hc-pro",
+      "manufacturer": "Mares",
+      "model": "Avanti HC Pro",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot",
+        "dry_weight_kg": 0.7
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-hc-pro-410347",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-hc-pro-410347",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-pure-x",
+      "manufacturer": "Mares",
+      "model": "Avanti Pure-X",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-pure-x-410031",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-pure-x-410031",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-quattro-plus",
+      "manufacturer": "Mares",
+      "model": "Avanti Quattro +",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-quattro-18",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-quattro-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-quattro-4x",
+      "manufacturer": "Mares",
+      "model": "Avanti Quattro 4X",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-quattro-4x-410029",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-quattro-4x-410029",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-quattro-power",
+      "manufacturer": "Mares",
+      "model": "Avanti Quattro Power",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-quattro-power-9",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-quattro-power-9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-superchannel-ff",
+      "manufacturer": "Mares",
+      "model": "Avanti Superchannel FF",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-superchannel-ff-18",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-superchannel-ff-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-avanti-superchannel-oh",
+      "manufacturer": "Mares",
+      "model": "Avanti Superchannel OH",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/avanti-superchannel-oh-12",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/avanti-superchannel-oh-12",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-back-up-light",
+      "manufacturer": "Mares",
+      "model": "Back Up Light",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/back-up-light",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602386-r8xmod12c8gsscs0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/back-up-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602386-r8xmod12c8gsscs0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-backplate-soft",
+      "manufacturer": "Mares",
+      "model": "Backplate Soft",
+      "aliases": [
+        "Soft Backplate"
+      ],
+      "equipmentType": "backplate",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/backplate-soft"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/backplate-soft",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-base-layer-pants",
+      "manufacturer": "Mares",
+      "model": "Base Layer Pants",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/base-layer-pants-7"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/base-layer-pants-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-base-layer-top",
+      "manufacturer": "Mares",
+      "model": "Base Layer Top",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/base-layer-top-7"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/base-layer-top-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-bolt-sls",
+      "manufacturer": "Mares",
+      "model": "Bolt SLS",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 18.5
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/bolt-sls-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/bolt-sls-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-cave-finger-ss316-coated-spool",
       "manufacturer": "Mares",
       "model": "Cave/Finger SS316 Coated Spool",
@@ -594,6 +1139,293 @@
             "model",
             "equipmentType",
             "attributes.reel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-chroma-up",
+      "manufacturer": "Mares",
+      "model": "Chroma Up",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/chroma-up-411066",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/chroma-up-411066",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-3mm-boots",
+      "manufacturer": "Mares",
+      "model": "Classic 3mm Boots",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/classic-boots-12",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/classic-boots-12",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-5mm-boots",
+      "manufacturer": "Mares",
+      "model": "Classic 5mm Boots",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/classic-5mm-boots-412610",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/classic-5mm-boots-412610",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-ng-boots",
+      "manufacturer": "Mares",
+      "model": "Classic NG Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/classic-ng-boots-23",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/classic-ng-boots-23",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-sock-1-5mm",
+      "manufacturer": "Mares",
+      "model": "Classic Sock - 1.5mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "1.5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/classic-sock-20",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/classic-sock-20",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-socks-3-mm",
+      "manufacturer": "Mares",
+      "model": "Classic Socks - 3 mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/classic-sock-27",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/classic-sock-27",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-classic-socks-5mm",
+      "manufacturer": "Mares",
+      "model": "Classic Socks 5mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/classic-socks-5mm-495083"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/classic-socks-5mm-495083",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-comet",
+      "manufacturer": "Mares",
+      "model": "Comet",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "dry_weight_kg": 0.174
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/comet-411059",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/comet-411059",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-comfort-mid-base-layer",
+      "manufacturer": "Mares",
+      "model": "Comfort Mid Base Layer",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/comfort-mid-base-layer-7"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/comfort-mid-base-layer-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
             "links.product"
           ]
         }
@@ -710,6 +1542,43 @@
       ]
     },
     {
+      "id": "mares-dctv-canister-light",
+      "manufacturer": "Mares",
+      "model": "DCTV Canister Light",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 3400,
+        "depth_rating_m": 200
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/dctv-canister-light",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602387-r8xoso493sgssco0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/dctv-canister-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602387-r8xoso493sgssco0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-diver-alert-marker-buoy",
       "manufacturer": "Mares",
       "model": "Diver Alert Marker Buoy",
@@ -754,6 +1623,153 @@
             "manufacturer",
             "model",
             "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-donut-bladder-single-tank",
+      "manufacturer": "Mares",
+      "model": "Donut Bladder Single Tank",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/donut-bladder-single-tank-417568",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/donut-bladder-single-tank-417568",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-donut-bladder-twin-tank",
+      "manufacturer": "Mares",
+      "model": "Donut Bladder Twin Tank",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/donut-bladder-twin-tank-417569",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/donut-bladder-twin-tank-417569",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dragon-sls",
+      "manufacturer": "Mares",
+      "model": "Dragon SLS",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/dragon-sls-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/dragon-sls-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dry-suit-rock-boots",
+      "manufacturer": "Mares",
+      "model": "Dry Suit Rock Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/dry-suit-rock-boots-412646"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/dry-suit-rock-boots-412646",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dry-base-undergloves-2-mm",
+      "manufacturer": "Mares",
+      "model": "Dry-Base Undergloves 2 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2",
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/dry-base-undergloves-2mm-3"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/dry-base-undergloves-2mm-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.glove_type",
             "links.product"
           ]
         }
@@ -825,6 +1841,46 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/dual-2s-dual-octopus-manual-46202356",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dual-5mm",
+      "manufacturer": "Mares",
+      "model": "Dual 5mm",
+      "aliases": [
+        "Dual 5mm - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "two_piece"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/dual-5mm-412443",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/dual-5mm-412443",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -908,6 +1964,376 @@
       ]
     },
     {
+      "id": "mares-edge",
+      "manufacturer": "Mares",
+      "model": "Edge",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/edge-3"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/edge-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-10lr",
+      "manufacturer": "Mares",
+      "model": "EOS 10LR",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.1885
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-10lr-415641"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-10lr-415641",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-10lrw",
+      "manufacturer": "Mares",
+      "model": "EOS 10LRW",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.178
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-10lrw-415642"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-10lrw-415642",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-10lrz",
+      "manufacturer": "Mares",
+      "model": "EOS 10LRZ",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1100,
+        "burn_time_h": 2.5,
+        "depth_rating_m": 120,
+        "beam_type": "adjustable",
+        "dry_weight_kg": 0.5438
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-10lrz-415644",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-10lrz-415644",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.beam_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-15lrz",
+      "manufacturer": "Mares",
+      "model": "EOS 15LRZ",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1580,
+        "burn_time_h": 2.0833,
+        "depth_rating_m": 120,
+        "beam_type": "adjustable",
+        "dry_weight_kg": 0.5568
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-15lrz-415645",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-15lrz-415645",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.beam_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-20lrz",
+      "manufacturer": "Mares",
+      "model": "EOS 20LRZ",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2300,
+        "burn_time_h": 1.6667,
+        "depth_rating_m": 120,
+        "beam_type": "adjustable",
+        "dry_weight_kg": 0.594
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-20lrz-415646",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-20lrz-415646",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.beam_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-25lr-laser",
+      "manufacturer": "Mares",
+      "model": "EOS 25LR Laser",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2500,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.325
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-25lr-laser-415650",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602376-r8x1qkw6bj4ks4wk"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-25lr-laser-415650",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602376-r8x1qkw6bj4ks4wk",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-32lrz",
+      "manufacturer": "Mares",
+      "model": "EOS 32LRZ",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3200,
+        "burn_time_h": 2.25,
+        "depth_rating_m": 120,
+        "beam_type": "adjustable",
+        "dry_weight_kg": 0.605
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-32lrz-415647",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-32lrz-415647",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.beam_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-5lrz",
+      "manufacturer": "Mares",
+      "model": "EOS 5LRZ",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 520,
+        "burn_time_h": 2.25,
+        "depth_rating_m": 120,
+        "dry_weight_kg": 0.3
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-5lrz-415640",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-5lrz-415640",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602379-r8x80ve0qsggoccg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-eos-pro",
+      "manufacturer": "Mares",
+      "model": "EOS Pro",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1300,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 150,
+        "dry_weight_kg": 0.226
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/eos-pro-425665"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/eos-pro-425665",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-epic-adj-82x",
       "manufacturer": "Mares",
       "model": "Epic ADJ 82X",
@@ -939,6 +2365,1162 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/manual-epic-adj-82x-epic-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-equator-2-mm-boots",
+      "manufacturer": "Mares",
+      "model": "Equator 2 mm Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/equator-boots-27",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/equator-boots-27",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ergo-dry",
+      "manufacturer": "Mares",
+      "model": "Ergo Dry",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ergo-dry-10",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ergo-dry-10",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ergo-flex",
+      "manufacturer": "Mares",
+      "model": "Ergo Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "classic",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ergo-flex-4",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ergo-flex-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ergo-splash",
+      "manufacturer": "Mares",
+      "model": "Ergo Splash",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ergo-splash-4",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ergo-splash-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-evolution-3mm",
+      "manufacturer": "Mares",
+      "model": "Evolution 3mm",
+      "aliases": [
+        "Evolution 3mm She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/evolution-3mm-mens-495087",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/evolution-3mm-mens-495087",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-evolution-5",
+      "manufacturer": "Mares",
+      "model": "Evolution 5",
+      "aliases": [
+        "Evolution 5 - She Dives",
+        "Evolution 5 mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/evolution-5-412176",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/evolution-5-412176",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-evolution-7",
+      "manufacturer": "Mares",
+      "model": "Evolution 7",
+      "aliases": [
+        "Evolution 7 - She Dives",
+        "Evolution 7mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/evolution-7-412439",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/evolution-7-412439",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-excite-pro",
+      "manufacturer": "Mares",
+      "model": "Excite Pro",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel",
+        "dry_weight_kg": 0.9
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/excite-pro-4",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/excite-pro-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-explorer",
+      "manufacturer": "Mares",
+      "model": "Explorer",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 7.8,
+        "dry_weight_kg": 1.8
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/explorer-417229",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/explorer-417229",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-explorer-jacket",
+      "manufacturer": "Mares",
+      "model": "Explorer - Jacket",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/explorer-jacket-412445",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/explorer-jacket-412445",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-explorer-long-john",
+      "manufacturer": "Mares",
+      "model": "Explorer - Long John",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/explorer-long-john-412446",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/explorer-long-john-412446",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-extreme-undergarment",
+      "manufacturer": "Mares",
+      "model": "Extreme Undergarment",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/extreme-undergarment-412178"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/extreme-undergarment-412178",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-fit-hood-5-mm",
+      "manufacturer": "Mares",
+      "model": "FIT Hood - 5 mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/fit-hood-5-mm-412826",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/fit-hood-5-mm-412826",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-fit-hood-7-mm",
+      "manufacturer": "Mares",
+      "model": "FIT Hood - 7 mm",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/fit-hood-7-mm-412828",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/fit-hood-7-mm-412828",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-3-2",
+      "manufacturer": "Mares",
+      "model": "Flexa 3/2",
+      "aliases": [
+        "Flexa 3/2 - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3/2",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-3-2-412435",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-3-2-412435",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-5-4",
+      "manufacturer": "Mares",
+      "model": "Flexa 5/4",
+      "aliases": [
+        "Flexa 5/4 - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5/4",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-5-4-412433",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-5-4-412433",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-5f-3-0-gloves",
+      "manufacturer": "Mares",
+      "model": "Flexa 5F 3.0 Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-5f-3-0-gloves-412735",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-5f-3-0-gloves-412735",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-8-6",
+      "manufacturer": "Mares",
+      "model": "Flexa 8/6",
+      "aliases": [
+        "Flexa 8/6 - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/6",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-8-6-412431",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-8-6-412431",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-classic-gloves-3-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa Classic Gloves - 3 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-classic-gloves-18",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-classic-gloves-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-classic-gloves-5-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa Classic Gloves - 5 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-classic-gloves-5-mm-412734",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-classic-gloves-5-mm-412734",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-core",
+      "manufacturer": "Mares",
+      "model": "Flexa Core",
+      "aliases": [
+        "Flexa Core - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "4/3",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-core-412469",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-core-412469",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-ds-boots-5-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa DS Boots - 5 mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5",
+        "sole_type": "hard"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-ds-boots-5mm-9",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-ds-boots-5mm-9",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-ds-boots-6-5-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa DS Boots - 6.5 mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5",
+        "sole_type": "hard"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-ds-boots-6-5mm-15",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-ds-boots-6-5mm-15",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-fit-gloves-5-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa Fit Gloves - 5 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-fit-gloves-5mm-8",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-fit-gloves-5mm-8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-fit-gloves-6-5-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa Fit Gloves - 6.5 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "6.5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-fit-gloves-6-5mm-18",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-fit-gloves-6-5mm-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-hood",
+      "manufacturer": "Mares",
+      "model": "Flexa Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "6/5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-hood-34",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-hood-34",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-touch-gloves-2-mm",
+      "manufacturer": "Mares",
+      "model": "Flexa Touch Gloves - 2 mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-touch-gloves-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-touch-gloves-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-flexa-vest",
+      "manufacturer": "Mares",
+      "model": "Flexa Vest",
+      "aliases": [
+        "Flexa Vest - She Dives"
+      ],
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "3",
+        "hooded": true,
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/flexa-vest-412471",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/flexa-vest-412471",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-force-x",
+      "manufacturer": "Mares",
+      "model": "Force-X",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/force-x-411083",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/force-x-411083",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-force-x-lite",
+      "manufacturer": "Mares",
+      "model": "Force-X Lite",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/force-x-lite-411084",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/force-x-lite-411084",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-force-x-lite-mid",
+      "manufacturer": "Mares",
+      "model": "Force-X Lite Mid",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/force-x-lite-mid-411081"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/force-x-lite-mid-411081",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-force-x-ls",
+      "manufacturer": "Mares",
+      "model": "Force-X LS",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/force-x-ls-411082",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/force-x-ls-411082",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1035,6 +3617,334 @@
       ]
     },
     {
+      "id": "mares-gold-skin",
+      "manufacturer": "Mares",
+      "model": "Gold Skin",
+      "aliases": [
+        "Gold Skin - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/gold-skin-412411",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/gold-skin-412411",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-grace-ergotrim",
+      "manufacturer": "Mares",
+      "model": "Grace Ergotrim",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/grace-ergotrim-417106",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/grace-ergotrim-417106",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-3mm",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 3mm",
+      "aliases": [
+        "Graph-Flex Men's 3mm",
+        "Graph-Flex Women's 3mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-mens-3mm-482315"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-mens-3mm-482315",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-3mm-hood-w-bib",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 3mm Hood w/ Bib",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-3mm-hood-w-bib-495080"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-3mm-hood-w-bib-495080",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-3mm-hood-w-o-bib",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 3mm Hood w/o Bib",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-3mm-hood-w-o-bib-495081"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-3mm-hood-w-o-bib-495081",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-5mm",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 5mm",
+      "aliases": [
+        "Graph-Flex Men's 5mm",
+        "Graph-Flex Women's 5mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-mens-5mm-482309"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-mens-5mm-482309",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-5mm-hood",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 5mm Hood",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-5mm-hood-482313",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-5mm-hood-482313",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-5mm-hood-w-o-bib",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 5mm Hood w/o Bib",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-5mm-hood-w-o-bib-495082"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-5mm-hood-w-o-bib-495082",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-6-4-3mm-hood-w-bib",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 6.4.3mm Hood w/bib",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-6-4-3mm-hood-w-bib-482314",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-6-4-3mm-hood-w-bib-482314",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-graph-flex-7mm",
+      "manufacturer": "Mares",
+      "model": "Graph-Flex 7mm",
+      "aliases": [
+        "Graph-Flex Men's 7mm",
+        "Graph-Flex Women's 7mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/graph-flex-mens-7mm-482311"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/graph-flex-mens-7mm-482311",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-guardian-ergotrim",
+      "manufacturer": "Mares",
+      "model": "Guardian Ergotrim",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/guardian-ergotrim-417105",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/guardian-ergotrim-417105",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-hand-compass",
       "manufacturer": "Mares",
       "model": "Hand Compass",
@@ -1058,6 +3968,68 @@
             "attributes.mount",
             "attributes.balance_zone",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-heavy-duty-harness",
+      "manufacturer": "Mares",
+      "model": "Heavy Duty Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/harness-heavy-duty-complete",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/harness-heavy-duty-complete",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-heavy-light-harness",
+      "manufacturer": "Mares",
+      "model": "Heavy Light Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/harness-heavy-light-complete",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/harness-heavy-light-complete",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -1193,6 +4165,186 @@
       ]
     },
     {
+      "id": "mares-hv-single-backmount-set",
+      "manufacturer": "Mares",
+      "model": "HV Single Backmount Set",
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 17.5,
+        "dry_weight_kg": 4.5
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/hv-single-backmount-set-417575",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/hv-single-backmount-set-417575",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-i3",
+      "manufacturer": "Mares",
+      "model": "I3",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "dry_weight_kg": 0.21
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/i3-3",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/i3-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-i3-sunrise",
+      "manufacturer": "Mares",
+      "model": "I3 Sunrise",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "dry_weight_kg": 0.21
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/i3-sunrise-3",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/i3-sunrise-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ice-skin",
+      "manufacturer": "Mares",
+      "model": "Ice Skin",
+      "aliases": [
+        "Ice Skin - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ice-skin-412102",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ice-skin-412102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ice-therm-7-6",
+      "manufacturer": "Mares",
+      "model": "Ice Therm 7/6",
+      "aliases": [
+        "Ice Therm 7/6 - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7/6",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ice-therm-7-6-412447"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ice-therm-7-6-412447",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-icon-hd",
       "manufacturer": "Mares",
       "model": "Icon HD",
@@ -1290,6 +4442,111 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/manual-journey-15x-journey-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-juno",
+      "manufacturer": "Mares",
+      "model": "Juno",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless",
+        "dry_weight_kg": 0.192
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/juno-411056",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/juno-411056",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-jupiter",
+      "manufacturer": "Mares",
+      "model": "Jupiter",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless",
+        "dry_weight_kg": 0.194
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/jupiter-411057",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/jupiter-411057",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-kaila-sls",
+      "manufacturer": "Mares",
+      "model": "Kaila SLS",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/kaila-sls-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/kaila-sls-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1606,6 +4863,134 @@
       ]
     },
     {
+      "id": "mares-m-flex-1mm",
+      "manufacturer": "Mares",
+      "model": "M-Flex 1mm",
+      "aliases": [
+        "M-Flex Men's 1mm",
+        "M-Flex Women's 1mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "1",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/m-flex-mens-1mm-482307"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/m-flex-mens-1mm-482307",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-flex-2-5mm",
+      "manufacturer": "Mares",
+      "model": "M-Flex 2.5mm",
+      "aliases": [
+        "M-Flex Men's 2.5mm",
+        "M-Flex Women's 2.5mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/m-flex-mens-2-5mm-482303"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/m-flex-mens-2-5mm-482303",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-flex-2-5mm-shorty",
+      "manufacturer": "Mares",
+      "model": "M-Flex 2.5mm Shorty",
+      "aliases": [
+        "M-Flex Men's 2.5mm Shorty",
+        "M-Flex Women's 2.5mm Shorty"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/m-flex-mens-2-5mm-shorty-482305"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/m-flex-mens-2-5mm-shorty-482305",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-flex-5mm",
+      "manufacturer": "Mares",
+      "model": "M-Flex 5mm",
+      "aliases": [
+        "M-Flex Men's 5mm",
+        "M-Flex Women's 5mm"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/m-flex-mens-5mm-482301"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/m-flex-mens-5mm-482301",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-m1",
       "manufacturer": "Mares",
       "model": "M1",
@@ -1637,6 +5022,135 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-magellan",
+      "manufacturer": "Mares",
+      "model": "Magellan",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/magellan-3",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/magellan-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-magellan-hd",
+      "manufacturer": "Mares",
+      "model": "Magellan HD",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 18.5,
+        "dry_weight_kg": 3.25
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/magellan-hd-417231",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/magellan-hd-417231",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-magellan-hd-she-dives",
+      "manufacturer": "Mares",
+      "model": "Magellan HD - She Dives",
+      "aliases": [
+        "Magellan HD She Dives"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 18.5,
+        "dry_weight_kg": 3.6
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/magellan-hd-she-dives-417234"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/magellan-hd-she-dives-417234",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-marker-beam",
+      "manufacturer": "Mares",
+      "model": "Marker Beam",
+      "equipmentType": "light",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/marker-beam"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/marker-beam",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
@@ -2080,6 +5594,158 @@
       ]
     },
     {
+      "id": "mares-opera",
+      "manufacturer": "Mares",
+      "model": "Opera",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.184
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/opera-3",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/opera-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pioneer-5mm",
+      "manufacturer": "Mares",
+      "model": "Pioneer 5mm",
+      "aliases": [
+        "Pioneer 5mm - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pioneer-5mm-412465",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pioneer-5mm-412465",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pioneer-7mm",
+      "manufacturer": "Mares",
+      "model": "Pioneer 7mm",
+      "aliases": [
+        "Pioneer 7mm - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "7",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pioneer-7mm-412467",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pioneer-7mm-412467",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-plana-avanti-x3",
+      "manufacturer": "Mares",
+      "model": "Plana Avanti X3",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/plana-avanti-x3-32",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/plana-avanti-x3-32",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-planet-62x",
       "manufacturer": "Mares",
       "model": "Planet 62X",
@@ -2142,6 +5808,294 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/planet-88x-tbp-416260-manual-46202327",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pluto",
+      "manufacturer": "Mares",
+      "model": "Pluto",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pluto-4",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pluto-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-power-plana",
+      "manufacturer": "Mares",
+      "model": "Power Plana",
+      "aliases": [
+        "Power Plana Black Tec Fins"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/power-plana-17",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/power-plana-17",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-power-plana-lt",
+      "manufacturer": "Mares",
+      "model": "Power Plana LT",
+      "aliases": [
+        "Power Plana LT Tech fins"
+      ],
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/power-plana-lt-410052",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/power-plana-lt-410052",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-power-plana-tactical-green",
+      "manufacturer": "Mares",
+      "model": "Power Plana Tactical Green",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/power-plana-camouflage-410051",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/power-plana-camouflage-410051",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-prestige",
+      "manufacturer": "Mares",
+      "model": "Prestige",
+      "aliases": [
+        "Prestige Unisex"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/prestige-417232",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/prestige-417232",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-prestige-she-dives",
+      "manufacturer": "Mares",
+      "model": "Prestige She Dives",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/prestige-she-dives-417233",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/prestige-she-dives-417233",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pro-flex",
+      "manufacturer": "Mares",
+      "model": "Pro Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "classic",
+        "purge_valve": false
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pro-flex-3",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pro-flex-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pro-therm-8-7",
+      "manufacturer": "Mares",
+      "model": "Pro Therm 8/7",
+      "aliases": [
+        "Pro Therm 8/7 - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/7"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pro-therm-8-7-412437",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pro-therm-8-7-412437",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -2461,6 +6415,72 @@
       ]
     },
     {
+      "id": "mares-pure-boots",
+      "manufacturer": "Mares",
+      "model": "Pure Boots",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pure-boots-11",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pure-boots-11",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-pure-edge",
+      "manufacturer": "Mares",
+      "model": "Pure Edge",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/pure-edge-411071",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/pure-edge-411071",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-quad",
       "manufacturer": "Mares",
       "model": "Quad",
@@ -2679,6 +6699,513 @@
       ]
     },
     {
+      "id": "mares-rash-guard-junior-long-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Junior - Long Sleeve",
+      "aliases": [
+        "Rash Guard Junior - Long Sleeve - Boy",
+        "Rash Guard Junior - Long Sleeve - Girl"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-junior-long-sleeve-boy-5"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-junior-long-sleeve-boy-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-junior-short-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Junior - Short Sleeve",
+      "aliases": [
+        "Rash Guard Junior - Short Sleeve - Boy",
+        "Rash Guard Junior - Short Sleeve - Girl"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-junior-boy-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-junior-boy-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-kid-long-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Kid - Long Sleeve",
+      "aliases": [
+        "Rash Guard Kid - Long Sleeve - Boy",
+        "Rash Guard Kid - Long Sleeve - Girl"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-kid-long-sleeve-boy-5"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-kid-long-sleeve-boy-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-kid-short-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Kid - Short Sleeve",
+      "aliases": [
+        "Rash Guard Kid - Short Sleeve - Boy",
+        "Rash Guard Kid - Short Sleeve - Girl"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-kid-boy-5"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-kid-boy-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-long-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Long Sleeve",
+      "aliases": [
+        "Rash Guard Long Sleeve - She Dives"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-long-sleeve-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-long-sleeve-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-loose-fit-long-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Loose Fit Long Sleeve",
+      "aliases": [
+        "Rash Guard Loose Fit Long Sleeve - She Dives"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 30
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-loose-fit-long-sleeve-14"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-loose-fit-long-sleeve-14",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-loose-fit-short-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Loose Fit Short Sleeve",
+      "aliases": [
+        "Rash Guard Loose Fit Short Sleeve - She Dives"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 30
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-loose-fit-short-sleeve-14",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-loose-fit-short-sleeve-14",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-short-sleeve",
+      "manufacturer": "Mares",
+      "model": "Rash Guard Short Sleeve",
+      "aliases": [
+        "Rash Guard Short Sleeve - She Dives"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-short-sleeve-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-short-sleeve-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rash-guard-upf-block-80-plus-junior",
+      "manufacturer": "Mares",
+      "model": "Rash Guard UPF Block 80+ Junior",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 80
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rash-guard-upf-block-80-junior-4"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rash-guard-upf-block-80-junior-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rebel-dry",
+      "manufacturer": "Mares",
+      "model": "Rebel Dry",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rebel-dry-8",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rebel-dry-8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rebel-flex",
+      "manufacturer": "Mares",
+      "model": "Rebel Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "classic",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rebel-flex-4",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rebel-flex-4",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rebel-splash",
+      "manufacturer": "Mares",
+      "model": "Rebel Splash",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rebel-splash-23",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rebel-splash-23",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-reef",
+      "manufacturer": "Mares",
+      "model": "Reef",
+      "aliases": [
+        "Reef - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "3",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/reef-412382",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/reef-412382",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-reef-shorty",
+      "manufacturer": "Mares",
+      "model": "Reef Shorty",
+      "aliases": [
+        "Reef Shorty - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/reef-shorty-412384",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/reef-shorty-412384",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602363-r8wa5pb9gw04sgcs",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-reel",
       "manufacturer": "Mares",
       "model": "Reel",
@@ -2696,6 +7223,76 @@
             "model",
             "equipmentType",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rock",
+      "manufacturer": "Mares",
+      "model": "Rock",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rock-5",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rock-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rock-pro",
+      "manufacturer": "Mares",
+      "model": "Rock Pro",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/rock-pro-417107",
+        "manual": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/rock-pro-417107",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/608986-rjojkyrpw6oow08c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -2768,6 +7365,65 @@
           "checked": "2026-11-28",
           "fields": [
             "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-sealhouette",
+      "manufacturer": "Mares",
+      "model": "Sealhouette",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.161
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/sealhouette-411058",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/sealhouette-411058",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-sidemount-heavy-pure-bladder",
+      "manufacturer": "Mares",
+      "model": "Sidemount Heavy Pure Bladder",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/sidemount-heavy-pure-bladder-1"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/sidemount-heavy-pure-bladder-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
@@ -3034,6 +7690,46 @@
       ]
     },
     {
+      "id": "mares-snorkel",
+      "manufacturer": "Mares",
+      "model": "Snorkel @",
+      "aliases": [
+        "Snorkel@"
+      ],
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "foldable",
+        "purge_valve": false
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/snorkel-at-2",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/snorkel-at-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-spg52",
       "manufacturer": "Mares",
       "model": "SPG52",
@@ -3071,6 +7767,41 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/xr-pressure-gauges-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-spyder",
+      "manufacturer": "Mares",
+      "model": "Spyder",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/spyder-411074",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/spyder-411074",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -3124,6 +7855,46 @@
       ]
     },
     {
+      "id": "mares-switch",
+      "manufacturer": "Mares",
+      "model": "Switch",
+      "aliases": [
+        "Switch - She Dives"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "2.5",
+        "suit_style": "full"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/switch-412428",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/switch-412428",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602362-r8w82yo46j48o0sg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-sxs-62x",
       "manufacturer": "Mares",
       "model": "SXS 62X",
@@ -3146,6 +7917,225 @@
             "equipmentType",
             "attributes.hp_ports",
             "attributes.lp_ports",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-tactical-green-single-backmount-set",
+      "manufacturer": "Mares",
+      "model": "Tactical Green Single Backmount Set",
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 14.7,
+        "dry_weight_kg": 3.1
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/tactical-green-single-backmount-set-417574",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/tactical-green-single-backmount-set-417574",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-tek-gloves",
+      "manufacturer": "Mares",
+      "model": "Tek Gloves",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "2"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/amara-gloves-22",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/amara-gloves-22",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-thermo-guard-shorty",
+      "manufacturer": "Mares",
+      "model": "Thermo Guard Shorty",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "1.5",
+        "suit_style": "shorty"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/thermo-guard-shorty-27",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/thermo-guard-shorty-27",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-trilastic-5mm-boot",
+      "manufacturer": "Mares",
+      "model": "Trilastic 5mm Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/trilastic-boots-10",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/trilastic-boots-10",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-trilastic-6-5mm-boot",
+      "manufacturer": "Mares",
+      "model": "Trilastic 6.5mm Boot",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/trilastic-boots-20",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/trilastic-boots-20",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-trilastic-steamer",
+      "manufacturer": "Mares",
+      "model": "Trilastic Steamer",
+      "aliases": [
+        "Trilastic Steamer - She Dives"
+      ],
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long",
+        "upf_rating": 50
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/trilastic-steamer-14",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/trilastic-steamer-14",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "attributes.upf_rating",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602361-r8w5yqas56sg0cw0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
             "links.manual"
           ]
         }
@@ -3222,6 +8212,338 @@
       ]
     },
     {
+      "id": "mares-ultra-skin-long-pants",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Long Pants",
+      "aliases": [
+        "Ultra Skin - Long Pants - Man",
+        "Ultra Skin - Long Pants - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-long-pants-man-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-long-pants-man-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-long-sleeve",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Long Sleeve",
+      "aliases": [
+        "Ultra Skin - Long Sleeve - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-long-sleeve-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-long-sleeve-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-short-sleeve",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Short Sleeve",
+      "aliases": [
+        "Ultra Skin - Short Sleeve - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-short-sleeve-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-short-sleeve-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-shorts",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Shorts",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-shorts-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-shorts-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-sleeveless-with-hood",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Sleeveless with Hood",
+      "aliases": [
+        "Ultra Skin - Sleeveless with Hood - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-sleeveless-with-hood-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-sleeveless-with-hood-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-sleeveless-without-hood",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Sleeveless without Hood",
+      "aliases": [
+        "Ultra Skin - Sleeveless without Hood - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/ultra-skin-sleeveless-without-hood-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/ultra-skin-sleeveless-without-hood-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-skin-steamer",
+      "manufacturer": "Mares",
+      "model": "Ultra Skin - Steamer",
+      "aliases": [
+        "Ultra Skin - Steamer - She Dives"
+      ],
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultra-skin-steamer-6"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultra-skin-steamer-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultraskin-gloves",
+      "manufacturer": "Mares",
+      "model": "Ultraskin Gloves",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultraskin-gloves-6",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultraskin-gloves-6",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultraskin-long-hood",
+      "manufacturer": "Mares",
+      "model": "Ultraskin Long Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultraskin-long-hood-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultraskin-long-hood-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultraskin-socks",
+      "manufacturer": "Mares",
+      "model": "Ultraskin Socks",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/ultraskin-socks-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/ultraskin-socks-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-volo-power",
+      "manufacturer": "Mares",
+      "model": "Volo Power",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/volo-power-410008",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/volo-power-410008",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-volo-race",
+      "manufacturer": "Mares",
+      "model": "Volo Race",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/volo-race-18",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/volo-race-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-vr",
       "manufacturer": "Mares",
       "model": "VR",
@@ -3248,6 +8570,439 @@
         },
         {
           "url": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-x-stream",
+      "manufacturer": "Mares",
+      "model": "X-Stream",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/x-stream-24",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/x-stream-24",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-x-vision",
+      "manufacturer": "Mares",
+      "model": "X-Vision",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/x-vision-411053",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/x-vision-411053",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-x-vision-chrome-liquidskin",
+      "manufacturer": "Mares",
+      "model": "X-Vision Chrome Liquidskin",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.189
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/x-vision-chrome-liquidskin-411065",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/x-vision-chrome-liquidskin-411065",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-x-vision-mid-2-0",
+      "manufacturer": "Mares",
+      "model": "X-Vision Mid 2.0",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/x-vision-mid-2-0-411067",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/x-vision-mid-2-0-411067",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-x-vision-ultra-liquidskin",
+      "manufacturer": "Mares",
+      "model": "X-Vision Ultra Liquidskin",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.183
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/x-vision-ultra-10",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/x-vision-ultra-10",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xr-rec-trim-single-backmount-set",
+      "manufacturer": "Mares",
+      "model": "XR-Rec Trim Single Backmount Set",
+      "aliases": [
+        "XR-REC Trim"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 16.3,
+        "dry_weight_kg": 2.8
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/xr-rec-trim-single-backmount-set-417566",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/xr-rec-trim-single-backmount-set-417566",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602360-r8w3t2e3yb4skgco",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xr3-dry-smooth-hood-4mm",
+      "manufacturer": "Mares",
+      "model": "XR3 Dry Smooth Hood - 4mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "4"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/xr3-dry-smooth-hood-4mm-415799",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/xr3-dry-smooth-hood-4mm-415799",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xr3-dry-smooth-hood-7mm",
+      "manufacturer": "Mares",
+      "model": "XR3 Dry Smooth Hood - 7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/xr3-dry-smooth-hood-7mm-415800",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/xr3-dry-smooth-hood-7mm-415800",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602367-r8wilgneoz4s44k0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xr3-neo-socks-dry-suit",
+      "manufacturer": "Mares",
+      "model": "XR3 Neo Socks Dry Suit",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene",
+        "seal_type": "neoprene"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/xr3-neo-socks-dry-suit-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/605953-reqqmtwmrmok4wws"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/xr3-neo-socks-dry-suit-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/605953-reqqmtwmrmok4wws",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xr3-neoprene-latex-dry-suit",
+      "manufacturer": "Mares",
+      "model": "XR3 Neoprene Latex Dry Suit",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/xr3-neoprene-latex-7",
+        "manual": "https://cdn-mdb.head.com/PDM/download/605953-reqqmtwmrmok4wws"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_GB/product/xr3-neoprene-latex-7",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/605953-reqqmtwmrmok4wws",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xrm-classic-mask",
+      "manufacturer": "Mares",
+      "model": "XRM-Classic Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/xrm-classic-mask-411064",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/xrm-classic-mask-411064",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-xrm-stream-mask",
+      "manufacturer": "Mares",
+      "model": "XRM-Stream Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/xrm-stream-mask-411063",
+        "manual": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/xrm-stream-mask-411063",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602368-r8wksrdm85c4kgo8",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
