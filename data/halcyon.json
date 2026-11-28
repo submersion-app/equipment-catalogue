@@ -1,6 +1,267 @@
 {
   "records": [
     {
+      "id": "halcyon-aura",
+      "manufacturer": "Halcyon",
+      "model": "Aura",
+      "aliases": [
+        "Aura Second Stage Regulator (Yellow Edition)"
+      ],
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.168
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-aura-second-stage-regulator",
+        "manual": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/products/halcyon-aura-second-stage-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-h-50d",
+      "manufacturer": "Halcyon",
+      "model": "H-50D",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "environmentally_sealed": true,
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "dry_weight_kg": 0.625
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-h-50d-first-stage-regulator",
+        "manual": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-h-50d-first-stage-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-h-75p",
+      "manufacturer": "Halcyon",
+      "model": "H-75P",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "dry_weight_kg": 0.592
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-h-75p-first-stage-regulator",
+        "manual": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-h-75p-first-stage-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-halo",
+      "manufacturer": "Halcyon",
+      "model": "Halo",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.158
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-halo-second-stage-regulator",
+        "manual": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon_Reg_Manual_2025.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/products/halcyon-halo-second-stage-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-master-spg",
+      "manufacturer": "Halcyon",
+      "model": "Master SPG",
+      "aliases": [
+        "Master SPG (Dual - BAR & PSI)"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-master-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-master-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-stage-spg",
+      "manufacturer": "Halcyon",
+      "model": "Stage SPG",
+      "aliases": [
+        "Stage SPG (Dual - BAR & PSI)"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-stage-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-stage-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-symbios-handset",
       "manufacturer": "Halcyon",
       "model": "Symbios Handset",

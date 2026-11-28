@@ -1,6 +1,105 @@
 {
   "records": [
     {
+      "id": "suunto-cb-one",
+      "manufacturer": "Suunto",
+      "model": "CB-One",
+      "aliases": [
+        "CB - One"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-Combos/Suunto-CB-One-300/",
+        "manual": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-combos/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-Combos/Suunto-CB-One-300/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-combos/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-cb-two-in-line",
+      "manufacturer": "Suunto",
+      "model": "CB-Two In Line",
+      "aliases": [
+        "CB - Two in line",
+        "CB-Two-In-Line"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-Combos/Suunto-CB-Two-in-line-300-45/",
+        "manual": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-combos/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-Combos/Suunto-CB-Two-in-line-300-45/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-combos/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "suunto-cobra",
       "manufacturer": "Suunto",
       "model": "Cobra",
@@ -613,6 +712,296 @@
           "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-ocean/",
           "publisher": "manufacturer",
           "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sk-8-bungee-mount",
+      "manufacturer": "Suunto",
+      "model": "SK-8 Bungee Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "tilt_tolerance_deg": 18,
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Bungee-Mount-NH/",
+        "manual": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/"
+      },
+      "sources": [
+        {
+          "url": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.compass_type",
+            "attributes.tilt_tolerance_deg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Bungee-Mount-NH/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sk-8-console-mount-back",
+      "manufacturer": "Suunto",
+      "model": "SK-8 Console Mount Back",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "tilt_tolerance_deg": 18,
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Console-Mount-Back-NH/",
+        "manual": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/"
+      },
+      "sources": [
+        {
+          "url": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.compass_type",
+            "attributes.tilt_tolerance_deg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Console-Mount-Back-NH/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sk-8-console-mount-front",
+      "manufacturer": "Suunto",
+      "model": "SK-8 Console Mount Front",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "tilt_tolerance_deg": 18,
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Console-Mount-Front-NH/",
+        "manual": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/"
+      },
+      "sources": [
+        {
+          "url": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.compass_type",
+            "attributes.tilt_tolerance_deg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Console-Mount-Front-NH/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sk-8-strap-mount",
+      "manufacturer": "Suunto",
+      "model": "SK-8 Strap Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "tilt_tolerance_deg": 18,
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Strap-Mount-NH/",
+        "manual": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/"
+      },
+      "sources": [
+        {
+          "url": "https://ns.suunto.com/Manuals/SK-8/Userguides/SUUNTO_SK-SERIES_UG_MULTI.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.compass_type",
+            "attributes.tilt_tolerance_deg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SK-8-Dive-Compass/Suunto-SK-8-Strap-Mount-NH/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sk-8-dive-compass-nh/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sm-16",
+      "manufacturer": "Suunto",
+      "model": "SM-16",
+      "aliases": [
+        "SM-16 Depth Gauge"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "depth_gauge",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SM-16-Depth-Gauge/suunto-sm-16-for-combos-70/",
+        "manual": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sm-16-depth-gauge/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SM-16-Depth-Gauge/suunto-sm-16-for-combos-70/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sm-16-depth-gauge/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-sm-36",
+      "manufacturer": "Suunto",
+      "model": "SM-36",
+      "aliases": [
+        "SM-36 Tank Pressure Gauge"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SM-36-Pressure-Gauge/Suunto-SM-36-Tank-Pressure-Gauge-300/",
+        "manual": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sm-36-pressure-gauge/"
+      },
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/Suunto-SM-36-Pressure-Gauge/Suunto-SM-36-Tank-Pressure-Gauge-300/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://ns.suunto.com/Manuals/Combos/Userguides/Suunto_Combo_UserGuide_EN.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-sm-36-pressure-gauge/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
           "fields": [
             "links.support"
           ]

@@ -1,6 +1,291 @@
 {
   "records": [
     {
+      "id": "dive-rite-2-gauge-console",
+      "manufacturer": "Dive Rite",
+      "model": "2 Gauge Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "gauge_max_pressure_bar": 360,
+        "depth_rating_m": 70,
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://diverite.com/products/gauges/2-gauge-console/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/gauges/2-gauge-console/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "attributes.depth_rating_m",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-button-spg",
+      "manufacturer": "Dive Rite",
+      "model": "Button SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 350
+      },
+      "links": {
+        "product": "https://diverite.com/products/gauges/button-spg/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/gauges/button-spg/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-compact-spg",
+      "manufacturer": "Dive Rite",
+      "model": "Compact SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360,
+        "dry_weight_kg": 0.113
+      },
+      "links": {
+        "product": "https://diverite.com/products/gauges/compact-spg/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/gauges/compact-spg/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-compass",
+      "manufacturer": "Dive Rite",
+      "model": "Compass",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "dry_weight_kg": 0.17
+      },
+      "links": {
+        "product": "https://diverite.com/products/gauges/compass/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/gauges/compass/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-drysuit-inflation-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "Drysuit Inflation Regulator",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 2,
+        "hp_ports": 1
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/drysuit-inflation-regulator/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/regulators/drysuit-inflation-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-ft1",
+      "manufacturer": "Dive Rite",
+      "model": "FT1",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "environmentally_sealed": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/first-stage-regulators/ft1-first-stage/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/FT-Regulator-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/regulators/first-stage-regulators/ft1-first-stage/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/FT-Regulator-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-ft1-xt2-deco-o2-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "FT1/XT2 Deco/O2 Regulator",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/ft1-xt2-regulator-packages/ft1-xt2-deco-o2-regulator/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/regulators/ft1-xt2-regulator-packages/ft1-xt2-deco-o2-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-ft1-xt2-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "FT1/XT2 Regulator",
+      "aliases": [
+        "FT Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/ft1-xt2-regulator-packages/ft1-xt2-regulator-with-28-inch-hose/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/FT-Regulator-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/FT-Regulator-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/regulators/ft1-xt2-regulator-packages/ft1-xt2-regulator-with-28-inch-hose/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-mini-tech-spg",
+      "manufacturer": "Dive Rite",
+      "model": "Mini Tech SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://diverite.com/products/gauges/mini-tech-spg/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/gauges/mini-tech-spg/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-nitek-q",
       "manufacturer": "Dive Rite",
       "model": "NiTek Q",
@@ -32,6 +317,244 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-o2-deco-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "O2 Deco Regulator",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 2,
+        "hp_ports": 1
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/o2-deco-regulator/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/regulators/o2-deco-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-xt1",
+      "manufacturer": "Dive Rite",
+      "model": "XT1",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "environmentally_sealed": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/first-stage-regulators/xt1-first-stage/",
+        "manual": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/regulators/first-stage-regulators/xt1-first-stage/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-xt1-xt2-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "XT1/XT2 Regulator",
+      "aliases": [
+        "XT Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/xt1-xt2-regulator-packages/xt1-xt2-regulator-with-28-inch-hose/",
+        "manual": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/regulators/xt1-xt2-regulator-packages/xt1-xt2-regulator-with-28-inch-hose/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-xt1-xt4-regulator",
+      "manufacturer": "Dive Rite",
+      "model": "XT1/XT4 Regulator",
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/xt1-xt4-regulator-packages/xt1-xt4-regulator-with-28-inch-hose/",
+        "manual": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/regulators/xt1-xt4-regulator-packages/xt1-xt4-regulator-with-28-inch-hose/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-xt2",
+      "manufacturer": "Dive Rite",
+      "model": "XT2",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.255
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/second-stage-regulators/xt2-second-stage/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/Regulator-Manual-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/FT1XT2-CE-Approval.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/regulators/second-stage-regulators/xt2-second-stage/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Regulator-Manual-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-xt4",
+      "manufacturer": "Dive Rite",
+      "model": "XT4",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.266
+      },
+      "links": {
+        "product": "https://diverite.com/products/regulators/xt4-second-stage/",
+        "manual": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approval.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/regulators/xt4-second-stage/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2026/05/XT1-XT4-CE-Approved-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]

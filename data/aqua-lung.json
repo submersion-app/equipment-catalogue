@@ -1,6 +1,598 @@
 {
   "records": [
     {
+      "id": "aqua-lung-2-gauge-console-pressure-and-compass",
+      "manufacturer": "Aqua Lung",
+      "model": "2-Gauge Console Pressure and Compass",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/2-gauge-console-pressure-and-compass-704038",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/2-gauge-console-pressure-and-compass-704038",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-2-gauge-console-pressure-and-depth",
+      "manufacturer": "Aqua Lung",
+      "model": "2-Gauge Console Pressure and Depth",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/2-gauge-console-pressure-and-depth-704003",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/2-gauge-console-pressure-and-depth-704003",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-3-gauge-console",
+      "manufacturer": "Aqua Lung",
+      "model": "3-Gauge Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/3-gauge-console-pressure-depth-and-compass-704004",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/3-gauge-console-pressure-depth-and-compass-704004",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-abs-octopus",
+      "manufacturer": "Aqua Lung",
+      "model": "ABS Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/abs-octopus-dive-regulator-706036",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/abs-octopus-dive-regulator-706036",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-al50-pressure-gauge",
+      "manufacturer": "Aqua Lung",
+      "model": "AL50 Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/al50-pressure-gauge-dive-instrument-704026",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/al50-pressure-gauge-dive-instrument-704026",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-calypso-titan-octopus",
+      "manufacturer": "Aqua Lung",
+      "model": "Calypso / Titan Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/calypso-titan-octopus-dive-regulator-706032",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/calypso-titan-octopus-dive-regulator-706032",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-compass-module",
+      "manufacturer": "Aqua Lung",
+      "model": "Compass Module",
+      "equipmentType": "compass",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/compass-module-dive-instrument-704002",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/compass-module-dive-instrument-704002",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-dive-regulator-706014",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-dive-regulator-706014",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix-compact",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix Compact",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-compact-dive-regulator-706017",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-compact-dive-regulator-706017",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix-compact-pro",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix Compact Pro",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-compact-pro-dive-regulator-706018",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-compact-pro-dive-regulator-706018",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix-compact-pro-octopus",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix Compact Pro Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-compact-pro-octopus-dive-regulator-706040",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-compact-pro-octopus-dive-regulator-706040",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix-pro",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix Pro",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-pro-dive-regulator-706015",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-pro-dive-regulator-706015",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-helix-pro-octopus",
+      "manufacturer": "Aqua Lung",
+      "model": "Helix Pro Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/helix-pro-octopus-dive-regulator-706038",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/helix-pro-octopus-dive-regulator-706038",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-i100",
       "manufacturer": "Aqua Lung",
       "manufacturerAliases": [
@@ -301,6 +893,383 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-leg3nd",
+      "manufacturer": "Aqua Lung",
+      "model": "Leg3nd",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/leg3nd-dive-regulator-706009",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/leg3nd-dive-regulator-706009",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-leg3nd-elite",
+      "manufacturer": "Aqua Lung",
+      "model": "Leg3nd Elite",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/leg3nd-elite-dive-regulator-706011",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/leg3nd-elite-dive-regulator-706011",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-leg3nd-mbs",
+      "manufacturer": "Aqua Lung",
+      "model": "Leg3nd MBS",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/leg3nd-mbs-dive-regulator-706010",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/leg3nd-mbs-dive-regulator-706010",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-legend-octopus",
+      "manufacturer": "Aqua Lung",
+      "model": "Legend Octopus",
+      "aliases": [
+        "Leg3nd Octopus"
+      ],
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/legend-octopus-dive-regulator-706030",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/legend-octopus-dive-regulator-706030",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-pressure-gauge-assy",
+      "manufacturer": "Aqua Lung",
+      "model": "Pressure Gauge Assy",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/pressure-gauge-assy-dive-instrument-704005",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/pressure-gauge-assy-dive-instrument-704005",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-pressure-gauge-module",
+      "manufacturer": "Aqua Lung",
+      "model": "Pressure Gauge Module",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/pressure-gauge-module-dive-instrument-704001",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/pressure-gauge-module-dive-instrument-704001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-titan",
+      "manufacturer": "Aqua Lung",
+      "model": "Titan",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/titan-dive-regulator-706008",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/titan-dive-regulator-706008",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/3/1/31af80c7-c4de-4566-962a-5f9d85d03853.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-wrist-compass",
+      "manufacturer": "Aqua Lung",
+      "model": "Wrist Compass",
+      "equipmentType": "compass",
+      "attributes": {
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/wrist-compass-dive-instrument-704006",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/wrist-compass-dive-instrument-704006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/4/3/433798e1-3003-483a-a321-6d7bc1a8fa12.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]

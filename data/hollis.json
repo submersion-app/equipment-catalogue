@@ -1,6 +1,363 @@
 {
   "records": [
     {
+      "id": "hollis-100lx-plus-dc3",
+      "manufacturer": "Hollis",
+      "model": "100LX + DC3",
+      "aliases": [
+        "100LX + DC3 YOKE - 2.0"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "yoke"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/100lx-dc3-yoke-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/100lx-dc3-yoke-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-150lx-plus-dc7",
+      "manufacturer": "Hollis",
+      "model": "150LX + DC7",
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/150lx-dc7/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/150lx-dc7/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-150lx-ho2",
+      "manufacturer": "Hollis",
+      "model": "150LX HO2",
+      "equipmentType": "regulator",
+      "links": {
+        "product": "https://www.hollis.com/product/150lx-ho2/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/150lx-ho2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-150lx-octopus",
+      "manufacturer": "Hollis",
+      "model": "150LX Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/150lx-octopus/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/150lx-octopus/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-150lx-second-stage",
+      "manufacturer": "Hollis",
+      "model": "150LX Second Stage",
+      "aliases": [
+        "150LX",
+        "LX150"
+      ],
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.hollis.com/product/150lx-2nd-stage-blk-w-o-hose/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/150lx-2nd-stage-blk-w-o-hose/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-2-brass-and-glass-pressure-gauge",
+      "manufacturer": "Hollis",
+      "model": "2\" Brass and Glass Pressure Gauge",
+      "aliases": [
+        "2 inch Brass SPG"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/2inch-pressure-gauge/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/2inch-pressure-gauge/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-200lx-plus-dcx",
+      "manufacturer": "Hollis",
+      "model": "200LX + DCX",
+      "equipmentType": "regulator",
+      "links": {
+        "product": "https://www.hollis.com/product/200lx/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/200lx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-200lx-second-stage",
+      "manufacturer": "Hollis",
+      "model": "200LX Second Stage",
+      "aliases": [
+        "200LX",
+        "LX200"
+      ],
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.hollis.com/product/240-2000-lx/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/240-2000-lx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-dc7-first-stage",
+      "manufacturer": "Hollis",
+      "model": "DC7 First Stage",
+      "aliases": [
+        "DC7"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/dc7/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/dc7/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-dcx-first-stage",
+      "manufacturer": "Hollis",
+      "model": "DCX First Stage",
+      "aliases": [
+        "DCX"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/dcx/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/dcx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-dg02",
       "manufacturer": "Hollis",
       "model": "DG02",
@@ -32,6 +389,98 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-h-o2-din-first-stage",
+      "manufacturer": "Hollis",
+      "model": "H-O2 DIN First Stage",
+      "aliases": [
+        "HO2"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 4,
+        "hp_ports": 1,
+        "dry_weight_kg": 0.2353
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/ho2-din/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/ho2-din/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-lg-pony-bottle-gauge",
+      "manufacturer": "Hollis",
+      "model": "LG Pony Bottle Gauge",
+      "equipmentType": "instrument",
+      "links": {
+        "product": "https://www.hollis.com/product/lg-pony-bottle-gauge/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/lg-pony-bottle-gauge/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-low-profile-brass-spg",
+      "manufacturer": "Hollis",
+      "model": "Low-profile Brass SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/low-profile-brass-spg/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/low-profile-brass-spg/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
           ]
         }
       ]
