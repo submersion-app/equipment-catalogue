@@ -134,6 +134,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-d5/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_d5/suunto_d5/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-d5/"
+      },
+      "firmwareId": "suunto-d5",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -144,6 +150,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-d5/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_d5/suunto_d5/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-d5/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -264,6 +294,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-core/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_eon_core/suunto_eon_core/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-core/"
+      },
+      "firmwareId": "suunto-eon-core",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -274,6 +310,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-core/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_eon_core/suunto_eon_core/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-core/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -286,6 +346,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-steel/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_eon_steel/suunto_eon_steel/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-steel/"
+      },
+      "firmwareId": "suunto-eon-steel",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -296,6 +362,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-steel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_eon_steel/suunto_eon_steel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-steel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -308,6 +398,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-steel-black/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_eon_steel_black/suunto_eon_steel_black/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-steel-black/"
+      },
+      "firmwareId": "suunto-eon-steel-black",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -318,6 +414,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-eon-steel-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_eon_steel_black/suunto_eon_steel_black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-eon-steel-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -372,6 +492,129 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-nautic",
+      "manufacturer": "Suunto",
+      "model": "Nautic",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-nautic/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_nautic/suunto_nautic/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-nautic/"
+      },
+      "firmwareId": "suunto-nautic",
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-nautic/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_nautic/suunto_nautic/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-nautic/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-nautic-s",
+      "manufacturer": "Suunto",
+      "model": "Nautic S",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-nautic-s/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_nautic_s/suunto_nautic_s/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-nautic-s/"
+      },
+      "firmwareId": "suunto-nautic-s",
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-nautic-s/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_nautic_s/suunto_nautic_s/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-nautic-s/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-ocean",
+      "manufacturer": "Suunto",
+      "model": "Ocean",
+      "equipmentType": "computer",
+      "links": {
+        "product": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-ocean/",
+        "manual": "https://www.suunto.com/Support/Product-support/suunto_ocean/suunto_ocean/",
+        "support": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-ocean/"
+      },
+      "firmwareId": "suunto-ocean",
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Products/dive-computers-and-instruments/suunto-ocean/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/Product-support/suunto_ocean/suunto_ocean/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.suunto.com/Support/dive-computers-and-instruments-support/suunto-ocean/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]

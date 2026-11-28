@@ -62,6 +62,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/genius-2",
+        "manual": "https://www.mares.com/en_US/product/manual-genius",
+        "support": "https://www.mares.com/en_US/product/fw-genius-v1-04-00-ma-firm-013"
+      },
+      "firmwareId": "mares-genius",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -73,6 +79,30 @@
             "equipmentType",
             "attributes.connectivity"
           ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/genius-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-genius",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-genius-v1-04-00-ma-firm-013",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
         }
       ]
     },
@@ -80,7 +110,19 @@
       "id": "mares-horizon",
       "manufacturer": "Mares",
       "model": "Horizon",
+      "aliases": [
+        "Horizon SCR"
+      ],
       "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/horizon-16",
+        "manual": "https://www.mares.com/en_GB/product/horizon-instruction-manual",
+        "support": "https://www.mares.com/en_US/product/fw-horizon-scr-v01-10-18-ma-firm-014"
+      },
+      "firmwareId": "mares-horizon",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -90,6 +132,75 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/horizon-16",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_GB/product/horizon-instruction-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
+            "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-horizon-scr-v01-10-18-ma-firm-014",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-horizon-rebreather",
+      "manufacturer": "Mares",
+      "model": "Horizon",
+      "aliases": [
+        "Horizon SCR"
+      ],
+      "equipmentType": "rebreather",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/horizon-16",
+        "manual": "https://www.mares.com/en_GB/product/horizon-instruction-manual",
+        "support": "https://www.mares.com/en_US/product/fw-horizon-scr-v01-10-18-ma-firm-014"
+      },
+      "firmwareId": "mares-horizon",
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/horizon-16",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_GB/product/horizon-instruction-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-horizon-scr-v01-10-18-ma-firm-014",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -372,6 +483,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/puck-4-414149",
+        "manual": "https://www.mares.com/en_US/product/puck-4-manual-44201748",
+        "support": "https://www.mares.com/en_US/product/fw-puck-4-v01-05-01-ma-firm-20"
+      },
+      "firmwareId": "mares-puck-4",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -382,6 +499,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/puck-4-414149",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/puck-4-manual-44201748",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-puck-4-v01-05-01-ma-firm-20",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -434,6 +575,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/puck-lite",
+        "manual": "https://www.mares.com/en_US/product/puck-lite-manual-44201808",
+        "support": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18"
+      },
+      "firmwareId": "mares-puck-pro-ultra",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -442,8 +589,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/puck-lite",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/puck-lite-manual-44201808",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -500,6 +671,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/puck-lite-manual-44201808",
+        "support": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18"
+      },
+      "firmwareId": "mares-puck-pro-ultra",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -508,8 +684,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/puck-lite-manual-44201808",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -522,6 +714,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/puck-pro-ultra-manual-comp-1",
+        "support": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18"
+      },
+      "firmwareId": "mares-puck-pro-ultra",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -530,8 +727,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/puck-pro-ultra-manual-comp-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-puck-lite-puck-pro-ultra-puck-pro-ez-v01-05-01-ma-firm-18",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -566,6 +779,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/quad-2-414152",
+        "manual": "https://www.mares.com/en_US/product/quad-2-manual-44201810",
+        "support": "https://www.mares.com/en_US/product/fw-quad-2-v01-01-00-ma-firm-21"
+      },
+      "firmwareId": "mares-quad-2",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -576,6 +795,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/quad-2-414152",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/quad-2-manual-44201810",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-quad-2-v01-01-00-ma-firm-21",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -610,6 +853,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/quad-ci-414148",
+        "manual": "https://www.mares.com/en_US/product/quad-ci-manual-44201809",
+        "support": "https://www.mares.com/en_US/product/fw-quad-ci-v01-01-01-ma-firm-22"
+      },
+      "firmwareId": "mares-quad-ci",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -620,6 +869,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/quad-ci-414148",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/quad-ci-manual-44201809",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-quad-ci-v01-01-01-ma-firm-22",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -632,6 +905,12 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/sirius-414145",
+        "manual": "https://www.mares.com/en_US/product/sirius-manual-44201627",
+        "support": "https://www.mares.com/en_US/product/fw-sirius-ma-firm-016"
+      },
+      "firmwareId": "mares-sirius",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -642,6 +921,30 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/sirius-414145",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/sirius-manual-44201627",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-sirius-ma-firm-016",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -696,8 +999,14 @@
       "model": "Smart Air",
       "equipmentType": "computer",
       "attributes": {
-        "connectivity": "ble"
+        "connectivity": "usb"
       },
+      "links": {
+        "product": "https://www.mares.com/en_GB/product/smart-air-1",
+        "manual": "https://www.mares.com/en_US/product/manual-smart-air",
+        "support": "https://www.mares.com/en_US/product/fw-smart-air-v1-00-ma-firm-015"
+      },
+      "firmwareId": "mares-smart-air",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -706,8 +1015,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_GB/product/smart-air-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-smart-air",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/fw-smart-air-v1-00-ma-firm-015",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]

@@ -26,10 +26,13 @@
       "id": "divesoft-liberty",
       "manufacturer": "Divesoft",
       "model": "Liberty",
-      "equipmentType": "computer",
-      "attributes": {
-        "connectivity": "ble"
+      "equipmentType": "rebreather",
+      "links": {
+        "product": "https://www.divesoft.com/en/products/ccr-liberty",
+        "manual": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+        "support": "https://www.divesoft.com/en/downloads/ccr-liberty-rebreather"
       },
+      "firmwareId": "divesoft-liberty",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -37,9 +40,39 @@
           "checked": "2026-11-28",
           "fields": [
             "manufacturer",
-            "model",
-            "equipmentType",
-            "attributes.connectivity"
+            "model"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/products/ccr-liberty",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/manuals/ccr-liberty-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divesoft.com/en/downloads/ccr-liberty-rebreather",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]

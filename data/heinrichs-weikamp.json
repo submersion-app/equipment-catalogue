@@ -120,10 +120,18 @@
       "id": "heinrichs-weikamp-ostc-3",
       "manufacturer": "Heinrichs Weikamp",
       "model": "OSTC 3",
+      "aliases": [
+        "OSTC3"
+      ],
       "equipmentType": "computer",
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+        "support": "https://hwdiving.com/firmware/?lang=en"
+      },
+      "firmwareId": "heinrichs-weikamp-ostc-3",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -134,6 +142,22 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/firmware/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -142,10 +166,18 @@
       "id": "heinrichs-weikamp-ostc-4",
       "manufacturer": "Heinrichs Weikamp",
       "model": "OSTC 4",
+      "aliases": [
+        "OSTC4"
+      ],
       "equipmentType": "computer",
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://hwdiving.com/downloads/web_manual_hwOS4_2025_english.pdf",
+        "support": "https://hwdiving.com/firmware/?lang=en"
+      },
+      "firmwareId": "heinrichs-weikamp-ostc-4",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -154,8 +186,24 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/downloads/web_manual_hwOS4_2025_english.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/firmware/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -164,10 +212,19 @@
       "id": "heinrichs-weikamp-ostc-5",
       "manufacturer": "Heinrichs Weikamp",
       "model": "OSTC 5",
+      "aliases": [
+        "OSTC5"
+      ],
       "equipmentType": "computer",
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "product": "https://hwdiving.com/produkt/ostc-5/?lang=en",
+        "manual": "https://hwdiving.com/downloads/web_manual_hwOS4_2025_english.pdf",
+        "support": "https://hwdiving.com/firmware/?lang=en"
+      },
+      "firmwareId": "heinrichs-weikamp-ostc-5",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -176,8 +233,32 @@
           "fields": [
             "manufacturer",
             "model",
-            "equipmentType",
+            "equipmentType"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/produkt/ostc-5/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/downloads/web_manual_hwOS4_2025_english.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/firmware/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -190,6 +271,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+        "support": "https://hwdiving.com/firmware/?lang=en"
+      },
+      "firmwareId": "heinrichs-weikamp-ostc-cr",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -200,6 +286,22 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/firmware/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -274,6 +376,11 @@
       "attributes": {
         "connectivity": "ble"
       },
+      "links": {
+        "manual": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+        "support": "https://hwdiving.com/firmware/?lang=en"
+      },
+      "firmwareId": "heinrichs-weikamp-ostc-sport",
       "sources": [
         {
           "url": "https://github.com/submersion-app/libdivecomputer",
@@ -284,6 +391,22 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/downloads/hwOS_tech_sport_EN_WEB.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://hwdiving.com/firmware/?lang=en",
+          "publisher": "manufacturer",
+          "checked": "2026-11-27",
+          "fields": [
+            "links.support"
           ]
         }
       ]
