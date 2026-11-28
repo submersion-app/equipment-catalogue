@@ -1,6 +1,482 @@
 {
   "records": [
     {
+      "id": "apeks-2-gauge-console",
+      "manufacturer": "Apeks",
+      "model": "2 Gauge Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 360,
+        "depth_rating_m": 70
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/2-gauge-console-pressure-and-depth-724010",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/2-gauge-console-pressure-and-depth-724010",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-3-gauge-console",
+      "manufacturer": "Apeks",
+      "model": "3 Gauge Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 360,
+        "depth_rating_m": 70
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/3-gauge-console-pressure-depth-and-compass-724011",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/3-gauge-console-pressure-depth-and-compass-724011",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-at-octopus",
+      "manufacturer": "Apeks",
+      "model": "AT Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/at-octopus-dive-regulator-726030",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/at-octopus-dive-regulator-726030",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-atx-stage-3",
+      "manufacturer": "Apeks",
+      "model": "ATX Stage 3",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 1,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/atx-stage-3-dive-regulator-din-octopus-726019",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/atx-stage-3-dive-regulator-din-octopus-726019",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-bungee-mount-compass",
+      "manufacturer": "Apeks",
+      "model": "Bungee Mount Compass",
+      "equipmentType": "compass",
+      "attributes": {
+        "mount": "wrist",
+        "tilt_tolerance_deg": 20
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/bungee-mount-compass-dive-instrument-724002",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/bungee-mount-compass-dive-instrument-724002",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.tilt_tolerance_deg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-db4-plus-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "DB4+ 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "hp_ports": 2,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/db4-1st-stage-dive-regulator-din-726047",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/db4-1st-stage-dive-regulator-din-726047",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-ds4-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "DS4 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 1,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/ds4-1st-stage-dive-regulator-726058",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/ds4-1st-stage-dive-regulator-726058",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-ds4-nitrox-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "DS4 Nitrox 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 4,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/ds4-nitrox-1st-stage-dive-regulator-din-726059",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/ds4-nitrox-1st-stage-dive-regulator-din-726059",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-dst-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "DST 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/dst-1st-stage-dive-regulator-726052",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/dst-1st-stage-dive-regulator-726052",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-dst-nitrox-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "DST Nitrox 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 4,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/dst-nitrox-1st-stage-dive-regulator-m26-726264",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/dst-nitrox-1st-stage-dive-regulator-m26-726264",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-dsx",
       "manufacturer": "Apeks",
       "model": "DSX",
@@ -23,6 +499,626 @@
       ]
     },
     {
+      "id": "apeks-evx-octopus",
+      "manufacturer": "Apeks",
+      "model": "EVX Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx-octopus-dive-regulator-726046",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx-octopus-dive-regulator-726046",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx-tungsten",
+      "manufacturer": "Apeks",
+      "model": "EVX Tungsten",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx-tungsten-dive-regulator-726253",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx-tungsten-dive-regulator-726253",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx-tungsten-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "EVX Tungsten 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx-tungsten-1st-stage-dive-regulator-din-726269",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx-tungsten-1st-stage-dive-regulator-din-726269",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx-tungsten-2nd-stage",
+      "manufacturer": "Apeks",
+      "model": "EVX Tungsten 2nd Stage",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx-tungsten-2nd-stage-dive-regulator-726256",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx-tungsten-2nd-stage-dive-regulator-726256",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx200",
+      "manufacturer": "Apeks",
+      "model": "EVX200",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx200-dive-regulator-726013",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx200-dive-regulator-726013",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx200-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "EVX200 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx200-1st-stage-dive-regulator-din-726063",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx200-1st-stage-dive-regulator-din-726063",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-evx200-2nd-stage",
+      "manufacturer": "Apeks",
+      "model": "EVX200 2nd Stage",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/evx200-2nd-stage-dive-regulator-726255",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/evx200-2nd-stage-dive-regulator-726255",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-mtx-r-sidemount-set",
+      "manufacturer": "Apeks",
+      "model": "MTX-R Sidemount Set",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/mtx-r-sidemount-set-dive-regulator-726015",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/mtx-r-sidemount-set-dive-regulator-726015",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-mtx-rc",
+      "manufacturer": "Apeks",
+      "model": "MTX-RC",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/mtx-rc-dive-regulator-726010",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/mtx-rc-dive-regulator-726010",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-mtx-rc-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "MTX-RC 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/mtx-rc-1st-stage-dive-regulator-726051",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/mtx-rc-1st-stage-dive-regulator-726051",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-mtx-rc-octopus",
+      "manufacturer": "Apeks",
+      "model": "MTX-RC Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/mtx-rc-octopus-dive-regulator-726035",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/mtx-rc-octopus-dive-regulator-726035",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-pressure-gauge",
+      "manufacturer": "Apeks",
+      "model": "Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/pressure-gauge-dive-instrument-724004",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/pressure-gauge-dive-instrument-724004",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-pressure-gauge-and-compass",
+      "manufacturer": "Apeks",
+      "model": "Pressure Gauge and Compass",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/pressure-gauge-and-compass-dive-instrument-724009",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/pressure-gauge-and-compass-dive-instrument-724009",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-quantum-x",
       "manufacturer": "Apeks",
       "model": "Quantum X",
@@ -36,6 +1132,768 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-tek-pressure-gauge",
+      "manufacturer": "Apeks",
+      "model": "TEK Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/tek-pressure-gauge-with-hose-724007",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/tek-pressure-gauge-with-hose-724007",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/a/1a76beba-2685-48d8-af62-10b8270216e9.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-tek3-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "TEK3 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 3,
+        "hp_ports": 1,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/tek3-1st-stage-left-hand-dive-regulator-726055",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/tek3-1st-stage-left-hand-dive-regulator-726055",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-tek3-set",
+      "manufacturer": "Apeks",
+      "model": "TEK3 Set",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 3,
+        "hp_ports": 1,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/tek3-set-dive-regulator-726017",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/tek3-set-dive-regulator-726017",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-us4-1st-stage",
+      "manufacturer": "Apeks",
+      "model": "US4 1st Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 4,
+        "hp_ports": 1
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/us4-1st-stage-dive-regulator-din-726060",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/us4-1st-stage-dive-regulator-din-726060",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xl4-ocea",
+      "manufacturer": "Apeks",
+      "model": "XL4 Ocea",
+      "aliases": [
+        "Ocea"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xl4-ocea-dive-regulator-726012",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xl4-ocea-dive-regulator-726012",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xl4-ocea-octopus",
+      "manufacturer": "Apeks",
+      "model": "XL4 Ocea Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xl4-ocea-octopus-dive-regulator-726038",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xl4-ocea-octopus-dive-regulator-726038",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xl4-plus",
+      "manufacturer": "Apeks",
+      "model": "XL4+",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xl4-dive-regulator-726049",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xl4-dive-regulator-726049",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xl4-plus-2nd-stage",
+      "manufacturer": "Apeks",
+      "model": "XL4+ 2nd Stage",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xl4-2nd-stage-dive-regulator-726036",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xl4-2nd-stage-dive-regulator-726036",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xl4-plus-octopus",
+      "manufacturer": "Apeks",
+      "model": "XL4+ Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xl4-octopus-dive-regulator-726039",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xl4-octopus-dive-regulator-726039",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx40",
+      "manufacturer": "Apeks",
+      "model": "XTX40",
+      "aliases": [
+        "XTX40 with DS4"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx40-with-ds4-dive-regulator-din-726003",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx40-with-ds4-dive-regulator-din-726003",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx40-ds4-nitrox",
+      "manufacturer": "Apeks",
+      "model": "XTX40 DS4 Nitrox",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 4,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx40-ds4-nitrox-dive-regulator-726001",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx40-ds4-nitrox-dive-regulator-726001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx40-octopus",
+      "manufacturer": "Apeks",
+      "model": "XTX40 Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx40-octopus-dive-regulator-726043",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx40-octopus-dive-regulator-726043",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx50",
+      "manufacturer": "Apeks",
+      "model": "XTX50",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx50-dive-regulator-726006",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx50-dive-regulator-726006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx50-2nd-stage",
+      "manufacturer": "Apeks",
+      "model": "XTX50 2nd Stage",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx50-2nd-stage-dive-regulator-726044",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx50-2nd-stage-dive-regulator-726044",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx50-nitrox",
+      "manufacturer": "Apeks",
+      "model": "XTX50 Nitrox",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx50-nitrox-dive-regulator-din-726004",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx50-nitrox-dive-regulator-din-726004",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx50-sidemount-set",
+      "manufacturer": "Apeks",
+      "model": "XTX50 Sidemount Set",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 4,
+        "hp_ports": 2,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/xtx50-sidemount-set-dive-regulator-726016",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/xtx50-sidemount-set-dive-regulator-726016",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]

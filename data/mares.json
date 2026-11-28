@@ -1,6 +1,483 @@
 {
   "records": [
     {
+      "id": "mares-15x",
+      "manufacturer": "Mares",
+      "model": "15X",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/15x-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/15x-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-22-navy-ii",
+      "manufacturer": "Mares",
+      "model": "22 Navy II",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "connection": "yoke",
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.85
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/22-navy-first-stage-int-416270"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/abyss-22-navy-ii-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/22-navy-first-stage-int-416270",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-25xr-cr",
+      "manufacturer": "Mares",
+      "model": "25XR CR",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 2
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-25xr-dr",
+      "manufacturer": "Mares",
+      "model": "25XR DR",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 2
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-26xr",
+      "manufacturer": "Mares",
+      "model": "26XR",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/26xr-1st-stage-416424"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/26xr-1st-stage-416424",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-26xr-hr",
+      "manufacturer": "Mares",
+      "model": "26XR HR",
+      "aliases": [
+        "26XR - HR"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/26xr-hr-416423",
+        "manual": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/26xr-hr-416423",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-28xr",
+      "manufacturer": "Mares",
+      "model": "28XR",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "connection": "din"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/28xr-1st-stage-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/28xr-1st-stage-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.connection",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-28xr-hr",
+      "manufacturer": "Mares",
+      "model": "28XR HR",
+      "aliases": [
+        "28XR - HR"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/28xr-hr-416420",
+        "manual": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/28xr-hr-416420",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-2s",
+      "manufacturer": "Mares",
+      "model": "2S",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/2s-3"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/2s-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-2xr",
+      "manufacturer": "Mares",
+      "model": "2XR",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/r2-first-stage-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/r2-first-stage-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-62x",
+      "manufacturer": "Mares",
+      "model": "62X",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/62x-first-stage-416267"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/62x-first-stage-416267",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-82x",
+      "manufacturer": "Mares",
+      "model": "82X",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/82x-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/82x-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-88x",
+      "manufacturer": "Mares",
+      "model": "88X",
+      "aliases": [
+        "88X TBP"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/88x-first-stage-416276"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/88x-first-stage-416276",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-abyss-22-navy-ii",
+      "manufacturer": "Mares",
+      "model": "Abyss 22 Navy II",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/abyss-22-navy-ii-1",
+        "manual": "https://www.mares.com/en_US/product/manuals-abyss-22-navy-ii-octopus-abyss-navy"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/abyss-22-navy-ii-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-abyss-22-navy-ii-octopus-abyss-navy",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-airlab",
       "manufacturer": "Mares",
       "model": "Airlab",
@@ -14,6 +491,110 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-atlas-62x",
+      "manufacturer": "Mares",
+      "model": "Atlas 62X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/atlas-62x-416273",
+        "manual": "https://www.mares.com/en_US/product/atlas-62x-atlas-octopus-manual-46202221"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/atlas-62x-416273",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/atlas-62x-atlas-octopus-manual-46202221",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-atlas-adj-62x",
+      "manufacturer": "Mares",
+      "model": "Atlas ADJ 62X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/atlas-adj-62x-416268",
+        "manual": "https://www.mares.com/en_US/product/atlas-adj-62x-atlas-adj-octopus-manual-46202163"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/atlas-adj-62x-416268",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/atlas-adj-62x-atlas-adj-octopus-manual-46202163",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-compass-module",
+      "manufacturer": "Mares",
+      "model": "Compass Module",
+      "equipmentType": "compass",
+      "attributes": {
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/compass-module-414433"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/compass-module-414433",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "links.product"
           ]
         }
       ]
@@ -50,6 +631,229 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dual-15x",
+      "manufacturer": "Mares",
+      "model": "Dual 15X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/dual-15x-416277",
+        "manual": "https://www.mares.com/en_US/product/manual-dual-15x-dual-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/dual-15x-416277",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-dual-15x-dual-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dual-2s",
+      "manufacturer": "Mares",
+      "model": "Dual 2S",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/dual-2s-416275",
+        "manual": "https://www.mares.com/en_US/product/dual-2s-dual-octopus-manual-46202356"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/dual-2s-416275",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/dual-2s-dual-octopus-manual-46202356",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dual-adj-52x",
+      "manufacturer": "Mares",
+      "model": "Dual Adj 52X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-dual-adj-52x-octopus-dual-adj"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/293216-d9h6ju4akqo0wg48",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-dual-adj-52x-octopus-dual-adj",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-dual-adj-62x",
+      "manufacturer": "Mares",
+      "model": "Dual Adj 62X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/dual-adj-62x-416278",
+        "manual": "https://www.mares.com/en_US/product/dual-adj-62x-dual-adj-octopus-manual-46202057"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/dual-adj-62x-416278",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/dual-adj-62x-dual-adj-octopus-manual-46202057",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-epic-adj-82x",
+      "manufacturer": "Mares",
+      "model": "Epic ADJ 82X",
+      "aliases": [
+        "Epic 82X PVD"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/epic-82x-2",
+        "manual": "https://www.mares.com/en_US/product/manual-epic-adj-82x-epic-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/epic-82x-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-epic-adj-82x-epic-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-fusion-72x",
+      "manufacturer": "Mares",
+      "model": "Fusion 72X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 8
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-fusion-72x-fusion-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/293212-d9gy8q7kn6gc0gws",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-fusion-72x-fusion-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -102,6 +906,34 @@
           "checked": "2026-11-27",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-hand-compass",
+      "manufacturer": "Mares",
+      "model": "Hand Compass",
+      "equipmentType": "compass",
+      "attributes": {
+        "mount": "wrist",
+        "balance_zone": "northern"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/hand-compass-2"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/hand-compass-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "attributes.balance_zone",
+            "links.product"
           ]
         }
       ]
@@ -206,6 +1038,37 @@
       ]
     },
     {
+      "id": "mares-hr",
+      "manufacturer": "Mares",
+      "model": "HR",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/hr-2nd-stage-2",
+        "manual": "https://www.mares.com/en_US/product/28xr-hr-416409-416410-416412-46202031"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/hr-2nd-stage-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/28xr-hr-416409-416410-416412-46202031",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-icon-hd",
       "manufacturer": "Mares",
       "model": "Icon HD",
@@ -237,6 +1100,321 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-instinct-15x",
+      "manufacturer": "Mares",
+      "model": "Instinct 15X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-instinct-15x-instinct-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602338-r8utkqnd6sggwcww",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-instinct-15x-instinct-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-journey-15x",
+      "manufacturer": "Mares",
+      "model": "Journey 15X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-journey-15x-journey-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602341-r8uzr5aw7gg4ko8k",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-journey-15x-journey-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-loop-52x",
+      "manufacturer": "Mares",
+      "model": "Loop 52X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-loop-52x-loop-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/602339-r8uvntp8g2swg80s",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-loop-52x-loop-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-loop-72x",
+      "manufacturer": "Mares",
+      "model": "Loop 72X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 8
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-loop-72x-loop-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/293209-d9grrpbqn0g00c88",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-loop-72x-loop-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-loop-r2s",
+      "manufacturer": "Mares",
+      "model": "Loop R2S",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-loop-r2s-loop-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/260630-bsew96i6gg8480o0",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-loop-r2s-loop-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-console-1-gauge",
+      "manufacturer": "Mares",
+      "model": "M Console 1-Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-m-console-1-gauge-414437"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-m-console-1-gauge-414437",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-console-2-gauge",
+      "manufacturer": "Mares",
+      "model": "M Console 2-Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-m-console-2-gauge-414438"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-m-console-2-gauge-414438",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-console-3-gauge",
+      "manufacturer": "Mares",
+      "model": "M Console 3-Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-m-console-3-gauge-414439"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-m-console-3-gauge-414439",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-depth-gauge-wrist",
+      "manufacturer": "Mares",
+      "model": "M Depth Gauge Wrist",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "depth_gauge",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-m-depth-gauge-wrist-414435"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-m-depth-gauge-wrist-414435",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m-depth-gauge-wrist-capillary",
+      "manufacturer": "Mares",
+      "model": "M Depth Gauge Wrist Capillary",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "depth_gauge",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-m-depth-gauge-wrist-capilary-414436"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-m-depth-gauge-wrist-capilary-414436",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
           ]
         }
       ]
@@ -291,6 +1469,148 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-mission-1",
+      "manufacturer": "Mares",
+      "model": "Mission 1",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/mission-1-414428",
+        "manual": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/mission-1-414428",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-mission-1c",
+      "manufacturer": "Mares",
+      "model": "Mission 1C",
+      "aliases": [
+        "Mission 1C Wrist Compass"
+      ],
+      "equipmentType": "compass",
+      "attributes": {
+        "mount": "wrist",
+        "balance_zone": "northern"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/mission-1c-wrist-compass-414404"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/mission-1c-wrist-compass-414404",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.mount",
+            "attributes.balance_zone",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-mission-2",
+      "manufacturer": "Mares",
+      "model": "Mission 2",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/mission-2-414429",
+        "manual": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/mission-2-414429",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-mission-2c",
+      "manufacturer": "Mares",
+      "model": "Mission 2C",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/mission-2c-3",
+        "manual": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/mission-2c-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/mission-consoles-users-guide-44201744",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -435,6 +1755,211 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-octopus-abyss-navy",
+      "manufacturer": "Mares",
+      "model": "Octopus Abyss Navy",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true,
+        "dry_weight_kg": 0.272155
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/octopus-abyss-navy-1",
+        "manual": "https://www.mares.com/en_US/product/manuals-abyss-22-navy-ii-octopus-abyss-navy"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/octopus-abyss-navy-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-abyss-22-navy-ii-octopus-abyss-navy",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-octopus-atlas",
+      "manufacturer": "Mares",
+      "model": "Octopus Atlas",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/octopus-atlas-416567",
+        "manual": "https://www.mares.com/en_US/product/atlas-62x-atlas-octopus-manual-46202221"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/octopus-atlas-416567",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/atlas-62x-atlas-octopus-manual-46202221",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-octopus-dual",
+      "manufacturer": "Mares",
+      "model": "Octopus Dual",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/octopus-dual-416570",
+        "manual": "https://www.mares.com/en_US/product/dual-2s-dual-octopus-manual-46202356"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/octopus-dual-416570",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/dual-2s-dual-octopus-manual-46202356",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-octopus-sxs",
+      "manufacturer": "Mares",
+      "model": "Octopus SXS",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.mares.com/en_US/product/octopus-sxs-416562",
+        "manual": "https://cdn-mdb.head.com/PDM/download/516850-ndn9h94ea348s80c"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/octopus-sxs-416562",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/516850-ndn9h94ea348s80c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-planet-62x",
+      "manufacturer": "Mares",
+      "model": "Planet 62X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4,
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/planet-62x-regulator-416292"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/planet-62x-regulator-416292",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-planet-88x-tbp",
+      "manufacturer": "Mares",
+      "model": "Planet 88X TBP",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5,
+        "cold_water_rated": true,
+        "environmentally_sealed": true
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/planet-88x-tbp-416260",
+        "manual": "https://www.mares.com/en_US/product/planet-88x-tbp-416260-manual-46202327"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/planet-88x-tbp-416260",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/planet-88x-tbp-416260-manual-46202327",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -898,6 +2423,148 @@
       ]
     },
     {
+      "id": "mares-r2s-vr",
+      "manufacturer": "Mares",
+      "model": "R2S VR",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-r2xr-vr",
+      "manufacturer": "Mares",
+      "model": "R2XR VR",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/525124-nr4b6k2czhw88g4g",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/26xr-hr-416421-416422-416423-r2xr-vr-416417-28xr-hr-416419-416420-manual-46202344",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rover-15x",
+      "manufacturer": "Mares",
+      "model": "Rover 15X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/rover-15x-416254",
+        "manual": "https://www.mares.com/en_US/product/rover-15x-rover-octopus-manual-manual-reg-03"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/rover-15x-416254",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/rover-15x-rover-octopus-manual-manual-reg-03",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-rover-r2s",
+      "manufacturer": "Mares",
+      "model": "Rover R2S",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 1,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/rover-r2s-rover-octopus-manual-manual-reg-02"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/516913-ndqyal96ka8oo40o",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/rover-r2s-rover-octopus-manual-manual-reg-02",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "mares-sirius",
       "manufacturer": "Mares",
       "model": "Sirius",
@@ -1063,6 +2730,185 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-spg52",
+      "manufacturer": "Mares",
+      "model": "SPG52",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/instrument-spg52-2",
+        "manual": "https://www.mares.com/en_US/product/xr-pressure-gauges-manual"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/instrument-spg52-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/604894-rd0nsvavyiskckws",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.depth_rating_m"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/xr-pressure-gauges-manual",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-sxs-62x",
+      "manufacturer": "Mares",
+      "model": "SXS 62X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 4
+      },
+      "links": {
+        "manual": "https://cdn-mdb.head.com/PDM/download/516850-ndn9h94ea348s80c"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/516850-ndn9h94ea348s80c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-72x",
+      "manufacturer": "Mares",
+      "model": "Ultra 72X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 8
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-ultra-72x-ultra-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/293213-d9h07ob7kdcgos0s",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-ultra-72x-ultra-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-ultra-adj-82x",
+      "manufacturer": "Mares",
+      "model": "Ultra Adj 82X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "hp_ports": 2,
+        "lp_ports": 5
+      },
+      "links": {
+        "manual": "https://www.mares.com/en_US/product/manual-ultra-adj-82x-ultra-adj-octopus"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/PDM/download/293220-d9hex1p50288sogc",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.hp_ports",
+            "attributes.lp_ports"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manual-ultra-adj-82x-ultra-adj-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-vr",
+      "manufacturer": "Mares",
+      "model": "VR",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.199
+      },
+      "links": {
+        "product": "https://www.mares.com/en_US/product/vr-2nd-stage-2",
+        "manual": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr"
+      },
+      "sources": [
+        {
+          "url": "https://www.mares.com/en_US/product/vr-2nd-stage-2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.mares.com/en_US/product/manuals-25xr-cr-r2s-vr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]

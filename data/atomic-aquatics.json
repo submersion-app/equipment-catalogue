@@ -1,6 +1,102 @@
 {
   "records": [
     {
+      "id": "atomic-aquatics-b2",
+      "manufacturer": "Atomic Aquatics",
+      "model": "B2",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/b2-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/b2-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-b2-octo",
+      "manufacturer": "Atomic Aquatics",
+      "model": "B2 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/octos/b2-octo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/octos/b2-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-b2x",
+      "manufacturer": "Atomic Aquatics",
+      "model": "B2x",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/b2x-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/b2x-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "atomic-aquatics-cobalt",
       "manufacturer": "Atomic Aquatics",
       "model": "Cobalt",
@@ -40,6 +136,393 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-m1",
+      "manufacturer": "Atomic Aquatics",
+      "model": "M1",
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/m1-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/m1-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-m1-octo",
+      "manufacturer": "Atomic Aquatics",
+      "model": "M1 Octo",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": true
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/octos/m1-octo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/octos/m1-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-ss1",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SS1",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/ss1/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0059-AtomicAquatics-SS1-AI-01-2026-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/ss1/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0059-AtomicAquatics-SS1-AI-01-2026-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-st1",
+      "manufacturer": "Atomic Aquatics",
+      "model": "ST1",
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/st1-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/st1-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-t25-limited-edition-regulator",
+      "manufacturer": "Atomic Aquatics",
+      "model": "T25 Limited Edition Regulator",
+      "aliases": [
+        "T25"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/uncategorized/t25/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/uncategorized/t25/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-t3",
+      "manufacturer": "Atomic Aquatics",
+      "model": "T3",
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/t3-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/t3-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-tfx",
+      "manufacturer": "Atomic Aquatics",
+      "model": "TFX",
+      "equipmentType": "regulator",
+      "attributes": {
+        "environmentally_sealed": true,
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/tfx/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2023/07/Atomic_TFXRegulatorManual_2022_v2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/tfx/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.environmentally_sealed",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2023/07/Atomic_TFXRegulatorManual_2022_v2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-ti2-octo",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Ti2 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/octos/ti2-octo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/octos/ti2-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-z2",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Z2",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-z2-octo",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Z2 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/octos/z2-octo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/octos/z2-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-z3",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Z3",
+      "equipmentType": "regulator",
+      "attributes": {
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/regulators/z3-regulator/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/regulators/z3-regulator/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/02/AT.01.05.0010-AtomicAquatics-Regulator-User-Manual-ENG.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-z3-octo",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Z3 Octo",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/safe-seconds/octos/z3-octo/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/safe-seconds/octos/z3-octo/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]

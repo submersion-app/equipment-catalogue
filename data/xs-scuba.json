@@ -1,0 +1,1432 @@
+{
+  "records": [
+    {
+      "id": "xs-scuba-altair-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "AltAir Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/altair-octopus",
+        "manual": "https://www.xsscuba.com/s/AltAir-Octopus-Manual-Instructions-For-Use.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/AltAir-Octopus-Manual-Instructions-For-Use.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/altair-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-brawn-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Brawn Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "manual": "https://www.xsscuba.com/s/Inspire-Brawn-Octopus-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/Inspire-Brawn-Octopus-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-compass-module-supertilt",
+      "manufacturer": "XS Scuba",
+      "model": "Compass Module - SuperTilt",
+      "equipmentType": "compass",
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/compass-module-supertilt"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/compass-module-supertilt",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-2-in-brass-snap-spg",
+      "manufacturer": "XS Scuba",
+      "model": "Highland 2 in Brass & Snap SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-2-in-brass-and-snap-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-2-in-brass-and-snap-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-2-in-pvd-brass-glass-spg",
+      "manufacturer": "XS Scuba",
+      "model": "Highland 2 in PVD Brass & Glass SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 350
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-2-in-pvd-brass-and-glass-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-2-in-pvd-brass-and-glass-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-brass-glass-spg",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Brass & Glass SPG",
+      "aliases": [
+        "Highland 2 in and 2.5 in Brass & Glass SPG"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 360
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-2-in-and-2-5-in-brass-glass-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-2-in-and-2-5-in-brass-glass-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-bungee-mount-compass",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Bungee Mount Compass",
+      "equipmentType": "compass",
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-bungee-mount-compass"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-bungee-mount-compass",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-compact-argon-regulator",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Compact Argon Regulator",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "hp_ports": 1,
+        "lp_ports": 2
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/highland-compact-argon-regulator",
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/5d56f1fd7d4f8f00012c1198/1565979137278/Compact-DIN-First-Stage-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/highland-compact-argon-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/5d56f1fd7d4f8f00012c1198/1565979137278/Compact-DIN-First-Stage-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-compact-din-first-stage",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Compact DIN First Stage",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "hp_ports": 1,
+        "lp_ports": 2,
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/highland-compact-din-first-stage",
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/5d56f1fd7d4f8f00012c1198/1565979137278/Compact-DIN-First-Stage-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/highland-compact-din-first-stage",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/5d56f1fd7d4f8f00012c1198/1565979137278/Compact-DIN-First-Stage-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-mini-tech-gauge",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Mini Tech Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 350
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-mini-tech-gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-mini-tech-gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-navpro-compass",
+      "manufacturer": "XS Scuba",
+      "model": "Highland NavPro Compass",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "tilt_tolerance_deg": 30
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-navpro-compass"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-navpro-compass",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.tilt_tolerance_deg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-pressure-compass-combo-with-miflex-hose",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Pressure/Compass Combo with Miflex Hose",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-pressure-compass-combo-with-miflex-hose"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-pressure-compass-combo-with-miflex-hose",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-pressure-depth-combo-with-miflex-hose",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Pressure/Depth Combo with Miflex Hose",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-pressure-depth-combo-with-miflex-hose"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-pressure-depth-combo-with-miflex-hose",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-thin-line-pressure-gauge-complete",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Thin-Line Pressure Gauge - Complete",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-thin-line-pressure-gauge-complete"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-thin-line-pressure-gauge-complete",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-thin-line-spg",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Thin-Line SPG",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-thin-line-spg"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-thin-line-spg",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-thin-line-spg-dual-scale",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Thin-Line SPG, Dual Scale",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 350
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/highland-thin-line-spg-dual-scale"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/highland-thin-line-spg-dual-scale",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-vortex",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Vortex",
+      "aliases": [
+        "Highland Vortex Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": true,
+        "environmentally_sealed": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/highland-vortex-regulator",
+        "manual": "https://www.xsscuba.com/s/Vortex-Owners-Manual-Web.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/highland-vortex-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/s/Vortex-Owners-Manual-Web.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-vortex-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Vortex Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/highland-vortex-octopus",
+        "manual": "https://www.xsscuba.com/s/RM0416-Vortex-Octo-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/highland-vortex-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/s/RM0416-Vortex-Octo-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-highland-vortex-regulator-streamlined-set",
+      "manufacturer": "XS Scuba",
+      "model": "Highland Vortex Regulator Streamlined Set",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/highland-vortex-regulator-streamlined-set"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/highland-vortex-regulator-streamlined-set",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-hookah",
+      "manufacturer": "XS Scuba",
+      "model": "Hookah",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/hookah",
+        "manual": "https://www.xsscuba.com/s/Hookah-Second-Stage-Manual-Instructions-For-Use.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/Hookah-Second-Stage-Manual-Instructions-For-Use.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/hookah",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-inspire",
+      "manufacturer": "XS Scuba",
+      "model": "Inspire",
+      "aliases": [
+        "Inspire Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": false,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/inspire-regulator",
+        "manual": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/inspire-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-inspire-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Inspire Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/inspire-octopus",
+        "manual": "https://www.xsscuba.com/s/Inspire-Brawn-Octopus-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/Inspire-Brawn-Octopus-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/inspire-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-multimax-breathable-inflator",
+      "manufacturer": "XS Scuba",
+      "model": "MultiMax Breathable Inflator",
+      "aliases": [
+        "MultiMax"
+      ],
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false,
+        "dry_weight_kg": 0.15
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/multimax-breathable-inflator",
+        "manual": "https://www.xsscuba.com/s/MultiMax-Owners-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/MultiMax-Owners-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/multimax-breathable-inflator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-navigator-console-3-gauge",
+      "manufacturer": "XS Scuba",
+      "model": "Navigator Console - 3 Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 420
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/navigator-console-3-gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/navigator-console-3-gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-pony-bottle-gauge",
+      "manufacturer": "XS Scuba",
+      "model": "Pony Bottle Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 344.7379,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/pony-bottle-gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/pony-bottle-gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-pony-regulator",
+      "manufacturer": "XS Scuba",
+      "model": "Pony Regulator",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "hp_ports": 1,
+        "lp_ports": 2
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/pony-regulator"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/pony-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.hp_ports",
+            "attributes.lp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quest",
+      "manufacturer": "XS Scuba",
+      "model": "Quest",
+      "aliases": [
+        "Quest Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": false,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/quest-regulator",
+        "manual": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/quest-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quest-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Quest Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/quest-octopus",
+        "manual": "https://www.xsscuba.com/s/RM0228-rev-26D-Inspire-Quest-Xplore-Octo-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/quest-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/s/RM0228-rev-26D-Inspire-Quest-Xplore-Octo-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-compass-bungee-mount",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Compass - Bungee Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-compass-bungee-mount"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-compass-bungee-mount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-compass-clip-n-go",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Compass - Clip n Go",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-compass-clip-n-go-compass"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-compass-clip-n-go-compass",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-compass-hose-mount",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Compass - Hose Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-compass-hose-mount"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-compass-hose-mount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-compass-retractable",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Compass - Retractable",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-compass-retractable"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-compass-retractable",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-compass-wrist-mount",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Compass - Wrist Mount",
+      "equipmentType": "compass",
+      "attributes": {
+        "compass_type": "analog",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-compass-wrist-mount"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-compass-wrist-mount",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.compass_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-console-pressure-compass",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Console - Pressure & Compass",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-pressure-compass"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-pressure-compass",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-console-pressure-depth",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Console - Pressure & Depth",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-pressure-depth"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-pressure-depth",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-console-pressure-depth-compass",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Console - Pressure, Depth & Compass",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-pressure-depth-compass"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-pressure-depth-compass",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-depth-gauge-wrist",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Depth Gauge - Wrist",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "depth_gauge",
+        "mount": "wrist"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-depth-gauge-wrist"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-depth-gauge-wrist",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-quikvu-pressure-gauge",
+      "manufacturer": "XS Scuba",
+      "model": "QuikVu Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 400
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/quikvu-pressure-gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/quikvu-pressure-gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-standard-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Standard Octopus",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "cold_water_rated": false
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/standard-octopus",
+        "manual": "https://www.xsscuba.com/s/Standard-Octopus-Manual-Instructions-For-Use-nxxs.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/Standard-Octopus-Manual-Instructions-For-Use-nxxs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/standard-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-standard-pressure-gauge",
+      "manufacturer": "XS Scuba",
+      "model": "Standard Pressure Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 420
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/gauges/standard-pressure-gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/gauges/standard-pressure-gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-xplore",
+      "manufacturer": "XS Scuba",
+      "model": "Xplore",
+      "aliases": [
+        "Xplore Regulator"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": false,
+        "lp_ports": 4,
+        "hp_ports": 1,
+        "connection": "yoke"
+      },
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/xplore-regulator",
+        "manual": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/s/2026-Regulator-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/regulators/xplore-regulator",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "attributes.connection",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-xplore-octopus",
+      "manufacturer": "XS Scuba",
+      "model": "Xplore Octopus",
+      "equipmentType": "secondStage",
+      "links": {
+        "product": "https://www.xsscuba.com/regulators/xplore-octopus",
+        "manual": "https://www.xsscuba.com/s/RM0228-rev-26D-Inspire-Quest-Xplore-Octo-Manual.pdf",
+        "support": "https://www.xsscuba.com/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.xsscuba.com/regulators/xplore-octopus",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/s/RM0228-rev-26D-Inspire-Quest-Xplore-Octo-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

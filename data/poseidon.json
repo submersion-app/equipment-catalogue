@@ -1,0 +1,1317 @@
+{
+  "records": [
+    {
+      "id": "poseidon-350-bar-mini-gauge",
+      "manufacturer": "Poseidon",
+      "model": "350 bar Mini Gauge",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg",
+        "gauge_max_pressure_bar": 350
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0600.030-350%20bar%20Mini%20Gauge"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0600.030-350%20bar%20Mini%20Gauge",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cirrus-black-double-console",
+      "manufacturer": "Poseidon",
+      "model": "Cirrus Black Double Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0600.001.283-Double%20console%20300%20bar___252F4350%20Psi%20m___252Ff%20black%2032in___252F80c"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0600.001.283-Double%20console%20300%20bar___252F4350%20Psi%20m___252Ff%20black%2032in___252F80c",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cirrus-compass",
+      "manufacturer": "Poseidon",
+      "model": "Cirrus Compass",
+      "aliases": [
+        "Compass Cirrus Cover + Holster"
+      ],
+      "equipmentType": "compass",
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/8672-Compass%20Cirrus%20Cover%20%2B%20Holster"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/8672-Compass%20Cirrus%20Cover%20%2B%20Holster",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cirrus-pressure-gauge",
+      "manufacturer": "Poseidon",
+      "model": "Cirrus Pressure Gauge",
+      "aliases": [
+        "Pressure gauge Yellow with Hose"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/7929.283-Pressure%20gauge%20300%20bar%20w%2080%20cm%20hose"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/7929.283-Pressure%20gauge%20300%20bar%20w%2080%20cm%20hose",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cirrus-pressure-gauge-naked",
+      "manufacturer": "Poseidon",
+      "model": "Cirrus Pressure Gauge Naked",
+      "aliases": [
+        "Pressure Gauge Naked Yellow with Hose"
+      ],
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0600.010.285-Pressure%20Gauge%20Naked%20Yellow%20300%20bar%2C%2020cm%20hose"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0600.010.285-Pressure%20Gauge%20Naked%20Yellow%20300%20bar%2C%2020cm%20hose",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cirrus-twin-console",
+      "manufacturer": "Poseidon",
+      "model": "Cirrus Twin Console",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "console",
+        "mount": "console"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/8671.1948-Twin%20Console%20300%20bar___252Fm%20w%2080%20cm%20hose"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/8671.1948-Twin%20Console%20300%20bar___252Fm%20w%2080%20cm%20hose",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "attributes.mount",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-5000",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon 5000",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/cyklon",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912717",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/cyklon",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-5000-secondstage",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon 5000",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/3354.283-2%3And%20Stage%20Cyklon%205000%2C%20Black",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912717",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/3354.283-2%3And%20Stage%20Cyklon%205000%2C%20Black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-5000-yoke",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon 5000 Yoke",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "yoke",
+        "cold_water_rated": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/cyklon",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/3720.10-1%3Ast%20Stage%20Cyklon%2C%20Fixed%20Yoke",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912718",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/cyklon",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-classic",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon Classic",
+      "aliases": [
+        "Cyklon 5000 G5/8"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/3720-1%3Ast%20Stage%20Cyklon%20Classic",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/3720-1%3Ast%20Stage%20Cyklon%20Classic",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-fixed-yoke",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon Fixed Yoke",
+      "aliases": [
+        "Cyklon 5000 Yoke"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "yoke",
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/3720.10-1%3Ast%20Stage%20Cyklon%2C%20Fixed%20Yoke",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/3720.10-1%3Ast%20Stage%20Cyklon%2C%20Fixed%20Yoke",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-metal",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon Metal",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/3354.21351-2%3And%20Stage%20Cyklon%20Metal",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912719",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/3354.21351-2%3And%20Stage%20Cyklon%20Metal",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-metal-5000",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon Metal 5000",
+      "aliases": [
+        "Cyklon Metal"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/cyklon",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912719",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/cyklon",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/Cyklon_User_Manual-4,4.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-x",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon X",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/cyklon",
+        "manual": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/CyklonX%20user%20manual-1,8.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912716",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/cyklon",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-diving.s3.eu-central-1.amazonaws.com/pdf/CyklonX%20user%20manual-1,8.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-cyklon-x-metal",
+      "manufacturer": "Poseidon",
+      "model": "Cyklon X Metal",
+      "equipmentType": "regulator",
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/cyklon"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/cyklon",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-jetstream",
+      "manufacturer": "Poseidon",
+      "model": "Jetstream",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.19
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0120005.283-2nd%20stage%20Jetstream%2C%20black",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981414"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912713",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0120005.283-2nd%20stage%20Jetstream%2C%20black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981414",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-jetstream-mk3",
+      "manufacturer": "Poseidon",
+      "model": "Jetstream Mk3",
+      "aliases": [
+        "Jetstream"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/jetstream",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981414"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912713",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/jetstream",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981414",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-pressure-gauge-300-bar-4350-psi-black",
+      "manufacturer": "Poseidon",
+      "model": "Pressure Gauge 300 bar/4350 Psi, Black",
+      "equipmentType": "instrument",
+      "attributes": {
+        "instrument_type": "spg"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0600.000.283-Pressure%20Gauge%20300%20bar___252F4350%20Psi%2C%20black%2C%2032in___252F80cm"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0600.000.283-Pressure%20Gauge%20300%20bar___252F4350%20Psi%2C%20black%2C%2032in___252F80cm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-cyklon",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Cyklon",
+      "aliases": [
+        "Xstream Cyklon G5/8"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.006.21351-1%3Aa%20Steg%20Xstream%20Cyklon%20G5___252F8%22",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.006.21351-1%3Aa%20Steg%20Xstream%20Cyklon%20G5___252F8%22",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep-firststage",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.000.21351-1st%20Stage%20Xstream%20Deep%20G5___252F8%22",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.000.21351-1st%20Stage%20Xstream%20Deep%20G5___252F8%22",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep",
+      "aliases": [
+        "Xstream Deep Black"
+      ],
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/xstream",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912711",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/xstream",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep-secondstage",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep",
+      "aliases": [
+        "Xstream Octopus"
+      ],
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.152
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0120000.4610-2%3And%20Stage%20Xstream%209___252F16%20Deep%2C%20Black",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912711",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0120000.4610-2%3And%20Stage%20Xstream%209___252F16%20Deep%2C%20Black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep-360",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep 360",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.030-Xstream%20Deep%20360%20First%20Stage%20%28Pre-Order%2A%29",
+        "manual": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.030-Xstream%20Deep%20360%20First%20Stage%20%28Pre-Order%2A%29",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep-360-yoke",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep 360 Yoke",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "yoke",
+        "cold_water_rated": true,
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.031-Xstream%20Deep%20360%20Yoke%20First%20Stage%20%28Pre-Order%2A%29",
+        "manual": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.031-Xstream%20Deep%20360%20Yoke%20First%20Stage%20%28Pre-Order%2A%29",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-deep-fixed-yoke",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Deep Fixed Yoke",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "yoke"
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110020.283-Xstream%20Deep%20Fixed%20Yoke%20first%20stage",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110020.283-Xstream%20Deep%20Fixed%20Yoke%20first%20stage",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-duration-firststage",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Duration",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.003.21352-1%3Ast%20Stage%20Xstream%20Duration%20G5___252F8%22",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.003.21352-1%3Ast%20Stage%20Xstream%20Duration%20G5___252F8%22",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-duration",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Duration",
+      "equipmentType": "regulator",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/xstream",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912714",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/xstream",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-duration-secondstage",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Duration",
+      "equipmentType": "secondStage",
+      "attributes": {
+        "dry_weight_kg": 0.152
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0120001.21354-2%3And%20Stage%20Xstream%209___252F16%20Duration",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912714",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0120001.21354-2%3And%20Stage%20Xstream%209___252F16%20Duration",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-duration-m26x2",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Duration M26x2",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.001.21352-1%3Ast%20Stage%20Xstream%20Duration%20M26x2",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.001.21352-1%3Ast%20Stage%20Xstream%20Duration%20M26x2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-oxygen-m26",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Oxygen M26",
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": true,
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/xstream",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912712",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/xstream",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-oxygen-m26x2",
+      "manufacturer": "Poseidon",
+      "model": "Xstream Oxygen M26x2",
+      "aliases": [
+        "Xstream Oxygen M26"
+      ],
+      "equipmentType": "firstStage",
+      "attributes": {
+        "lp_ports": 5,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.002.21353-1%3Ast%20Stage%20Xstream%20Oxygen%20M26x2",
+        "manual": "https://www.poseidon.com/_itcm/file.php?id=981415"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=912712",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lp_ports",
+            "attributes.hp_ports"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.002.21353-1%3Ast%20Stage%20Xstream%20Oxygen%20M26x2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.poseidon.com/_itcm/file.php?id=981415",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-x-deep-360",
+      "manufacturer": "Poseidon",
+      "model": "Xstream X Deep 360",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "din",
+        "cold_water_rated": true,
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.032-Xstream%20X%20Deep%20360%20First%20Stage%20%28Pre-Order%2A%29",
+        "manual": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.032-Xstream%20X%20Deep%20360%20First%20Stage%20%28Pre-Order%2A%29",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poseidon-xstream-x-deep-360-yoke",
+      "manufacturer": "Poseidon",
+      "model": "Xstream X Deep 360 Yoke",
+      "equipmentType": "firstStage",
+      "attributes": {
+        "connection": "yoke",
+        "cold_water_rated": true,
+        "lp_ports": 7,
+        "hp_ports": 2
+      },
+      "links": {
+        "product": "https://www.poseidon.com/en-SE/product/gidn/0110.033-Xstream%20X%20Deep%20360%20Yoke%20First%20Stage%20%28Pre-Order%2A%29",
+        "manual": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.poseidon.com/en-SE/product/gidn/0110.033-Xstream%20X%20Deep%20360%20Yoke%20First%20Stage%20%28Pre-Order%2A%29",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connection",
+            "attributes.cold_water_rated",
+            "attributes.lp_ports",
+            "attributes.hp_ports",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://poseidon-pimcore-prod.s3.eu-central-1.amazonaws.com/assets/Assets/Products/10-regulators/main/0110-030-1st%20Stage%20Xstream%20Deep%20G5-8-/User%20Manual%20Xstream%20360%20-%20ver1,2.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}
