@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/submersion-app/equipment-catalogue/schema/format-1.schema.json",
+  "title": "Submersion equipment catalogue, format 1",
+  "description": "Gear models: what each is, the facts its maker publishes, and the maker's product, manual and support pages. The app ignores keys it does not know, so this schema allows them; the repository's own data files are checked strictly (see ecat/validate.py).",
+  "type": "object",
+  "required": [
+    "format",
+    "generatedAt",
+    "records"
+  ],
+  "properties": {
+    "format": {
+      "description": "Format version. The app ignores a file whose format it does not know.",
+      "type": "integer",
+      "const": 1
+    },
+    "generatedAt": {
+      "description": "When the file was built, UTC. The app uses the newer of its bundled and downloaded copies by this.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^\\S(.*\\S)?$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "maxLength": 2000,
+      "pattern": "^https://[^\\s]+$"
+    },
+    "equipmentType": {
+      "enum": [
+        "regulator",
+        "firstStage",
+        "secondStage",
+        "hose",
+        "bcd",
+        "backplate",
+        "wing",
+        "harness",
+        "tankBand",
+        "weightPocket",
+        "gearPocket",
+        "wetsuit",
+        "drysuit",
+        "undersuit",
+        "baselayer",
+        "rashGuard",
+        "vest",
+        "fins",
+        "mask",
+        "snorkel",
+        "computer",
+        "transmitter",
+        "instrument",
+        "compass",
+        "tank",
+        "rebreather",
+        "weights",
+        "light",
+        "camera",
+        "lens",
+        "port",
+        "housing",
+        "trayHandle",
+        "armClamp",
+        "strobe",
+        "videoLight",
+        "floatArm",
+        "smb",
+        "reel",
+        "knife",
+        "tool",
+        "hood",
+        "gloves",
+        "boots",
+        "socks",
+        "dpv",
+        "bag",
+        "o2Cell",
+        "battery",
+        "other"
+      ]
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "manufacturer",
+        "model",
+        "equipmentType",
+        "sources"
+      ],
+      "properties": {
+        "id": {
+          "description": "Permanent once published: items store it. A new id is <maker>-<model>, with -<type> on a collision.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 100
+        },
+        "manufacturer": {
+          "description": "The maker's own spelling.",
+          "$ref": "#/$defs/text"
+        },
+        "manufacturerAliases": {
+          "description": "Other maker spellings, including libdivecomputer's.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "model": {
+          "description": "The maker's own spelling.",
+          "$ref": "#/$defs/text"
+        },
+        "aliases": {
+          "description": "Other model spellings divers or devices use.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "equipmentType": {
+          "description": "One of the app's EquipmentType names. A model sold as two types is two records.",
+          "$ref": "#/$defs/equipmentType"
+        },
+        "attributes": {
+          "description": "Curated attribute values of the app (schema/attribute-keys.json), in storage units: metres, bar, kilograms.",
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          }
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "product": {
+              "$ref": "#/$defs/httpsUrl"
+            },
+            "manual": {
+              "$ref": "#/$defs/httpsUrl"
+            },
+            "support": {
+              "$ref": "#/$defs/httpsUrl"
+            }
+          },
+          "additionalProperties": false
+        },
+        "firmwareId": {
+          "description": "The id of the same model in submersion-app/firmware-catalogue.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "sources": {
+          "description": "Where every fact was read. A field two sources give is taken from the manufacturer's.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "url",
+        "publisher",
+        "checked",
+        "fields"
+      ],
+      "properties": {
+        "url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "publisher": {
+          "enum": [
+            "manufacturer",
+            "libdivecomputer",
+            "thirdParty"
+          ]
+        },
+        "checked": {
+          "description": "When the page was read.",
+          "type": "string",
+          "format": "date"
+        },
+        "fields": {
+          "description": "The record fields this page gives: manufacturer, model, equipmentType, attributes.<key>, links.<kind>.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(manufacturer|model|equipmentType|attributes\\.[a-z0-9_]+|links\\.(product|manual|support))$"
+          }
+        }
+      }
+    }
+  }
+}
