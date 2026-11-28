@@ -616,6 +616,90 @@
       ]
     },
     {
+      "id": "hollis-f1",
+      "manufacturer": "Hollis",
+      "model": "F1",
+      "aliases": [
+        "F 1"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/f1-bat-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/f1-bat-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-f1-lt",
+      "manufacturer": "Hollis",
+      "model": "F1 LT",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/f1-lt/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/f1-lt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-f2",
+      "manufacturer": "Hollis",
+      "model": "F2",
+      "aliases": [
+        "F 2"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/f2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/f2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-h-o2-din-first-stage",
       "manufacturer": "Hollis",
       "model": "H-O2 DIN First Stage",
@@ -806,6 +890,102 @@
             "model",
             "equipmentType",
             "attributes.instrument_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-m1-mask",
+      "manufacturer": "Hollis",
+      "model": "M1 Mask",
+      "aliases": [
+        "M1"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/mask-m-1/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/mask-m-1/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-m3-mask",
+      "manufacturer": "Hollis",
+      "model": "M3 Mask",
+      "aliases": [
+        "M3"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/m3-mask-black/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2017/05/M3_Mask_Instructions__12_4120_r01__12_17_13.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/m3-mask-black/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2017/05/M3_Mask_Instructions__12_4120_r01__12_17_13.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-m4-mask",
+      "manufacturer": "Hollis",
+      "model": "M4 Mask",
+      "aliases": [
+        "M4"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/m4-mask/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/m4-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
             "links.product"
           ]
         }

@@ -97,6 +97,32 @@
       ]
     },
     {
+      "id": "atomic-aquatics-bladefin",
+      "manufacturer": "Atomic Aquatics",
+      "model": "BladeFin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "paddle"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/fins/bladefin/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/fins/bladefin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "atomic-aquatics-cobalt",
       "manufacturer": "Atomic Aquatics",
       "model": "Cobalt",
@@ -136,6 +162,92 @@
             "model",
             "equipmentType",
             "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-frameless-2-mask",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Frameless 2 Mask",
+      "aliases": [
+        "Frameless 2"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/frameless2-mask/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/frameless2-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-frameless-mask",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Frameless Mask",
+      "aliases": [
+        "Frameless"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/frameless-mask/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/frameless-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-full-foot-splitfin",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Full Foot SplitFin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot",
+        "blade_style": "split"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/fins/full-foot-splitfin/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/fins/full-foot-splitfin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
+            "links.product"
           ]
         }
       ]
@@ -202,6 +314,65 @@
             "model",
             "equipmentType",
             "attributes.cold_water_rated",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-open-heel-hec-splitfins-with-spring-straps",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Open Heel HEC SplitFins with Spring Straps",
+      "aliases": [
+        "HEC SplitFins"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel",
+        "blade_style": "split"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/fins/open-heel-hec-splitfins-with-spring-straps/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/fins/open-heel-hec-splitfins-with-spring-straps/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-open-heel-splitfin",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Open Heel SplitFin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel",
+        "blade_style": "split"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/fins/dive-fins-open-heel-splitfin-from-atomic-aquatics/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/fins/dive-fins-open-heel-splitfin-from-atomic-aquatics/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
             "links.product"
           ]
         }
@@ -275,6 +446,150 @@
           "checked": "2026-11-28",
           "fields": [
             "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-subframe",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SubFrame",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/subframe/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/subframe/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-subframe-arc",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SubFrame Arc",
+      "aliases": [
+        "SubFrame ARC"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/subframe-arc/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/subframe-arc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-sv1-contour-snorkel",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SV1 Contour Snorkel",
+      "aliases": [
+        "SV1"
+      ],
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/snorkels/sv1-contour-snorkel/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/snorkels/sv1-contour-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-sv1-flex-snorkel",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SV1 Flex Snorkel",
+      "aliases": [
+        "SV1 Flex"
+      ],
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/snorkels/sv1-flex/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/snorkels/sv1-flex/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-sv2-snorkel",
+      "manufacturer": "Atomic Aquatics",
+      "model": "SV2 Snorkel",
+      "aliases": [
+        "SV2"
+      ],
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/snorkels/sv2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/snorkels/sv2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
           ]
         }
       ]
@@ -413,6 +728,113 @@
             "manufacturer",
             "model",
             "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-venom",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Venom",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/venom/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/venom/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-venom-arc",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Venom ARC",
+      "aliases": [
+        "Venom Arc"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/venom-arc/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/venom-arc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-venom-frameless",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Venom Frameless",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/masks/venom-frameless/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/masks/venom-frameless/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-x1-bladefin",
+      "manufacturer": "Atomic Aquatics",
+      "model": "X1 BladeFin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "paddle"
+      },
+      "links": {
+        "product": "https://www.atomicaquatics.com/products/fins/x1bladefin/"
+      },
+      "sources": [
+        {
+          "url": "https://www.atomicaquatics.com/products/fins/x1bladefin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
             "links.product"
           ]
         }

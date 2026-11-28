@@ -205,6 +205,50 @@
       ]
     },
     {
+      "id": "aqua-lung-air-dry",
+      "manufacturer": "Aqua Lung",
+      "model": "Air Dry",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/air-dry-dive-snorkel-701511",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/air-dry-dive-snorkel-701511",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-al50-pressure-gauge",
       "manufacturer": "Aqua Lung",
       "model": "AL50 Pressure Gauge",
@@ -546,6 +590,46 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-curl",
+      "manufacturer": "Aqua Lung",
+      "model": "Curl",
+      "equipmentType": "snorkel",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/curl-snorkeling-snorkel-731509",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/curl-snorkeling-snorkel-731509",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1706,6 +1790,94 @@
       ]
     },
     {
+      "id": "aqua-lung-impulse-classic",
+      "manufacturer": "Aqua Lung",
+      "model": "Impulse Classic",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/impulse-classic-dive-snorkel-701505",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/impulse-classic-dive-snorkel-701505",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-impulse-classic-flex",
+      "manufacturer": "Aqua Lung",
+      "model": "Impulse Classic Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/impulse-classic-flex-dive-snorkel-701509",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/impulse-classic-flex-dive-snorkel-701509",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-leg3nd",
       "manufacturer": "Aqua Lung",
       "model": "Leg3nd",
@@ -1903,6 +2075,50 @@
       ]
     },
     {
+      "id": "aqua-lung-linea",
+      "manufacturer": "Aqua Lung",
+      "model": "Linea",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/linea-dive-mask-701024",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/linea-dive-mask-701024",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-liquid-grip-3mm",
       "manufacturer": "Aqua Lung",
       "model": "Liquid Grip 3mm",
@@ -1955,6 +2171,52 @@
       ]
     },
     {
+      "id": "aqua-lung-look",
+      "manufacturer": "Aqua Lung",
+      "model": "Look",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "dry_weight_kg": 0.185
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/look-dive-mask-701025",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/look-dive-mask-701025",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-lotus",
       "manufacturer": "Aqua Lung",
       "model": "Lotus",
@@ -1984,6 +2246,174 @@
         },
         {
           "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-nalu",
+      "manufacturer": "Aqua Lung",
+      "model": "Nalu",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/nalu-snorkeling-mask-731021",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/nalu-snorkeling-mask-731021",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-nalu-snorkel",
+      "manufacturer": "Aqua Lung",
+      "model": "Nalu",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/nalu-snorkeling-snorkel-731510",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/nalu-snorkeling-snorkel-731510",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-neos",
+      "manufacturer": "Aqua Lung",
+      "model": "Neos",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/neos-snorkeling-mask-731018",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/neos-snorkeling-mask-731018",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-phazer",
+      "manufacturer": "Aqua Lung",
+      "model": "Phazer",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/phazer-dive-fins-700008",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/phazer-dive-fins-700008",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -2177,6 +2607,46 @@
       ]
     },
     {
+      "id": "aqua-lung-reveal-ultrafit",
+      "manufacturer": "Aqua Lung",
+      "model": "Reveal Ultrafit",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/reveal-ultrafit-dive-mask-701021",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/reveal-ultrafit-dive-mask-701021",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-rogue",
       "manufacturer": "Aqua Lung",
       "model": "Rogue",
@@ -2347,6 +2817,178 @@
       ]
     },
     {
+      "id": "aqua-lung-sphera-x",
+      "manufacturer": "Aqua Lung",
+      "model": "Sphera X",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/sphera-x-freediving-mask-701012",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/sphera-x-freediving-mask-701012",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-storm",
+      "manufacturer": "Aqua Lung",
+      "model": "Storm",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/storm-dive-fins-700010",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/storm-dive-fins-700010",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-storm-max",
+      "manufacturer": "Aqua Lung",
+      "model": "Storm Max",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/storm-max-dive-fins-700011",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/storm-max-dive-fins-700011",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-stratos-3",
+      "manufacturer": "Aqua Lung",
+      "model": "Stratos 3",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/stratos-3-dive-fins-700005",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/stratos-3-dive-fins-700005",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-superlow-3mm",
       "manufacturer": "Aqua Lung",
       "model": "Superlow 3mm",
@@ -2430,6 +3072,50 @@
             "model",
             "equipmentType",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-teknika",
+      "manufacturer": "Aqua Lung",
+      "model": "Teknika",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/teknika-dive-mask-701026",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/teknika-dive-mask-701026",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -2587,6 +3273,90 @@
       ]
     },
     {
+      "id": "aqua-lung-urchin-jr-2-0",
+      "manufacturer": "Aqua Lung",
+      "model": "Urchin Jr 2.0",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.aqualung.com/en/product/urchin-jr-2-0-snorkeling-mask-junior-731019",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/urchin-jr-2-0-snorkeling-mask-junior-731019",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-wind",
+      "manufacturer": "Aqua Lung",
+      "model": "Wind",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/wind-dive-fins-700006",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/wind-dive-fins-700006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-wrist-compass",
       "manufacturer": "Aqua Lung",
       "model": "Wrist Compass",
@@ -2622,6 +3392,94 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-zephyr-flex",
+      "manufacturer": "Aqua Lung",
+      "model": "Zephyr Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/zephyr-flex-dive-snorkel-701510",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/zephyr-flex-dive-snorkel-701510",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-zinger-2-0",
+      "manufacturer": "Aqua Lung",
+      "model": "Zinger 2.0",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/zinger-2-0-snorkeling-fins-730006",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/zinger-2-0-snorkeling-fins-730006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/2/52c151f1-d951-4e93-a9c5-f7af67c1e1cb.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [

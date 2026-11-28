@@ -1,6 +1,78 @@
 {
   "records": [
     {
+      "id": "tusa-compact-snorkeling-fin",
+      "manufacturer": "Tusa",
+      "model": "Compact Snorkeling Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://tusa.com/product/compact-snorkeling-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/compact-snorkeling-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-dry-snorkel",
+      "manufacturer": "Tusa",
+      "model": "Dry Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true
+      },
+      "links": {
+        "product": "https://tusa.com/product/dry-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/dry-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tusa-element-ii-iq-750",
       "manufacturer": "Tusa",
       "model": "Element II (IQ-750)",
@@ -14,6 +86,717 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-freediving-adult-mask",
+      "manufacturer": "Tusa",
+      "model": "Freediving Adult Mask",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://tusa.com/product/freediving-adult-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/freediving-adult-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-freedom-ceos-mask",
+      "manufacturer": "Tusa",
+      "model": "Freedom Ceos Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "internal_volume_ml": 180,
+        "dry_weight_kg": 0.184
+      },
+      "links": {
+        "product": "https://tusa.com/product/freedom-ceos-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/freedom-ceos-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-freedom-elite-mask",
+      "manufacturer": "Tusa",
+      "model": "Freedom Elite Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 220,
+        "dry_weight_kg": 0.233
+      },
+      "links": {
+        "product": "https://tusa.com/product/freedom-elite-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/freedom-elite-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-freedom-hd-mask",
+      "manufacturer": "Tusa",
+      "model": "Freedom HD Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 265,
+        "dry_weight_kg": 0.27
+      },
+      "links": {
+        "product": "https://tusa.com/product/freedom-hd-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/freedom-hd-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-freedom-tri-quest-mask",
+      "manufacturer": "Tusa",
+      "model": "Freedom Tri-Quest Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 319,
+        "dry_weight_kg": 0.254
+      },
+      "links": {
+        "product": "https://tusa.com/product/freedom-tri-quest-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/freedom-tri-quest-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-full-foot-rubber-fin",
+      "manufacturer": "Tusa",
+      "model": "Full Foot Rubber Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot"
+      },
+      "links": {
+        "product": "https://tusa.com/product/full-foot-rubber-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/full-foot-rubber-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-full-face-snorkeling-mask",
+      "manufacturer": "Tusa",
+      "model": "Full-Face Snorkeling Mask",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://tusa.com/product/full-face-snorkeling-mask/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/full-face-snorkeling-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyflex-switch-fin",
+      "manufacturer": "Tusa",
+      "model": "HyFlex Switch Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/hyflex-switch-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyflex-switch-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyflex-switch-pro-fin",
+      "manufacturer": "Tusa",
+      "model": "HyFlex Switch Pro Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/hyflex-switch-pro-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyflex-switch-pro-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyflex-tri-force-fin",
+      "manufacturer": "Tusa",
+      "model": "HyFlex Tri-Force Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://tusa.com/product/hyflex-tri-force/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyflex-tri-force/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyflex-vesna-fin",
+      "manufacturer": "Tusa",
+      "model": "HyFlex Vesna Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://tusa.com/product/vesna-fin-with-bungee-strap/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyflex-vesna/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.blade_style"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product/vesna-fin-with-bungee-strap/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyflex-zoom-fin",
+      "manufacturer": "Tusa",
+      "model": "HyFlex Zoom Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "split"
+      },
+      "links": {
+        "product": "https://tusa.com/product/hyflex-zoom-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyflex-zoom-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-hyperdry-elite-ii-snorkel",
+      "manufacturer": "Tusa",
+      "model": "Hyperdry Elite II Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "dry",
+        "purge_valve": true,
+        "dry_weight_kg": 0.161
+      },
+      "links": {
+        "product": "https://tusa.com/product/hyperdry-elite-ii-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/hyperdry-elite-ii-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-imprex-3d-hyperdry-mask",
+      "manufacturer": "Tusa",
+      "model": "Imprex 3D Hyperdry Mask",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://tusa.com/product/imprex-3d-hyperdry-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/imprex-3d-hyperdry-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-imprex-duo-fin",
+      "manufacturer": "Tusa",
+      "model": "Imprex Duo Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/imprex-duo-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/imprex-duo-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-imprex-ii-hyperdry-snorkel",
+      "manufacturer": "Tusa",
+      "model": "Imprex II Hyperdry Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "purge_valve": true,
+        "dry_weight_kg": 0.156
+      },
+      "links": {
+        "product": "https://tusa.com/product/imprex-ii-hyperdry-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/imprex-ii-hyperdry-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.purge_valve",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-ino-mask",
+      "manufacturer": "Tusa",
+      "model": "Ino Mask",
+      "aliases": [
+        "Ino Mask with Fabric Strap"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 195,
+        "dry_weight_kg": 0.1975
+      },
+      "links": {
+        "product": "https://tusa.com/product/ino-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/ino-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-ino-pro-mask",
+      "manufacturer": "Tusa",
+      "model": "Ino Pro Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "internal_volume_ml": 195,
+        "dry_weight_kg": 0.1975
+      },
+      "links": {
+        "product": "https://tusa.com/product/ino-pro-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/ino-pro-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-intega-mask",
+      "manufacturer": "Tusa",
+      "model": "Intega Mask",
+      "aliases": [
+        "Intega Mask with Fabric Strap"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "internal_volume_ml": 175,
+        "dry_weight_kg": 0.205
+      },
+      "links": {
+        "product": "https://tusa.com/product/intega-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/intega-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -37,6 +820,556 @@
       ]
     },
     {
+      "id": "tusa-kleio-ii-mask",
+      "manufacturer": "Tusa",
+      "model": "Kleio II Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 205,
+        "dry_weight_kg": 0.199
+      },
+      "links": {
+        "product": "https://tusa.com/product/kleio-ii-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/kleio-ii-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-lapis-free-diving-fin",
+      "manufacturer": "Tusa",
+      "model": "LAPIS Free Diving Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/lapis-free-diving-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/lapis-free-diving-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-lapis-free-diving-mask",
+      "manufacturer": "Tusa",
+      "model": "LAPIS Free Diving Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "internal_volume_ml": 145,
+        "dry_weight_kg": 0.101
+      },
+      "links": {
+        "product": "https://tusa.com/product/lapis-free-diving-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/lapis-free-diving-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-lapis-free-diving-snorkel",
+      "manufacturer": "Tusa",
+      "model": "LAPIS Free Diving Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "dry_weight_kg": 0.1
+      },
+      "links": {
+        "product": "https://tusa.com/product/lapis-free-diving-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/lapis-free-diving-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-liberator-fin",
+      "manufacturer": "Tusa",
+      "model": "Liberator Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/liberator-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/liberator-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-liberator-plus-mask",
+      "manufacturer": "Tusa",
+      "model": "Liberator Plus Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin"
+      },
+      "links": {
+        "product": "https://tusa.com/product/liberator-plus-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/liberator-plus-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-paragon-mask",
+      "manufacturer": "Tusa",
+      "model": "Paragon Mask",
+      "aliases": [
+        "Special Edition Paragon Mask"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "twin",
+        "internal_volume_ml": 185,
+        "dry_weight_kg": 0.233
+      },
+      "links": {
+        "product": "https://tusa.com/product/paragon-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/special-edition-paragon-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lens_config"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product/paragon-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-paragon-s-mask",
+      "manufacturer": "Tusa",
+      "model": "Paragon S Mask",
+      "aliases": [
+        "Special Edition Paragon S Mask"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 215,
+        "dry_weight_kg": 0.245
+      },
+      "links": {
+        "product": "https://tusa.com/product/paragon-s-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/paragon-s-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-platina-ii-hyperdry-snorkel",
+      "manufacturer": "Tusa",
+      "model": "Platina II Hyperdry Snorkel",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true,
+        "dry_weight_kg": 0.163
+      },
+      "links": {
+        "product": "https://tusa.com/product/platina-ii-hyperdry-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/platina-ii-hyperdry-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-reeftourer-snorkel",
+      "manufacturer": "Tusa",
+      "model": "ReefTourer Snorkel",
+      "aliases": [
+        "Reef Tourer"
+      ],
+      "equipmentType": "snorkel",
+      "attributes": {
+        "dry_weight_kg": 0.105
+      },
+      "links": {
+        "product": "https://tusa.com/product/reeftourer-snorkel/",
+        "manual": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/reeftourer-snorkel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/TUSA_MASK-SNORKEL_MANUAL.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-serene-adult-mask",
+      "manufacturer": "Tusa",
+      "model": "Serene Adult Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single"
+      },
+      "links": {
+        "product": "https://tusa.com/product/serene-adult-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/serene-adult-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-snorkeling-fin",
+      "manufacturer": "Tusa",
+      "model": "Snorkeling Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://tusa.com/product/snorkeling-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/snorkeling-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-solla-fin",
+      "manufacturer": "Tusa",
+      "model": "Solla Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/solla-fin-with-bungee-strap/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/solla-fin-with-bungee-strap/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-sport-fin",
+      "manufacturer": "Tusa",
+      "model": "Sport Fin",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "full_foot",
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://tusa.com/product/sport-fin-new/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/sport-fin-new/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tusa-talis",
       "manufacturer": "Tusa",
       "model": "Talis",
@@ -50,6 +1383,186 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-tina-mask",
+      "manufacturer": "Tusa",
+      "model": "Tina Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 215,
+        "dry_weight_kg": 0.21
+      },
+      "links": {
+        "product": "https://tusa.com/product/tina-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/tina-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-travel-right-fin",
+      "manufacturer": "Tusa",
+      "model": "Travel Right Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/travel-right-fin/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/travel-right-fin/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-visio-pro-mask",
+      "manufacturer": "Tusa",
+      "model": "Visio Pro Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "single",
+        "internal_volume_ml": 215,
+        "dry_weight_kg": 0.24
+      },
+      "links": {
+        "product": "https://tusa.com/product/visio-pro-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/visio-pro-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-visio-tri-ex-adult-mask",
+      "manufacturer": "Tusa",
+      "model": "Visio Tri-Ex Adult Mask",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://tusa.com/product/visio-tri-ex-adult-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/visio-tri-ex-adult-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-xentra-fin",
+      "manufacturer": "Tusa",
+      "model": "Xentra Fin",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://tusa.com/product/xentra/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/xentra/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
@@ -86,6 +1599,105 @@
             "manufacturer",
             "model",
             "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-zensee-mask",
+      "manufacturer": "Tusa",
+      "model": "Zensee Mask",
+      "aliases": [
+        "Zensee Mask with Fabric Strap"
+      ],
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless",
+        "internal_volume_ml": 215,
+        "dry_weight_kg": 0.214
+      },
+      "links": {
+        "product": "https://tusa.com/product/zensee-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/zensee-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tusa-zensee-pro-mask",
+      "manufacturer": "Tusa",
+      "model": "Zensee Pro Mask",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless",
+        "internal_volume_ml": 215,
+        "dry_weight_kg": 0.214
+      },
+      "links": {
+        "product": "https://tusa.com/product/zensee-pro-mask/",
+        "manual": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+        "support": "https://tusa.com/product-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://tusa.com/product/zensee-pro-mask/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "attributes.internal_volume_ml",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://tusa.com/contentdocuments/manuals/MASK-24L-7th.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://tusa.com/product-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]

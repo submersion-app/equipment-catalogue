@@ -1306,6 +1306,134 @@
       ]
     },
     {
+      "id": "apeks-rk3",
+      "manufacturer": "Apeks",
+      "model": "RK3",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/rk3-dive-fins-720001",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/rk3-dive-fins-720001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-rk3-hd",
+      "manufacturer": "Apeks",
+      "model": "RK3 HD",
+      "equipmentType": "fins",
+      "attributes": {
+        "blade_style": "vented"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/rk3-hd-dive-fins-720000",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/rk3-hd-dive-fins-720000",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.blade_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-rk4",
+      "manufacturer": "Apeks",
+      "model": "RK4",
+      "equipmentType": "fins",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/rk4-dive-fins-720003",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/rk4-dive-fins-720003",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-tek-pressure-gauge",
       "manufacturer": "Apeks",
       "model": "TEK Pressure Gauge",
@@ -1516,6 +1644,90 @@
         },
         {
           "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-vx1",
+      "manufacturer": "Apeks",
+      "model": "VX1",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/vx1-dive-mask-721000",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/vx1-dive-mask-721000",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-vx2",
+      "manufacturer": "Apeks",
+      "model": "VX2",
+      "equipmentType": "mask",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/vx2-dive-mask-721001",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/vx2-dive-mask-721001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/7/9/7981868e-71be-4c89-b714-5c40891dea4f.pdf",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
