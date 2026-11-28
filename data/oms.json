@@ -1,0 +1,845 @@
+{
+  "records": [
+    {
+      "id": "oms-aluminum-backplate",
+      "manufacturer": "OMS",
+      "model": "Aluminum backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum",
+        "dry_weight_kg": 0.79378665
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/oms-aluminium-backplate-ohne-hardware/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/oms-aluminium-backplate-ohne-hardware/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-comfort-harness-iii-signature-system",
+      "manufacturer": "OMS",
+      "model": "Comfort Harness III Signature System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/comfort-harness-iii-signature-system-mit-performance-mono-wing/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/comfort-harness-iii-signature-system-mit-performance-mono-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-continuous-weave-dir-harness-system",
+      "manufacturer": "OMS",
+      "model": "Continuous Weave (DIR) Harness System",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/oms-edelstahl-backplate-mit-komplettem-dir-harness-und-schrittgurt/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/oms-edelstahl-backplate-mit-komplettem-dir-harness-und-schrittgurt/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-deep-ocean-wing",
+      "manufacturer": "OMS",
+      "model": "Deep Ocean Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/deep-ocean-wing/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/deep-ocean-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-deep-ocean-wing-2-0",
+      "manufacturer": "OMS",
+      "model": "Deep Ocean Wing 2.0",
+      "aliases": [
+        "Deep Ocean 2.0"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 27.2155422
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/deep-ocean-wing-2-0/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/deep-ocean-wing-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-deep-ocean-wing-chemically-resistant",
+      "manufacturer": "OMS",
+      "model": "Deep Ocean Wing Chemically Resistant",
+      "aliases": [
+        "Deep Ocean CR Wing"
+      ],
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/deep-ocean-wing-chemically-resistant/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/deep-ocean-wing-chemically-resistant/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-iq-chemical-resistant-backpack",
+      "manufacturer": "OMS",
+      "model": "IQ Chemical Resistant Backpack",
+      "aliases": [
+        "IQ Chemically Resistant Backpack"
+      ],
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/iq-chemical-resistant-backpack/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/iq-chemical-resistant-backpack/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-iq-lite-backpack",
+      "manufacturer": "OMS",
+      "model": "IQ Lite Backpack",
+      "equipmentType": "harness",
+      "attributes": {
+        "dry_weight_kg": 1.08862169
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/iq-lite-backpack-s/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/iq-lite-backpack-s/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-iq-lite-cummerbund-cb-signature-system",
+      "manufacturer": "OMS",
+      "model": "IQ Lite Cummerbund (CB) Signature System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "pocket_capacity_kg": 5.44310844
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/iq-lite-or-cumberband-signature-systems/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/iq-lite-or-cumberband-signature-systems/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-iq-lite-signature-system",
+      "manufacturer": "OMS",
+      "model": "IQ Lite Signature System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/iq-lite-or-cumberband-signature-systems/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/iq-lite-or-cumberband-signature-systems/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-ocean-wing-chemically-resistant",
+      "manufacturer": "OMS",
+      "model": "Ocean Wing Chemically Resistant",
+      "aliases": [
+        "Ocean CR"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 27.2155422
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/ocean-wing-chemically-resistant/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/ocean-wing-chemically-resistant/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-performance-wing",
+      "manufacturer": "OMS",
+      "model": "Performance Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/performance-mono-or-double-wing/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/performance-mono-or-double-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-ps-backplate-stainless-steel",
+      "manufacturer": "OMS",
+      "model": "PS Backplate Stainless Steel",
+      "aliases": [
+        "Public Safety Backplate Stainless Steel"
+      ],
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/public-safety-backplate-stainless-steel/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/public-safety-backplate-stainless-steel/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-public-safety-harness",
+      "manufacturer": "OMS",
+      "model": "Public Safety Harness",
+      "aliases": [
+        "PS Harness"
+      ],
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/public-safety-harness-komplet-mit-bleitaschen/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/public-safety-harness-komplet-mit-bleitaschen/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-sidestream-27",
+      "manufacturer": "OMS",
+      "model": "SideStream 27",
+      "aliases": [
+        "SIDESTREAM27",
+        "SideStream 27 Sidemount BCD"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 12.24699399
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/sidestram/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/sidestram/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-smartstream-harness",
+      "manufacturer": "OMS",
+      "model": "SmartStream Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/aluminium-backplate-mit-smartstream-harness-und-crotch-strap/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/aluminium-backplate-mit-smartstream-harness-und-crotch-strap/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-smartstream-system",
+      "manufacturer": "OMS",
+      "model": "SmartStream System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/smartstream-systems/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/smartstream-systems/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-stainless-steel-backplate",
+      "manufacturer": "OMS",
+      "model": "Stainless Steel backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 2.26796185
+      },
+      "links": {
+        "product": "https://shop.bts-eu.com/product/oms-edelstahl-backplate-ohne-hardware/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/oms-edelstahl-backplate-ohne-hardware/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/product/edelstahl-backplate-mit-smartstream-harness-und-crotch-strap/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oms-trieste-wing",
+      "manufacturer": "OMS",
+      "model": "Trieste Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://shop.bts-eu.com/product/trieste-wing/",
+        "manual": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+        "support": "https://shop.bts-eu.com/downloads/"
+      },
+      "sources": [
+        {
+          "url": "https://shop.bts-eu.com/product/trieste-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/media/pdf/95/e7/41/OMS-EN-Buoyancy-compensators-owners-s-manual-rev-2-11_2021.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://shop.bts-eu.com/downloads/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

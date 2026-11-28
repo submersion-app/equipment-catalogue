@@ -225,6 +225,94 @@
       ]
     },
     {
+      "id": "aqua-lung-axiom",
+      "manufacturer": "Aqua Lung",
+      "model": "Axiom",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/axiom-mens-dive-bcd-707021",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/axiom-mens-dive-bcd-707021",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-axiom-i3-plus",
+      "manufacturer": "Aqua Lung",
+      "model": "Axiom i3+",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/axiom-i3-mens-dive-bcd-707025",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/axiom-i3-mens-dive-bcd-707025",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-calypso-titan-octopus",
       "manufacturer": "Aqua Lung",
       "model": "Calypso / Titan Octopus",
@@ -300,6 +388,52 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-dimension",
+      "manufacturer": "Aqua Lung",
+      "model": "Dimension",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 9
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/dimension-mens-dive-bcd-707011",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/dimension-mens-dive-bcd-707011",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -1095,6 +1229,52 @@
       ]
     },
     {
+      "id": "aqua-lung-lotus",
+      "manufacturer": "Aqua Lung",
+      "model": "Lotus",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "pocket_capacity_kg": 9
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/lotus-womens-dive-bcd-707012",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/lotus-womens-dive-bcd-707012",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-pressure-gauge-assy",
       "manufacturer": "Aqua Lung",
       "model": "Pressure Gauge Assy",
@@ -1174,6 +1354,142 @@
         },
         {
           "url": "https://www.aqualung.com/en/owners-manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-pro-hd",
+      "manufacturer": "Aqua Lung",
+      "model": "Pro HD",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "jacket"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/pro-hd-mens-dive-bcd-707020",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/pro-hd-mens-dive-bcd-707020",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-pro-hd-compact",
+      "manufacturer": "Aqua Lung",
+      "model": "Pro HD Compact",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate"
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/pro-hd-compact-dive-bcd-707019",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/pro-hd-compact-dive-bcd-707019",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqua-lung-rogue",
+      "manufacturer": "Aqua Lung",
+      "model": "Rogue",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 15.87573295,
+        "dry_weight_kg": 2.2
+      },
+      "links": {
+        "product": "https://www.aqualung.com/en/product/rogue-dive-bcd-707006",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+        "support": "https://www.aqualung.com/en/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.aqualung.com/en/product/rogue-dive-bcd-707006",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/2/1264cbf5-1095-4aaa-ba33-a3e990ab8dba.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.aqualung.com/en/owners-manuals/",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [

@@ -195,6 +195,104 @@
       ]
     },
     {
+      "id": "apeks-backplate-aluminium",
+      "manufacturer": "Apeks",
+      "model": "Backplate Aluminium",
+      "aliases": [
+        "WTX Aluminium Back Plate"
+      ],
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum",
+        "dry_weight_kg": 0.78
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/apeks-backplate-dive-bcd-accessory-with-aluminium-727126",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/apeks-backplate-dive-bcd-accessory-with-aluminium-727126",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-backplate-stainless-steel",
+      "manufacturer": "Apeks",
+      "model": "Backplate Stainless Steel",
+      "aliases": [
+        "WTX Stainless Steel Back Plate"
+      ],
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 2.15
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/apeks-backplate-dive-bcd-accessory-with-stainless-steel-727127",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/apeks-backplate-dive-bcd-accessory-with-stainless-steel-727127",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-bungee-mount-compass",
       "manufacturer": "Apeks",
       "model": "Bungee Mount Compass",
@@ -276,6 +374,37 @@
           "checked": "2026-11-28",
           "fields": [
             "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-deluxe-webbed-harness",
+      "manufacturer": "Apeks",
+      "model": "Deluxe Webbed Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/deluxe-webbed-harness-dive-bcd-accessory-727113",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/deluxe-webbed-harness-dive-bcd-accessory-727113",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         },
         {
@@ -835,6 +964,46 @@
       ]
     },
     {
+      "id": "apeks-exotec",
+      "manufacturer": "Apeks",
+      "model": "Exotec",
+      "equipmentType": "bcd",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/exotec-dive-bcd-727001",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/4/54906956-e11c-4968-a8b8-f1bdeb375bdd.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/exotec-dive-bcd-727001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/4/54906956-e11c-4968-a8b8-f1bdeb375bdd.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-mtx-r-sidemount-set",
       "manufacturer": "Apeks",
       "model": "MTX-R Sidemount Set",
@@ -1285,6 +1454,37 @@
       ]
     },
     {
+      "id": "apeks-ultralight-travel-plate",
+      "manufacturer": "Apeks",
+      "model": "Ultralight Travel Plate",
+      "equipmentType": "backplate",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/ultralight-travel-plate-dive-bcd-accessory-727128",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/ultralight-travel-plate-dive-bcd-accessory-727128",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-us4-1st-stage",
       "manufacturer": "Apeks",
       "model": "US4 1st Stage",
@@ -1316,6 +1516,356 @@
         },
         {
           "url": "https://cdn-mdb.head.com/dam/asset_binary/data/9/2/9267473d-b1aa-47a7-958f-bd0003b0f285.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wsx-30",
+      "manufacturer": "Apeks",
+      "model": "WSX-30",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 14.3
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en/product/wsx-30-dive-bcd-727145",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en/product/wsx-30-dive-bcd-727145",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-harness",
+      "manufacturer": "Apeks",
+      "model": "WTX Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-harness-dive-bcd-accessory-727000",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-harness-dive-bcd-accessory-727000",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d18",
+      "manufacturer": "Apeks",
+      "model": "WTX-D18",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 8.2
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d18-single-cylinder-wings-dive-bcd-727100",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d18-single-cylinder-wings-dive-bcd-727100",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d30",
+      "manufacturer": "Apeks",
+      "model": "WTX-D30",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 14.5
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d30-single-cylinder-wings-dive-bcd-727101",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d30-single-cylinder-wings-dive-bcd-727101",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d30-psd",
+      "manufacturer": "Apeks",
+      "model": "WTX-D30 PSD",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 14.5,
+        "dry_weight_kg": 1.6
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d30-psd-single-cylinder-wings-dive-bcd-727103",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d30-psd-single-cylinder-wings-dive-bcd-727103",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d40",
+      "manufacturer": "Apeks",
+      "model": "WTX-D40",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 18.1
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d40-single-cylinder-wings-dive-bcd-727102",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d40-single-cylinder-wings-dive-bcd-727102",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d40-psd",
+      "manufacturer": "Apeks",
+      "model": "WTX-D40 PSD",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 18.1,
+        "dry_weight_kg": 1.9
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d40-psd-single-cylinder-wings-dive-bcd-727104",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d40-psd-single-cylinder-wings-dive-bcd-727104",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.apeksdiving.com/en-us/owners-manuals/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-wtx-d40t",
+      "manufacturer": "Apeks",
+      "model": "WTX-D40T",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/wtx-d40t-twin-cylinder-wings-dive-bcd-727107",
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
+        "support": "https://www.apeksdiving.com/en-us/owners-manuals/"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/wtx-d40t-twin-cylinder-wings-dive-bcd-727107",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/1/f/1f153bdb-e198-4052-8f96-34f167308ec0.pdf",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [

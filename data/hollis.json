@@ -270,6 +270,43 @@
       ]
     },
     {
+      "id": "hollis-aluminum-backplate-2-0",
+      "manufacturer": "Hollis",
+      "model": "Aluminum Backplate 2.0",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum",
+        "dry_weight_kg": 0.6804
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/backplate-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/backplate-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-dc7-first-stage",
       "manufacturer": "Hollis",
       "model": "DC7 First Stage",
@@ -394,6 +431,191 @@
       ]
     },
     {
+      "id": "hollis-dt-45-dual-wing",
+      "manufacturer": "Hollis",
+      "model": "DT 45 Dual Wing",
+      "aliases": [
+        "DT45 Dual"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 20.4117
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/dt45-dual-wing/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/dt-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://www.hollis.com/product/dt45-dual-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-dt-50-wing",
+      "manufacturer": "Hollis",
+      "model": "DT 50 Wing",
+      "aliases": [
+        "DT50"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 22.6796
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/dt50-wing/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/dt50-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-dt-system",
+      "manufacturer": "Hollis",
+      "model": "DT System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/dt-system/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/dt-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-elite-2-harness",
+      "manufacturer": "Hollis",
+      "model": "Elite 2 Harness",
+      "aliases": [
+        "Elite 2"
+      ],
+      "equipmentType": "harness",
+      "attributes": {
+        "dry_weight_kg": 0.7711
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/elite-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/elite-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-enviro-pro-bcd",
+      "manufacturer": "Hollis",
+      "model": "Enviro-Pro BCD",
+      "aliases": [
+        "Enviro-Pro"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 18.1437
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/enviro-pro-bcd/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/enviro-pro-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-h-o2-din-first-stage",
       "manufacturer": "Hollis",
       "model": "H-O2 DIN First Stage",
@@ -429,6 +651,110 @@
         },
         {
           "url": "https://www.huishoutdoors.com/wp-content/uploads/2026/01/HO.01.05.0001-Hollis-Regulator-Owners-Manual-ENGLISH.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-hd-200",
+      "manufacturer": "Hollis",
+      "model": "HD-200",
+      "aliases": [
+        "HD200"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "dry_weight_kg": 4.2638
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/hd-200-bc/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/hd-200-bc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-hts-2-harness",
+      "manufacturer": "Hollis",
+      "model": "HTS 2 Harness",
+      "aliases": [
+        "HTS 2"
+      ],
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.hollis.com/product/hts-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/hts-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-l-t-s",
+      "manufacturer": "Hollis",
+      "model": "L.T.S.",
+      "aliases": [
+        "LTS",
+        "Light Travel System"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "back_inflate",
+        "lift_capacity_kg": 13.6078
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/hollis-light-travel-system/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/hollis-light-travel-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
           "publisher": "manufacturer",
           "checked": "2026-11-28",
           "fields": [
@@ -481,6 +807,334 @@
             "equipmentType",
             "attributes.instrument_type",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-sms-katana-2-dual",
+      "manufacturer": "Hollis",
+      "model": "SMS Katana 2 Dual",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 18.1437,
+        "dry_weight_kg": 4.3091
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/sms-katana-2-dual/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/sms-katana-2-dual/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-sms-katana-2-single",
+      "manufacturer": "Hollis",
+      "model": "SMS Katana 2 Single",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 18.1437,
+        "dry_weight_kg": 3.6287
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/sms-katana-2/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/sms-katana-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-sms75",
+      "manufacturer": "Hollis",
+      "model": "SMS75",
+      "aliases": [
+        "SMS 75"
+      ],
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/sms75/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/sms75/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-solo-harness",
+      "manufacturer": "Hollis",
+      "model": "Solo Harness",
+      "aliases": [
+        "Solo Harness System"
+      ],
+      "equipmentType": "harness",
+      "attributes": {
+        "dry_weight_kg": 0.4536
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/solo-harness-system/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/solo-harness-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-st-22-wing",
+      "manufacturer": "Hollis",
+      "model": "ST 22 Wing",
+      "aliases": [
+        "ST22"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 9.979
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/st22-wing/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/st22-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-st-35-wing",
+      "manufacturer": "Hollis",
+      "model": "ST 35 Wing",
+      "aliases": [
+        "ST35"
+      ],
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 15.8757
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/st35-wing/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/st35-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-st-elite-system",
+      "manufacturer": "Hollis",
+      "model": "ST Elite System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/st-elite-system/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/st-elite-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-st-system",
+      "manufacturer": "Hollis",
+      "model": "ST System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/st-system/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/st-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-stainless-backplate-2-0",
+      "manufacturer": "Hollis",
+      "model": "Stainless Backplate 2.0",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 2.9484
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/backplate-2-0/",
+        "manual": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/backplate-2-0/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.huishoutdoors.com/wp-content/uploads/2021/06/HOLLIS_BCD_Manual_2021-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]

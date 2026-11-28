@@ -1,6 +1,32 @@
 {
   "records": [
     {
+      "id": "halcyon-aluminum-backplate",
+      "manufacturer": "Halcyon",
+      "model": "Aluminum Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum"
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-aluminum-backplate"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-aluminum-backplate",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-aura",
       "manufacturer": "Halcyon",
       "model": "Aura",
@@ -37,6 +63,200 @@
             "model",
             "equipmentType",
             "links.product"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-carbon-fiber-backplate-with-cinch",
+      "manufacturer": "Halcyon",
+      "model": "Carbon Fiber Backplate with Cinch",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "carbon_fiber"
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-carbon-fiber-backplate-with-cinch"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-carbon-fiber-backplate-with-cinch",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-cinch-quick-adjust-harness-upgrade",
+      "manufacturer": "Halcyon",
+      "model": "Cinch Quick-Adjust Harness Upgrade",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-cinch-quick-adjust-harness-upgrade",
+        "manual": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-cinch-quick-adjust-harness-upgrade",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-eclipse-wing",
+      "manufacturer": "Halcyon",
+      "model": "Eclipse Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-eclipse-wing",
+        "manual": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-eclipse-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-era-wing",
+      "manufacturer": "Halcyon",
+      "model": "Era Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.halcyon.net/products/era-wing"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/era-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-evolve-jj-rebreather-wing",
+      "manufacturer": "Halcyon",
+      "model": "Evolve JJ Rebreather Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 19
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-evolve-jj-rebreather-wing"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-evolve-jj-rebreather-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-evolve-wing",
+      "manufacturer": "Halcyon",
+      "model": "Evolve Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-evolve-wing",
+        "manual": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-evolve-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         },
         {
@@ -202,6 +422,50 @@
       ]
     },
     {
+      "id": "halcyon-legend-ccr-wing",
+      "manufacturer": "Halcyon",
+      "model": "Legend CCR Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-legend-ccr-wing"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-legend-ccr-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-legend-mk2-wing",
+      "manufacturer": "Halcyon",
+      "model": "Legend MK2 Wing",
+      "equipmentType": "wing",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-legend-mk2-wing"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-legend-mk2-wing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "halcyon-master-spg",
       "manufacturer": "Halcyon",
       "model": "Master SPG",
@@ -226,6 +490,46 @@
             "equipmentType",
             "attributes.instrument_type",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-secure-harness-kit",
+      "manufacturer": "Halcyon",
+      "model": "Secure Harness Kit",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-secure-harness-kit",
+        "manual": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+        "support": "https://www.halcyon.net/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-secure-harness-kit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://media.halcyon.net/folder/Halcyon-BC-Systems-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.halcyon.net/support",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
           ]
         }
       ]
@@ -256,6 +560,32 @@
             "equipmentType",
             "attributes.instrument_type",
             "attributes.gauge_max_pressure_bar",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-stainless-steel-backplate",
+      "manufacturer": "Halcyon",
+      "model": "Stainless Steel Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel"
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-stainless-steel-backplate"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-stainless-steel-backplate",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
             "links.product"
           ]
         }
@@ -355,6 +685,34 @@
           "checked": "2026-11-27",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halcyon-zero-gravity-sidemount-system",
+      "manufacturer": "Halcyon",
+      "model": "Zero Gravity Sidemount System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 10.4
+      },
+      "links": {
+        "product": "https://www.halcyon.net/products/halcyon-zero-gravity-sidemount-system"
+      },
+      "sources": [
+        {
+          "url": "https://www.halcyon.net/products/halcyon-zero-gravity-sidemount-system",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "links.product"
           ]
         }
       ]

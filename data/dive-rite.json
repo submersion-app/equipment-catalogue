@@ -33,6 +33,102 @@
       ]
     },
     {
+      "id": "dive-rite-artic-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Artic Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 20.4,
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/artic-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/01/Artic-Wing-Tech-Specs.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/artic-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-artic-xt-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Artic XT Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 20.4,
+        "dry_weight_kg": 1.3
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/artic-xt-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/artic-xt-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-basic-harness",
+      "manufacturer": "Dive Rite",
+      "model": "Basic Harness",
+      "equipmentType": "harness",
+      "attributes": {
+        "dry_weight_kg": 0.5
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/harnesses/basic-harness/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Basic-Harness-1.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/harnesses/basic-harness/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-button-spg",
       "manufacturer": "Dive Rite",
       "model": "Button SPG",
@@ -114,6 +210,48 @@
             "attributes.compass_type",
             "attributes.dry_weight_kg",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-deluxe-harness",
+      "manufacturer": "Dive Rite",
+      "model": "Deluxe Harness",
+      "equipmentType": "harness",
+      "attributes": {
+        "dry_weight_kg": 0.7
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/harnesses/deluxe-harness/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/Threading-Deluxe-Harness.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Deluxe-Harness.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/harnesses/deluxe-harness/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Threading-Deluxe-Harness.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
           ]
         }
       ]
@@ -258,6 +396,103 @@
       ]
     },
     {
+      "id": "dive-rite-hydro-lite-bcd",
+      "manufacturer": "Dive Rite",
+      "model": "Hydro Lite BCD",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "wing",
+        "lift_capacity_kg": 13.6,
+        "pocket_capacity_kg": 5.4,
+        "dry_weight_kg": 2.8
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-packages/hydro-lite-bcd/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/Hydro-Lite-User-Manual.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Hydro-Lite-User-Manual.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.bcd_style",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-packages/hydro-lite-bcd/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-mariner-50-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Mariner 50 Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 22.7,
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://diverite.com/products/doubles/mariner-50-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/doubles/mariner-50-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-mariner-65-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Mariner 65 Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 29.5,
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://diverite.com/products/doubles/mariner-65-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/doubles/mariner-65-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-mini-tech-spg",
       "manufacturer": "Dive Rite",
       "model": "Mini Tech SPG",
@@ -322,6 +557,115 @@
       ]
     },
     {
+      "id": "dive-rite-no-mount-tank-bc",
+      "manufacturer": "Dive Rite",
+      "model": "No Mount Tank BC",
+      "equipmentType": "bcd",
+      "attributes": {
+        "lift_capacity_kg": 4.5359237
+      },
+      "links": {
+        "product": "https://diverite.com/products/nomad-sidemount/no-mount-tank-bc/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/No-Mount-BC.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/nomad-sidemount/no-mount-tank-bc/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-nomad-mini-sidemount-system",
+      "manufacturer": "Dive Rite",
+      "model": "Nomad Mini Sidemount System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 11.3,
+        "pocket_capacity_kg": 4.5359237,
+        "dry_weight_kg": 2
+      },
+      "links": {
+        "product": "https://diverite.com/products/nomad-sidemount/nomad-mini-sidemount-system/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/nomad-sidemount/nomad-mini-sidemount-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "attributes.lift_capacity_kg",
+            "attributes.pocket_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-nomad-ray-sidemount-system",
+      "manufacturer": "Dive Rite",
+      "model": "Nomad Ray Sidemount System",
+      "equipmentType": "bcd",
+      "attributes": {
+        "bcd_style": "sidemount",
+        "lift_capacity_kg": 19
+      },
+      "links": {
+        "product": "https://diverite.com/products/nomad-sidemount/nomad-ray-sidemount-system/",
+        "manual": "https://diverite.com/wp-content/uploads/2025/04/Nomad-Ray-QuickStart-Guide-Large-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/nomad-sidemount/nomad-ray-sidemount-system/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.bcd_style",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/07/Nomad-Ray-Tech-Specs.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/04/Nomad-Ray-QuickStart-Guide-Large-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dive-rite-o2-deco-regulator",
       "manufacturer": "Dive Rite",
       "model": "O2 Deco Regulator",
@@ -346,6 +690,372 @@
             "attributes.connection",
             "attributes.lp_ports",
             "attributes.hp_ports",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-rec-xt-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Rec XT Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 20.4,
+        "dry_weight_kg": 1.4
+      },
+      "links": {
+        "product": "https://diverite.com/products/wings/rec-xt-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/11/Rec-XT-Tech-Specs.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/wings/rec-xt-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-short-stainless-steel-backplate",
+      "manufacturer": "Dive Rite",
+      "model": "Short Stainless Steel Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/backplates/short-stainless-steel-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Short-Stainless-Steel-XT-Backplate.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.plate_material",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/backplates/short-stainless-steel-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-short-stainless-steel-lite-backplate",
+      "manufacturer": "Dive Rite",
+      "model": "Short Stainless Steel Lite Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 1
+      },
+      "links": {
+        "product": "https://diverite.com/products/backplates-harnesses/short-stainless-steel-lite-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/08/Short-Stainless-Steel-XT-Lite-Backplate.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.plate_material",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/backplates-harnesses/short-stainless-steel-lite-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-stainless-steel-backplate",
+      "manufacturer": "Dive Rite",
+      "model": "Stainless Steel Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 2.5
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/backplates/stainless-steel-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Stainless-Steel-XT-Backplate.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.plate_material",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/backplates/stainless-steel-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-stainless-steel-lite-backplate",
+      "manufacturer": "Dive Rite",
+      "model": "Stainless Steel Lite Backplate",
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "steel",
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/backplates/stainless-steel-lite-backplate/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/Stainless-Steel-XT-Lite-Backplate.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.plate_material",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/backplates/stainless-steel-lite-backplate/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-transpac-harness",
+      "manufacturer": "Dive Rite",
+      "model": "TransPac Harness",
+      "aliases": [
+        "TransPac XT Harness"
+      ],
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://diverite.com/products/backplates-harnesses/transpac-harness/",
+        "manual": "https://diverite.com/wp-content/uploads/2024/01/TransPac-XT-Harness-Manual-1.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/backplates-harnesses/transpac-harness/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2024/01/TransPac-XT-Harness-Manual-1.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-transplate-harness",
+      "manufacturer": "Dive Rite",
+      "model": "TransPlate Harness",
+      "equipmentType": "harness",
+      "links": {
+        "product": "https://diverite.com/products/backplates-harnesses/transplate-harness/",
+        "manual": "https://diverite.com/wp-content/uploads/2023/01/T3550-TransPlate-Quick-Start-Guide.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/backplates-harnesses/transplate-harness/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://diverite.com/wp-content/uploads/2023/01/T3550-TransPlate-Quick-Start-Guide.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-travel-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Travel Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 11.3,
+        "dry_weight_kg": 1.07
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/travel-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/01/Travel-Wing-Tech-Specs.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/travel-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-travel-xt-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Travel XT Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 11.3,
+        "dry_weight_kg": 1.16
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/travel-xt-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/travel-xt-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-voyager-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Voyager Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 15.9,
+        "dry_weight_kg": 1.1
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/voyager-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/wp-content/uploads/2025/01/Voyager-Wing-Tech-Specs.csv",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg"
+          ]
+        },
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/voyager-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive-rite-voyager-xt-wing",
+      "manufacturer": "Dive Rite",
+      "model": "Voyager XT Wing",
+      "equipmentType": "wing",
+      "attributes": {
+        "lift_capacity_kg": 15.9,
+        "dry_weight_kg": 1.27
+      },
+      "links": {
+        "product": "https://diverite.com/products/singletank/single-tank-wings/voyager-xt-wing/"
+      },
+      "sources": [
+        {
+          "url": "https://diverite.com/products/singletank/single-tank-wings/voyager-xt-wing/",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lift_capacity_kg",
+            "attributes.dry_weight_kg",
             "links.product"
           ]
         }
