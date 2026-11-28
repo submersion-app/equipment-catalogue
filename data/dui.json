@@ -1,0 +1,1059 @@
+{
+  "records": [
+    {
+      "id": "dui-cd300-sport-diver",
+      "manufacturer": "DUI",
+      "model": "CD300 Sport Diver",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "neoprene",
+        "seal_type": "latex"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/cd300-sport-diver-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/cd300-sport-diver-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-cf200x",
+      "manufacturer": "DUI",
+      "model": "CF200X",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "crushed_neoprene"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/cf200x-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/cf200x-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-clx450-classic",
+      "manufacturer": "DUI",
+      "model": "CLX450 Classic",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/clx450-classic-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/clx450-classic-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-cxo100",
+      "manufacturer": "DUI",
+      "model": "CXO100",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/cxo100-public-safety-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/cxo100-public-safety-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-dry-gloves-for-hard-ring-systems-heavy-duty",
+      "manufacturer": "DUI",
+      "model": "Dry Gloves for Hard Ring Systems - Heavy Duty",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/dry-gloves-for-hard-ring-systems-heavy-duty"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/dry-gloves-for-hard-ring-systems-heavy-duty",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-300-hood-liner",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II 300 Hood Liner",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-300-hood-liner"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-300-hood-liner",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-300-pants",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II 300 Pants",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-iiprofessional-pants"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-iiprofessional-pants",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-300-pullover",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II 300 Pullover",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-professional-pullover"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-professional-pullover",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-300-vest",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II 300 Vest",
+      "equipmentType": "vest",
+      "attributes": {
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-vest-300"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-vest-300",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-glove-liners",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II Glove Liners",
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry_liner"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-glove-liners-black"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-glove-liners-black",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-jumpsuit-150",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II Jumpsuit 150",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-jumpsuit-150"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-jumpsuit-150",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-ii-jumpsuit-300",
+      "manufacturer": "DUI",
+      "model": "DuoTherm II Jumpsuit 300",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/duotherm-ii-jumpsuit-300-mens"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/duotherm-ii-jumpsuit-300-mens",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-duotherm-vest-300",
+      "manufacturer": "DUI",
+      "model": "DuoTherm Vest 300",
+      "equipmentType": "vest",
+      "attributes": {
+        "vest_layer": "under_suit"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/actionwear-vest-300"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/actionwear-vest-300",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.vest_layer",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-eco-divewear-base-layer-pants",
+      "manufacturer": "DUI",
+      "model": "ECO Divewear Base Layer Pants",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.divedui.com/products/eco-divewear-base-layer-mens-pants"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/eco-divewear-base-layer-mens-pants",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-eco-divewear-base-layer-pullover",
+      "manufacturer": "DUI",
+      "model": "ECO Divewear Base Layer Pullover",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.divedui.com/products/eco-divewear-base-layer-womens-pullover"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/eco-divewear-base-layer-womens-pullover",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-flx-extreme",
+      "manufacturer": "DUI",
+      "model": "FLX Extreme",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/flex-extreme-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/flex-extreme-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-h2o-operations",
+      "manufacturer": "DUI",
+      "model": "H2O Operations",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/h20-operations-public-safety-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/h20-operations-public-safety-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hood-short-neck-ultra-7mm",
+      "manufacturer": "DUI",
+      "model": "Hood, Short Neck Ultra 7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/hood-short-neck-ultra-7mm"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hood-short-neck-ultra-7mm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hood-warm-neck-ultra-11-mm",
+      "manufacturer": "DUI",
+      "model": "Hood, Warm Neck Ultra 11 mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "11"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/hood_ultra_11_mm"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hood_ultra_11_mm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hood-warm-neck-ultra-7mm",
+      "manufacturer": "DUI",
+      "model": "Hood, Warm Neck Ultra 7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/hood_warm_neck_ultra_7mm"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hood_warm_neck_ultra_7mm",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hot-water-boots-hardsole",
+      "manufacturer": "DUI",
+      "model": "Hot Water Boots - Hardsole",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "4",
+        "sole_type": "hard"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/hot_water_boots_hardsole"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hot_water_boots_hardsole",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hot-water-boots-softsole",
+      "manufacturer": "DUI",
+      "model": "Hot Water Boots - Softsole",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "4",
+        "sole_type": "soft"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/hot_water_boots_softsole"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hot_water_boots_softsole",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-hot-water-gloves",
+      "manufacturer": "DUI",
+      "model": "Hot Water Gloves",
+      "equipmentType": "gloves",
+      "links": {
+        "product": "https://www.divedui.com/products/hot_water_gloves"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hot_water_gloves",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-industrial-diver-hot-water-suit-2-0",
+      "manufacturer": "DUI",
+      "model": "Industrial Diver Hot Water Suit 2.0",
+      "equipmentType": "wetsuit",
+      "links": {
+        "product": "https://www.divedui.com/products/hot-water-suit"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/hot-water-suit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-latex-hood",
+      "manufacturer": "DUI",
+      "model": "Latex Hood",
+      "equipmentType": "hood",
+      "links": {
+        "product": "https://www.divedui.com/products/latex_hood"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/latex_hood",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-polartec-powergrid-base-layer-pants",
+      "manufacturer": "DUI",
+      "model": "Polartec PowerGrid Base Layer Pants",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.divedui.com/products/powergrid-base-layer-mens-pants"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/powergrid-base-layer-mens-pants",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-polartec-powergrid-base-layer-pullover",
+      "manufacturer": "DUI",
+      "model": "Polartec PowerGrid Base Layer Pullover",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://www.divedui.com/products/dui-polartec-powergrid-base-layer-unisex-pullover"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/dui-polartec-powergrid-base-layer-unisex-pullover",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-public-safety-tls",
+      "manufacturer": "DUI",
+      "model": "Public Safety TLS",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/tls350-public-safety-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/tls350-public-safety-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-rock-boots",
+      "manufacturer": "DUI",
+      "model": "Rock Boots",
+      "aliases": [
+        "RockBoot"
+      ],
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.divedui.com/products/rock_boots"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/rock_boots",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-tls350",
+      "manufacturer": "DUI",
+      "model": "TLS350",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/tls350-classic-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/tls350-classic-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-tlsse",
+      "manufacturer": "DUI",
+      "model": "TLSse",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/tlsse-drysuit",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/tlsse-drysuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-xm250-jumpsuit",
+      "manufacturer": "DUI",
+      "model": "XM250 Jumpsuit",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/xm250_jumpsuit"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/xm250_jumpsuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-xm250-vest",
+      "manufacturer": "DUI",
+      "model": "XM250 Vest",
+      "equipmentType": "vest",
+      "links": {
+        "product": "https://www.divedui.com/products/dui-xm250-vest"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/dui-xm250-vest",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-xm450-jumpsuit-iii",
+      "manufacturer": "DUI",
+      "model": "XM450 Jumpsuit (III)",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/xm450_jumpsuit"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/xm450_jumpsuit",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-xm450-jumpsuit-version-iv",
+      "manufacturer": "DUI",
+      "model": "XM450 Jumpsuit (Version IV)",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "thinsulate"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/xm450-jumpsuit-version-iv-2025"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/xm450-jumpsuit-version-iv-2025",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-yukon-ii",
+      "manufacturer": "DUI",
+      "model": "Yukon II",
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate",
+        "seal_type": "latex"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/yukon-ii-dui-drysuit-men",
+        "support": "https://www.divedui.com/pages/manuals"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/yukon-ii-dui-drysuit-men",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "attributes.seal_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divedui.com/pages/manuals",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-zipseal-gloves-heavy-duty",
+      "manufacturer": "DUI",
+      "model": "ZipSeal Gloves - Heavy Duty",
+      "aliases": [
+        "ZipGloves"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/dry_zipgloves_heavyduty_blue_liners"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/dry_zipgloves_heavyduty_blue_liners",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dui-zipseal-gloves-heavy-duty-with-dams",
+      "manufacturer": "DUI",
+      "model": "ZipSeal Gloves - Heavy Duty With Dams",
+      "aliases": [
+        "ZipGloves-WD"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.divedui.com/products/zip_seal_gloves_heavy_duty_with_dams"
+      },
+      "sources": [
+        {
+          "url": "https://www.divedui.com/products/zip_seal_gloves_heavy_duty_with_dams",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

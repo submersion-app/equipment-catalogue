@@ -1,0 +1,350 @@
+{
+  "records": [
+    {
+      "id": "divevolk-dome-lens-for-seatouch-6-pro",
+      "manufacturer": "Divevolk",
+      "model": "Dome Lens for SeaTouch 6 Pro",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome"
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/divevolk-seatouch-6-pro-dive-housing-dome-lens"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/divevolk-seatouch-6-pro-dive-housing-dome-lens",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-macro-lens-pro-plus-18",
+      "manufacturer": "Divevolk",
+      "model": "Macro Lens PRO +18",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "diopter"
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/divevlk-super-micro-lens"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/divevlk-super-micro-lens",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-seatouch-4-max-platinum",
+      "manufacturer": "Divevolk",
+      "model": "SeaTouch 4 Max Platinum",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.735
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/divevolk-seatouch-4-max-underwater-smarphone-housing-platinum",
+        "manual": "https://drive.google.com/file/d/1IA2f9TCSyfJInYaivbVwYMcRuI2xbAkX/view?usp=drive_link",
+        "support": "https://www.divevolkdiving.com/pages/technical-supports"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/divevolk-seatouch-4-max-underwater-smarphone-housing-platinum",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1IA2f9TCSyfJInYaivbVwYMcRuI2xbAkX/view?usp=drive_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divevolkdiving.com/pages/technical-supports",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-seatouch-4-max-plus",
+      "manufacturer": "Divevolk",
+      "model": "SeaTouch 4 MAX PLUS",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.435
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/divevolk-seatouch-4max-underwater-iphone-diving-housing-iphone-diving-case-compatiable-for-iphone-12-pro-max-13-pro-13-pro-max",
+        "manual": "https://drive.google.com/file/d/1LlfG-50ct5zQHtqkrKXvcbnS-vV9FgSU/view?usp=drive_link",
+        "support": "https://www.divevolkdiving.com/pages/technical-supports"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/divevolk-seatouch-4max-underwater-iphone-diving-housing-iphone-diving-case-compatiable-for-iphone-12-pro-max-13-pro-13-pro-max",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1LlfG-50ct5zQHtqkrKXvcbnS-vV9FgSU/view?usp=drive_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.divevolkdiving.com/pages/technical-supports",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-seatouch-6-pro",
+      "manufacturer": "Divevolk",
+      "model": "SeaTouch 6 Pro",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.485
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/divevolk-seatouch-6-pro-underwater-housing",
+        "support": "https://www.divevolkdiving.com/pages/technical-supports"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/divevolk-seatouch-6-pro-underwater-housing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.divevolkdiving.com/pages/technical-supports",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-sl120",
+      "manufacturer": "Divevolk",
+      "model": "SL120",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 12000,
+        "depth_rating_m": 100.0
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/scubalamp-video-dive-light-12000-lumen-v6k-for-underwater-photography",
+        "manual": "https://drive.google.com/file/d/1MzyKFsqv7Mcat6GSpXltIzvJssbMiGRi/view?usp=drive_link"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/scubalamp-video-dive-light-12000-lumen-v6k-for-underwater-photography",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1MzyKFsqv7Mcat6GSpXltIzvJssbMiGRi/view?usp=drive_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-sl20",
+      "manufacturer": "Divevolk",
+      "model": "SL20",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2000,
+        "burn_time_h": 2.5,
+        "depth_rating_m": 100.0
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/dive-light-2000-lumen-sl20-for-underwater-photography",
+        "manual": "https://drive.google.com/file/d/1q9bfefBk6eY9ypoagJ8KS_Z47L0bMszO/view?usp=drive_link"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/dive-light-2000-lumen-sl20-for-underwater-photography",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1q9bfefBk6eY9ypoagJ8KS_Z47L0bMszO/view?usp=drive_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-sl50",
+      "manufacturer": "Divevolk",
+      "model": "SL50",
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 5600,
+        "depth_rating_m": 100.0
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/5000-lumen-professional-underwater-video-light-wide-angle-120-degree",
+        "manual": "https://drive.google.com/file/d/1dNiB7t70QuzWxjRsK96IAABp_CdU0B_M/view?usp=drive_link"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/5000-lumen-professional-underwater-video-light-wide-angle-120-degree",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1dNiB7t70QuzWxjRsK96IAABp_CdU0B_M/view?usp=drive_link",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-underwater-plus-8-close-up-lens",
+      "manufacturer": "Divevolk",
+      "model": "Underwater +8 Close-up Lens",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/copy-of-underwater-12-5-close-up-lens-optical-wet-lens-for-divevolk-housing-and-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/copy-of-underwater-12-5-close-up-lens-optical-wet-lens-for-divevolk-housing-and-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divevolk-underwater-wide-angle-conversion-lens-x0-6",
+      "manufacturer": "Divevolk",
+      "model": "Underwater Wide-angle Conversion Lens X0.6",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.divevolkdiving.com/products/underwater-wide-angle-wet-lens-for-divevolk-housing-and-action-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.divevolkdiving.com/products/underwater-wide-angle-wet-lens-for-divevolk-housing-and-action-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

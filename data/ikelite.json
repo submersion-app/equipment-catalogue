@@ -1,0 +1,3093 @@
+{
+  "records": [
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS 5D Mark III, 5D Mark IV, 5DS, 5DS R DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71702-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71702-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-7d-mark-ii-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS 7D Mark II DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.222603
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-7d-mark-ii-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71708-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-7d-mark-ii-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71708-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-90d-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS 90D DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-90d-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71726-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-90d-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71726-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-r-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS R Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71760-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71760-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-r5-ii-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS R5 II Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.449399
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r5-ii-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71765-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r5-ii-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71765-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS R5 Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.449399
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71764-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71764-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-r6-iii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS R6 III Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.449399
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r6-iii-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71772-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r6-iii-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71772-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-r6-r6-ii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS R6, R6 II Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.449399
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r6-r6-ii-mirrorless-digital-cameras"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-r6-r6-ii-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-eos-rp-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon EOS RP Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-rp-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71762-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-eos-rp-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71762-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-canon-r6-v-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Canon R6 V Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-r6-v-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-canon-r6-v-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-d7500-dslr-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon D7500 DSLR Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.630836
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d7500-dslr-camera",
+        "manual": "https://docs.ikelite.com/instructions/71017-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d7500-dslr-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71017-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-d780-dslr-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon D780 DSLR Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.431255
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d780-dslr-camera",
+        "manual": "https://docs.ikelite.com/instructions/71019-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d780-dslr-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71019-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-d800-d800e-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon D800, D800E DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.177243
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d800-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71011-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d800-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71011-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-d850-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon D850 DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.222603
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d850-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71015-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-d850-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71015-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-z5-ii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon Z5 II Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z5-ii-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71075-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z5-ii-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71075-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-z50-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon Z50 Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.472078
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z50-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71065-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z50-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71065-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-z6-iii-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon Z6 III Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z6-iii-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71071-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z6-iii-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71071-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-z6-z6-ii-z7-z7-ii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon Z6, Z6 II, Z7, Z7 II Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-nikon-z7-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71063-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-nikon-z7-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71063-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-z8-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon Z8 Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z8-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71069-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-z8-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71069-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-nikon-zr-6k-cinema-camera",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Nikon ZR 6K Cinema Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-zr-6k-cinema-camera",
+        "manual": "https://docs.ikelite.com/instructions/71077-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-nikon-zr-6k-cinema-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71077-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-panasonic-lumix-gh6-gh7-mirrorless-micro-four-thirds-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Panasonic Lumix GH6, GH7 Mirrorless Micro Four-Thirds Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-gh6-mirrorless-micro-four-thirds-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71313-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-gh6-mirrorless-micro-four-thirds-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71313-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-panasonic-lumix-s1-ii-s1r-ii-s1-iie-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Panasonic Lumix S1 II, S1R II & S1 IIE Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.131884
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-s1-ii-s1r-ii-s1-iie-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71319-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-s1-ii-s1r-ii-s1-iie-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71319-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-panasonic-lumix-s5-ii-s5-iix-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Panasonic Lumix S5 II, S5 IIX Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-s5-ii-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71315-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-panasonic-lumix-s5-ii-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71315-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-a1-ii-a9-iii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony a1 II, a9 III Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a1-ii-mirrorless-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/71483-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a1-ii-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71483-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-a1-a7s-iii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony a1, a7S III Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a1-a7s-iii-mirrorless-digital-cameras"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a1-a7s-iii-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-a7-iv-a7-v-a7r-v-a7r-vi-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony a7 IV, a7 V, a7R V, a7R VI Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7-iv-a7r-v-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71479-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7-iv-a7r-v-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71479-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-a7c-ii-a7cr-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony a7C II, a7CR Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.086525
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7c-ii-a7cr-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71481-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7c-ii-a7cr-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71481-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-a7c-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony a7C Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7c-mirrorless-digital-cameras"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-a7c-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-alpha-a7-ii-a7r-ii-a7s-ii-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony Alpha A7 II, A7R II, A7S II Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.177243
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7-ii-a7r-ii-a7s-ii-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71472-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7-ii-a7r-ii-a7s-ii-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71472-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-alpha-a7-iii-a7r-iii-a9-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony Alpha A7 III, A7R III, A9 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.267962
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7r-iii-a9-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71473-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7r-iii-a9-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71473-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-alpha-a7r-iv-a9-ii-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony Alpha a7R IV, a9 II Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7r-iv-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71474-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-alpha-a7r-iv-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71474-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dl-underwater-housing-for-sony-fx3-fx30-digital-cinema-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DL Underwater Housing for Sony FX3, FX30 Digital Cinema Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 2.426719
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-fx3-fx30-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/71480-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dl-underwater-housing-for-sony-fx3-fx30-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/71480-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-canon-eos-m50-m50-ii-kiss-m-mirrorless-digital-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Canon EOS M50, M50 II, Kiss M Mirrorless Digital Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.224699
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-canon-eos-m50-m50-ii-kiss-m-mirrorless-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69740-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-canon-eos-m50-m50-ii-kiss-m-mirrorless-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69740-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-olympus-om-d-e-m10-iii-e-m10-iv-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Olympus OM-D E-M10 III, E-M10 IV Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.224699
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-olympus-om-d-e-m10-iii-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69531-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-olympus-om-d-e-m10-iii-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69531-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-sony-alpha-a6100-a6300-a6400-a6500-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Sony Alpha a6100, a6300, a6400, a6500 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-alpha-a6400-mirrorless-camera",
+        "manual": "https://docs.ikelite.com/instructions/6911.64-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-alpha-a6400-mirrorless-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6911.64-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-sony-alpha-a7c-ii-a7cr-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Sony Alpha a7C II, a7CR Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-alpha-a7c-ii-a7cr-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69124-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-alpha-a7c-ii-a7cr-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69124-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-sony-zv-e1-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Sony ZV-E1 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-zv-e1-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69121-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-zv-e1-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69121-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-a-underwater-housing-for-sony-zv-e10-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/A Underwater Housing for Sony ZV-E10 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-zv-e10-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69122-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-a-underwater-housing-for-sony-zv-e10-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69122-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-b-underwater-housing-for-olympus-om-d-e-m1-iii-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/B Underwater Housing for Olympus OM-D E-M1 III Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.315418
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-b-underwater-housing-for-olympus-om-d-e-m1-iii-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/6952.03-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-b-underwater-housing-for-olympus-om-d-e-m1-iii-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6952.03-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-b-underwater-housing-for-om-system-om-1-om-1-ii-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/B Underwater Housing for OM System OM-1, OM-1 II Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.315418
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-b-underwater-housing-for-om-system-om-1-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69540-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-b-underwater-housing-for-om-system-om-1-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69540-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-c-underwater-ttl-housing-for-canon-eos-250d-rebel-sl3-eos-200d-mark-ii-kiss-x10-dslr",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/C Underwater TTL Housing for Canon EOS 250D Rebel SL3, EOS 200D Mark II, Kiss X10 DSLR",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.360777
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-c-underwater-ttl-housing-for-canon-eos-250d-rebel-sl3-dslr",
+        "manual": "https://docs.ikelite.com/instructions/6970.08-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-c-underwater-ttl-housing-for-canon-eos-250d-rebel-sl3-dslr",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6970.08-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-d-underwater-housing-for-canon-eos-r10-fiber-optic-update",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/D Underwater Housing for Canon EOS R10 [Fiber Optic Update]",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.360777
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r10-fiber-optic-update",
+        "manual": "https://docs.ikelite.com/instructions/69742-fbr-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r10-fiber-optic-update",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69742-fbr-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-d-underwater-housing-for-canon-eos-r100-fiber-optic-update",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/D Underwater Housing for Canon EOS R100 [Fiber Optic Update]",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.360777
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r100-fiber-optic-update",
+        "manual": "https://docs.ikelite.com/instructions/69750-fbr-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r100-fiber-optic-update",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69750-fbr-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-d-underwater-housing-for-canon-eos-r7-fiber-optic-update",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/D Underwater Housing for Canon EOS R7 [Fiber Optic Update]",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.360777
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r7-fiber-optic-update",
+        "manual": "https://docs.ikelite.com/instructions/69746-fbr-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r7-fiber-optic-update",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69746-fbr-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-d-underwater-housing-for-canon-eos-r8-fiber-optic-update",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/D Underwater Housing for Canon EOS R8 [Fiber Optic Update]",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.360777
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r8-fiber-optic-update",
+        "manual": "https://docs.ikelite.com/instructions/69748-fbr-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-d-underwater-housing-for-canon-eos-r8-fiber-optic-update",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69748-fbr-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-e-underwater-housing-for-sony-alpha-a6600-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/E Underwater Housing for Sony Alpha a6600 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-e-underwater-housing-for-sony-alpha-a6600-mirrorless-cameras"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-e-underwater-housing-for-sony-alpha-a6600-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200dlm-e-underwater-housing-for-sony-alpha-a6700-mirrorless-cameras",
+      "manufacturer": "Ikelite",
+      "model": "200DLM/E Underwater Housing for Sony Alpha a6700 Mirrorless Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200dlm-e-underwater-housing-for-sony-alpha-a6700-mirrorless-cameras",
+        "manual": "https://docs.ikelite.com/instructions/69123-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200dlm-e-underwater-housing-for-sony-alpha-a6700-mirrorless-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69123-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200fp-f-underwater-housing-for-sony-alpha-a6700-pz-16-50mm-with-fiber-optic-transmitter",
+      "manufacturer": "Ikelite",
+      "model": "200FP/F Underwater Housing for Sony Alpha a6700 PZ 16-50mm with Fiber Optic Transmitter",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200fp-f-underwater-housing-for-sony-alpha-a6700-with-fiber-optic-transmitter",
+        "manual": "https://docs.ikelite.com/instructions/69123-fbr-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200fp-f-underwater-housing-for-sony-alpha-a6700-with-fiber-optic-transmitter",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69123-fbr-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-200fp-t-underwater-housing-for-sony-alpha-a6700-pz-16-50mm-with-built-in-ttl-for-ds-strobes",
+      "manufacturer": "Ikelite",
+      "model": "200FP/T Underwater Housing for Sony Alpha a6700 PZ 16-50mm with Built-In TTL for DS Strobes",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/200fp-t-underwater-housing-for-sony-alpha-a6700-with-built-in-ttl-for-ds-strobes",
+        "manual": "https://docs.ikelite.com/instructions/69123-ttl-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/200fp-t-underwater-housing-for-sony-alpha-a6700-with-built-in-ttl-for-ds-strobes",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/69123-ttl-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-50dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "50DL Underwater Housing for Canon EOS R5 Mirrorless Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 15.0,
+        "dry_weight_kg": 2.449399
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/50dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/50dl-underwater-housing-for-canon-eos-r5-mirrorless-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-50dl-water-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+      "manufacturer": "Ikelite",
+      "model": "50DL Water Housing for Canon EOS 5D Mark III, 5D Mark IV, 5DS, 5DS R DSLR Cameras",
+      "equipmentType": "housing",
+      "attributes": {
+        "dry_weight_kg": 2.041166
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/50dl-underwater-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+        "manual": "https://docs.ikelite.com/instructions/73702-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/50dl-underwater-housing-for-canon-eos-5d-mark-iii-5d-mark-iv-5ds-5ds-r-dslr-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/73702-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-action-housing-for-canon-powershot-g7-x-mark-iii",
+      "manufacturer": "Ikelite",
+      "model": "Action Housing for Canon PowerShot G7 X Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.498952
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/action-housing-for-canon-powershot-g7-x-mark-iii",
+        "manual": "https://docs.ikelite.com/instructions/6245.11-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/action-housing-for-canon-powershot-g7-x-mark-iii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6245.11-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dc1-6-inch-dome-for-olympus-tough-tg-6-tg-5-tg-4-tg-3",
+      "manufacturer": "Ikelite",
+      "model": "DC1 6 Inch Dome for Olympus Tough TG-6, TG-5, TG-4, TG-3",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.368544
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dc1-6-inch-dome-for-olympus-tough-tg-5-tg-4-tg-3",
+        "manual": "https://docs.ikelite.com/instructions/6401-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dc1-6-inch-dome-for-olympus-tough-tg-5-tg-4-tg-3",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6401-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dc2-6-inch-dome-for-compact-housings",
+      "manufacturer": "Ikelite",
+      "model": "DC2 6 Inch Dome for Compact Housings",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.498952
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dc2-6-inch-dome-for-compact-housings",
+        "manual": "https://docs.ikelite.com/instructions/6402-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dc2-6-inch-dome-for-compact-housings",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6402-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dc3-6-inch-dome-for-compact-housings",
+      "manufacturer": "Ikelite",
+      "model": "DC3 6 Inch Dome for Compact Housings",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.368544
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dc3-6-inch-dome-for-compact-housings-1",
+        "manual": "https://docs.ikelite.com/instructions/6403-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dc3-6-inch-dome-for-compact-housings-1",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6403-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dc4-6-inch-dome-for-compact-housings",
+      "manufacturer": "Ikelite",
+      "model": "DC4 6 Inch Dome for Compact Housings",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.498952
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dc4-6-inch-dome-for-compact-housings",
+        "manual": "https://docs.ikelite.com/instructions/6404-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dc4-6-inch-dome-for-compact-housings",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6404-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dl-5-inch-flat-port",
+      "manufacturer": "Ikelite",
+      "model": "DL 5 Inch Flat Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.405398
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dl-5-inch-flat-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dl-5-inch-flat-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dl-8-inch-dome-port-with-neoprene-cover",
+      "manufacturer": "Ikelite",
+      "model": "DL 8 inch Dome Port with Neoprene Cover",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.997903
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dl-8-inch-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dl-8-inch-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dl-compact-8-inch-dome-port-extended",
+      "manufacturer": "Ikelite",
+      "model": "DL Compact 8 inch Dome Port Extended",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.294835
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dl-compact-8-inch-dome-port-extended"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dl-compact-8-inch-dome-port-extended",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dl-compact-8-inch-dome-port-with-neoprene-cover",
+      "manufacturer": "Ikelite",
+      "model": "DL Compact 8 inch Dome Port with Neoprene Cover",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.229631
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dl-compact-8-inch-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dl-compact-8-inch-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dl-macro-flat-port",
+      "manufacturer": "Ikelite",
+      "model": "DL Macro Flat Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.229631
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dl-macro-flat-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dl-macro-flat-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-6-inch-dome-port-with-zoom",
+      "manufacturer": "Ikelite",
+      "model": "DLM 6 inch Dome Port with Zoom",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.425243
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom",
+        "manual": "https://docs.ikelite.com/instructions/5516.15-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/5516.15-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-6-inch-dome-port-with-zoom-extended-375-inch",
+      "manufacturer": "Ikelite",
+      "model": "DLM 6 inch Dome Port with Zoom Extended .375 Inch",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.453592
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom-extended-375-inch"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom-extended-375-inch",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-6-inch-dome-port-with-zoom-extended-1-0-inch",
+      "manufacturer": "Ikelite",
+      "model": "DLM 6 inch Dome Port with Zoom Extended 1.0 Inch",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.498952
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom-extended-1-0-inch"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-6-inch-dome-port-with-zoom-extended-1-0-inch",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-8-inch-dome-port-v2",
+      "manufacturer": "Ikelite",
+      "model": "DLM 8 inch Dome Port V2",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.997903
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-8-inch-dome-port-v2"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-8-inch-dome-port-v2",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-extended-6-inch-dome-port",
+      "manufacturer": "Ikelite",
+      "model": "DLM Extended 6 inch Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.362874
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-extended-6-inch-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-extended-6-inch-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-extended-flat-port",
+      "manufacturer": "Ikelite",
+      "model": "DLM Extended Flat Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.416738
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-extended-flat-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-extended-flat-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-flat-port-3-2-inch",
+      "manufacturer": "Ikelite",
+      "model": "DLM Flat Port 3.2-Inch",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.416738
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-flat-port-3-2-inch"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-flat-port-3-2-inch",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-standard-flat-port",
+      "manufacturer": "Ikelite",
+      "model": "DLM Standard Flat Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.334524
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-standard-flat-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-standard-flat-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dlm-superwide-6-inch-dome-port",
+      "manufacturer": "Ikelite",
+      "model": "DLM Superwide 6 inch Dome Port",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.362874
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dlm-superwide-6-inch-dome-port"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dlm-superwide-6-inch-dome-port",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-dome-port-for-olympus-fcon-t02-fisheye-for-om-system-tg-7-olympus-tg-6",
+      "manufacturer": "Ikelite",
+      "model": "Dome Port for Olympus FCON-T02 Fisheye for OM System TG-7, Olympus TG-6",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "dome",
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.334524
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/dome-port-for-olympus-fcon-t02",
+        "manual": "https://docs.ikelite.com/instructions/64361-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/dome-port-for-olympus-fcon-t02",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/64361-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-ds165-ttl-underwater-strobe-electrical-bulkhead",
+      "manufacturer": "Ikelite",
+      "model": "DS165 TTL Underwater Strobe [Electrical Bulkhead]",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 1.203
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/ds165-strobe",
+        "manual": "https://docs.ikelite.com/instructions/40165-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/ds165-strobe",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40165-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-ds232-ttl-underwater-strobe-with-video-light-electrical-bulkhead",
+      "manufacturer": "Ikelite",
+      "model": "DS232 TTL Underwater Strobe with Video Light [Electrical Bulkhead]",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 1.224699
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/ds232-underwater-strobe-video-light",
+        "manual": "https://docs.ikelite.com/instructions/40232-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/ds232-underwater-strobe-video-light",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40232-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-ecko-ds-underwater-strobe",
+      "manufacturer": "Ikelite",
+      "model": "Ecko DS Underwater Strobe",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 0.391
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/ecko-ds-underwater-strobe",
+        "manual": "https://docs.ikelite.com/instructions/40102-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/ecko-ds-underwater-strobe",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40102-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-ecko-fiber-underwater-strobe",
+      "manufacturer": "Ikelite",
+      "model": "Ecko Fiber Underwater Strobe",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 0.391
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/ecko-fiber-underwater-strobe",
+        "manual": "https://docs.ikelite.com/instructions/40101-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/ecko-fiber-underwater-strobe",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40101-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-flat-port-for-om-system-tg-7-olympus-tg-6-tg-5-underwater-housing",
+      "manufacturer": "Ikelite",
+      "model": "Flat Port for OM System TG-7, Olympus TG-6, TG-5 Underwater Housing",
+      "equipmentType": "port",
+      "attributes": {
+        "port_type": "flat"
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/flat-port-for-om-system-tg-7-olympus-tg-6-tg-5-underwater-housing"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/flat-port-for-om-system-tg-7-olympus-tg-6-tg-5-underwater-housing",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.port_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-rc165-ttl-underwater-strobe-fiber-optic",
+      "manufacturer": "Ikelite",
+      "model": "RC165 TTL Underwater Strobe [Fiber Optic]",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 1.203
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/rc165-strobe",
+        "manual": "https://docs.ikelite.com/instructions/40116-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/rc165-strobe",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40116-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-rc232-ttl-underwater-strobe-with-video-light-fiber-optic",
+      "manufacturer": "Ikelite",
+      "model": "RC232 TTL Underwater Strobe with Video Light [Fiber Optic]",
+      "equipmentType": "strobe",
+      "attributes": {
+        "depth_rating_m": 100.0,
+        "dry_weight_kg": 1.225
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/rc232-ttl-underwater-strobe-with-video-light-fiber-optic",
+        "manual": "https://docs.ikelite.com/instructions/40123-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/rc232-ttl-underwater-strobe-with-video-light-fiber-optic",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/40123-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-canon-powershot-g5-x-mark-ii",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for Canon PowerShot G5 X Mark II",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.224699
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-canon-powershot-g5-x-mark-ii",
+        "manual": "https://docs.ikelite.com/instructions/6146.06-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-canon-powershot-g5-x-mark-ii",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6146.06-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-canon-powershot-g7-x-mark-iii",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for Canon PowerShot G7 X Mark III",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.043262
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-canon-powershot-g7x-mark-iii-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/6146.09-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-canon-powershot-g7x-mark-iii-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6146.09-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-om-system-tg-7-olympus-tough-tg-6-tg-5",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for OM System TG-7, Olympus Tough TG-6, TG-5",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.498952
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-olympus-tough-tg-5",
+        "manual": "https://docs.ikelite.com/instructions/6233.06-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-olympus-tough-tg-5",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6233.06-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-sony-cyber-shot-rx100-mark-iii-iv-v-v-a",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for Sony Cyber-shot RX100 Mark III, IV, V, V(A)",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-sony-cyber-shot-rx100-mark-iii-mark-iv-mark-v",
+        "manual": "https://docs.ikelite.com/instructions/6116.15-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-sony-cyber-shot-rx100-mark-iii-mark-iv-mark-v",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6116.15-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-sony-cyber-shot-rx100-mark-vi-vii",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for Sony Cyber-shot RX100 Mark VI, VII",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.270059
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-sony-cyber-shot-rx100-mark-vi-digital-cameras",
+        "manual": "https://docs.ikelite.com/instructions/6116.18-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-sony-cyber-shot-rx100-mark-vi-digital-cameras",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6116.18-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-underwater-housing-for-sony-zv-1-ii-digital-camera",
+      "manufacturer": "Ikelite",
+      "model": "Underwater Housing for Sony ZV-1 II Digital Camera",
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 1.17934
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/underwater-housing-for-sony-zv-1-ii-digital-camera",
+        "manual": "https://docs.ikelite.com/instructions/61163-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/underwater-housing-for-sony-zv-1-ii-digital-camera",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/61163-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-wd-3-wide-angle-dome",
+      "manufacturer": "Ikelite",
+      "model": "WD-3 Wide Angle Dome",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens",
+        "dry_weight_kg": 0.167262
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/wd-3-wide-angle-dome",
+        "manual": "https://docs.ikelite.com/instructions/6430.3-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/wd-3-wide-angle-dome",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6430.3-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-wd-4-wide-angle-dome",
+      "manufacturer": "Ikelite",
+      "model": "WD-4 Wide Angle Dome",
+      "equipmentType": "lens",
+      "attributes": {
+        "lens_type": "wet_lens"
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/wd-4-wide-angle-dome",
+        "manual": "https://docs.ikelite.com/instructions/6430.4-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/wd-4-wide-angle-dome",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_type",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/6430.4-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-wide-angle-port-m67-for-panasonic-zs100-tz100",
+      "manufacturer": "Ikelite",
+      "model": "Wide Angle Port M67 for Panasonic ZS100 TZ100",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.340194
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/wide-angle-port-m67-for-panasonic-zs100-tz100"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/wide-angle-port-m67-for-panasonic-zs100-tz100",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikelite-wide-angle-port-m67-for-sony-cyber-shot-rx100-vi",
+      "manufacturer": "Ikelite",
+      "model": "Wide Angle Port M67 for Sony Cyber-shot RX100 VI",
+      "equipmentType": "port",
+      "attributes": {
+        "depth_rating_m": 60.0,
+        "dry_weight_kg": 0.340194
+      },
+      "links": {
+        "product": "https://www.ikelite.com/products/wide-angle-port-m67-for-sony-cyber-shot-rx100-vi",
+        "manual": "https://docs.ikelite.com/instructions/9306.02-instructions.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://www.ikelite.com/products/wide-angle-port-m67-for-sony-cyber-shot-rx100-vi",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://docs.ikelite.com/instructions/9306.02-instructions.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-28",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}
