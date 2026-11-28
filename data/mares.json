@@ -1,0 +1,738 @@
+{
+  "records": [
+    {
+      "id": "mares-airlab",
+      "manufacturer": "Mares",
+      "model": "Airlab",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-darwin",
+      "manufacturer": "Mares",
+      "model": "Darwin",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-darwin-air",
+      "manufacturer": "Mares",
+      "model": "Darwin Air",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-genius",
+      "manufacturer": "Mares",
+      "model": "Genius",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-horizon",
+      "manufacturer": "Mares",
+      "model": "Horizon",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-icon-hd",
+      "manufacturer": "Mares",
+      "model": "Icon HD",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-icon-hd-net-ready",
+      "manufacturer": "Mares",
+      "model": "Icon HD Net Ready",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m1",
+      "manufacturer": "Mares",
+      "model": "M1",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-m2",
+      "manufacturer": "Mares",
+      "model": "M2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-matrix",
+      "manufacturer": "Mares",
+      "model": "Matrix",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo",
+      "manufacturer": "Mares",
+      "model": "Nemo",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-air",
+      "manufacturer": "Mares",
+      "model": "Nemo Air",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-apneist",
+      "manufacturer": "Mares",
+      "model": "Nemo Apneist",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-excel",
+      "manufacturer": "Mares",
+      "model": "Nemo Excel",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-steel",
+      "manufacturer": "Mares",
+      "model": "Nemo Steel",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-titanium",
+      "manufacturer": "Mares",
+      "model": "Nemo Titanium",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-wide",
+      "manufacturer": "Mares",
+      "model": "Nemo Wide",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-nemo-wide-2",
+      "manufacturer": "Mares",
+      "model": "Nemo Wide 2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck",
+      "manufacturer": "Mares",
+      "model": "Puck",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-2",
+      "manufacturer": "Mares",
+      "model": "Puck 2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-4",
+      "manufacturer": "Mares",
+      "model": "Puck 4",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-air",
+      "manufacturer": "Mares",
+      "model": "Puck Air",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-air-2",
+      "manufacturer": "Mares",
+      "model": "Puck Air 2",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-lite",
+      "manufacturer": "Mares",
+      "model": "Puck Lite",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-pro",
+      "manufacturer": "Mares",
+      "model": "Puck Pro",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-pro-plus",
+      "manufacturer": "Mares",
+      "model": "Puck Pro +",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-pro-ez",
+      "manufacturer": "Mares",
+      "model": "Puck Pro EZ",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-puck-pro-ultra",
+      "manufacturer": "Mares",
+      "model": "Puck Pro Ultra",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-quad",
+      "manufacturer": "Mares",
+      "model": "Quad",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-quad-2",
+      "manufacturer": "Mares",
+      "model": "Quad 2",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-quad-air",
+      "manufacturer": "Mares",
+      "model": "Quad Air",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-quad-ci",
+      "manufacturer": "Mares",
+      "model": "Quad Ci",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-sirius",
+      "manufacturer": "Mares",
+      "model": "Sirius",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-sirius-l",
+      "manufacturer": "Mares",
+      "model": "Sirius L",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-smart",
+      "manufacturer": "Mares",
+      "model": "Smart",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-smart-air",
+      "manufacturer": "Mares",
+      "model": "Smart Air",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mares-smart-apnea",
+      "manufacturer": "Mares",
+      "model": "Smart Apnea",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

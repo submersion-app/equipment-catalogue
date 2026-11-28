@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "divesoft-freedom",
+      "manufacturer": "Divesoft",
+      "model": "Freedom",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divesoft-liberty",
+      "manufacturer": "Divesoft",
+      "model": "Liberty",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

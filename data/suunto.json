@@ -1,0 +1,596 @@
+{
+  "records": [
+    {
+      "id": "suunto-cobra",
+      "manufacturer": "Suunto",
+      "model": "Cobra",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-cobra-2",
+      "manufacturer": "Suunto",
+      "model": "Cobra 2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-cobra-3",
+      "manufacturer": "Suunto",
+      "model": "Cobra 3",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d3",
+      "manufacturer": "Suunto",
+      "model": "D3",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d4",
+      "manufacturer": "Suunto",
+      "model": "D4",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d4f",
+      "manufacturer": "Suunto",
+      "model": "D4f",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d4i",
+      "manufacturer": "Suunto",
+      "model": "D4i",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d5",
+      "manufacturer": "Suunto",
+      "model": "D5",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d6",
+      "manufacturer": "Suunto",
+      "model": "D6",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d6i",
+      "manufacturer": "Suunto",
+      "model": "D6i",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d9",
+      "manufacturer": "Suunto",
+      "model": "D9",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-d9tx",
+      "manufacturer": "Suunto",
+      "model": "D9tx",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-dx",
+      "manufacturer": "Suunto",
+      "model": "DX",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-eon",
+      "manufacturer": "Suunto",
+      "model": "Eon",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-eon-core",
+      "manufacturer": "Suunto",
+      "model": "EON Core",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-eon-steel",
+      "manufacturer": "Suunto",
+      "model": "EON Steel",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-eon-steel-black",
+      "manufacturer": "Suunto",
+      "model": "EON Steel Black",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "ble"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-gekko",
+      "manufacturer": "Suunto",
+      "model": "Gekko",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-helo2",
+      "manufacturer": "Suunto",
+      "model": "HelO2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-mosquito",
+      "manufacturer": "Suunto",
+      "model": "Mosquito",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-solution",
+      "manufacturer": "Suunto",
+      "model": "Solution",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-solution-alpha",
+      "manufacturer": "Suunto",
+      "model": "Solution Alpha",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-solution-nitrox",
+      "manufacturer": "Suunto",
+      "model": "Solution Nitrox",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-spyder",
+      "manufacturer": "Suunto",
+      "model": "Spyder",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-stinger",
+      "manufacturer": "Suunto",
+      "model": "Stinger",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-vyper",
+      "manufacturer": "Suunto",
+      "model": "Vyper",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-vyper-2",
+      "manufacturer": "Suunto",
+      "model": "Vyper 2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-vyper-air",
+      "manufacturer": "Suunto",
+      "model": "Vyper Air",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-vyper-novo",
+      "manufacturer": "Suunto",
+      "model": "Vyper Novo",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-vytec",
+      "manufacturer": "Suunto",
+      "model": "Vytec",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-zoop",
+      "manufacturer": "Suunto",
+      "model": "Zoop",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suunto-zoop-novo",
+      "manufacturer": "Suunto",
+      "model": "Zoop Novo",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    }
+  ]
+}

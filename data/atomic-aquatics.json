@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "atomic-aquatics-cobalt",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Cobalt",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomic-aquatics-cobalt-2",
+      "manufacturer": "Atomic Aquatics",
+      "model": "Cobalt 2",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "usb"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

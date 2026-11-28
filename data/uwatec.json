@@ -1,0 +1,478 @@
+{
+  "records": [
+    {
+      "id": "uwatec-aladin-2g",
+      "manufacturer": "Uwatec",
+      "model": "Aladin 2G",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-air-twin",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Air Twin",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-air-z",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Air Z",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-air-z-nitrox",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Air Z Nitrox",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-air-z-o2",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Air Z O2",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-one",
+      "manufacturer": "Uwatec",
+      "model": "Aladin One",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-prime",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Prime",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-pro",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Pro",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-pro-ultra",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Pro Ultra",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-sport",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Sport",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-sport-plus",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Sport Plus",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-tec",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Tec",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-tec-2g",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Tec 2G",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-aladin-tec-3g",
+      "manufacturer": "Uwatec",
+      "model": "Aladin Tec 3G",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-galileo-luna",
+      "manufacturer": "Uwatec",
+      "model": "Galileo Luna",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-galileo-sol",
+      "manufacturer": "Uwatec",
+      "model": "Galileo Sol",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-galileo-terra",
+      "manufacturer": "Uwatec",
+      "model": "Galileo Terra",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-galileo-trimix",
+      "manufacturer": "Uwatec",
+      "model": "Galileo Trimix",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-memomouse",
+      "manufacturer": "Uwatec",
+      "model": "Memomouse",
+      "equipmentType": "computer",
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-smart-com",
+      "manufacturer": "Uwatec",
+      "model": "Smart Com",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-smart-pro",
+      "manufacturer": "Uwatec",
+      "model": "Smart Pro",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-smart-tec",
+      "manufacturer": "Uwatec",
+      "model": "Smart Tec",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uwatec-smart-z",
+      "manufacturer": "Uwatec",
+      "model": "Smart Z",
+      "equipmentType": "computer",
+      "attributes": {
+        "connectivity": "infrared"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/submersion-app/libdivecomputer",
+          "publisher": "libdivecomputer",
+          "checked": "2026-11-28",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.connectivity"
+          ]
+        }
+      ]
+    }
+  ]
+}
