@@ -63,7 +63,12 @@ app's test fixture byte for byte, pinned by a test on both sides.
 ## Sourcing rules
 
 - The maker's own page comes first, read for the change that adds the fact.
-- A page whose terms forbid reuse is never used.
+  A retailer, review site or marketplace is never a source.
+- A maker whose site terms restrict scraping, automated access or linking is
+  included only on the maintainer's decision, made per maker and recorded in
+  the pull request that adds it. Whatever the terms, pages are read one at a
+  time, never crawled, and a CAPTCHA, challenge page, login wall or
+  certificate error is never got around.
 - Values are restated facts, never copied prose. No images or documents are
   copied: manuals and support pages are links.
 - The dive computer names, types and connectivity come from
@@ -71,12 +76,18 @@ app's test fixture byte for byte, pinned by a test on both sides.
   Its SERIAL flag covers both cables and Bluetooth Classic, so a model whose
   only transports are serial or Bluetooth Classic has no connectivity value
   unless a maker's page gives one.
+- Everything else is captured per maker as described in
+  [docs/capturing-records.md](docs/capturing-records.md): a value only when
+  the maker states it for the whole model, in the maker's own words for a
+  choice, and with a quote naming the page.
 
 ## Layout
 
 - `data/<maker>.json`: `{"records": [...]}`, one file per maker.
 - `ecat/validate.py`: the schema, then the rules a schema cannot say.
 - `ecat/seed_libdc.py`: writes and refreshes the libdivecomputer records.
+- `ecat/assemble.py`: turns capture files (`docs/capturing-records.md`) into
+  records in `data/`.
 - `ecat/build.py`: builds the published file and its release notes.
 - `ecat/format.py`, `ecat/no_dashes.py`: the JSON spelling and the
   writing-style check.
