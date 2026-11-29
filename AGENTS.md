@@ -18,8 +18,10 @@ sentences.
 
 - A record's `id` never changes and is never reused once published: the
   app stores it on every item linked to the record.
-- Every fact is read on a page for this change, and that page is a source
-  naming the fields it gives. Never guess a value.
+- Every fact is read on a page or in a document for this change, and that
+  page or document is a source naming the fields it gives. A source has the
+  page's `url` when there is one; a printed catalogue or an old manual that
+  is not on the web has none. Never guess a value.
 - The maker's own page comes first. A field two sources give is given by
   the manufacturer. A maker whose terms restrict scraping or linking is
   included only on the maintainer's decision for that maker; never decide it

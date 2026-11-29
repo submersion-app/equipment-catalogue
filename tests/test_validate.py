@@ -89,6 +89,18 @@ class RecordRulesTest(unittest.TestCase):
         errors = errors_of(record(sources=[]))
         self.assertTrue(errors)
 
+    def test_a_source_without_a_url_passes(self):
+        # A printed catalogue or an old manual may have no page on the web.
+        source = {"publisher": "manufacturer", "checked": "2026-11-29",
+                  "fields": ["manufacturer", "model", "equipmentType"]}
+        self.assertEqual(errors_of(record(sources=[source])), [])
+
+    def test_a_source_url_that_is_given_must_be_https(self):
+        source = {"url": "http://maker.example.org/thing", "publisher": "manufacturer",
+                  "checked": "2026-11-29", "fields": ["manufacturer", "model", "equipmentType"]}
+        errors = errors_of(record(sources=[source]))
+        self.assertTrue(any("source url" in e or "url" in e for e in errors), errors)
+
     def test_field_given_by_no_source(self):
         errors = errors_of(record(links={"manual": "https://maker.example.org/m.pdf"}))
         self.assertTrue(any("links.manual" in e and "no source" in e for e in errors), errors)

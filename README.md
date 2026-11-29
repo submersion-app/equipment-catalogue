@@ -54,7 +54,9 @@ app's test fixture byte for byte, pinned by a test on both sides.
 - `attributes` holds only the curated keys of that type listed in
   `schema/attribute-keys.json` (copied from the app), in storage units:
   metres, bar, kilograms.
-- Every field a record gives is named by a source. `publisher` is
+- Every field a record gives is named by a source. A source's `url` is the
+  page the fields were read on; a printed catalogue or an old manual that is
+  not on the web gives none. `publisher` is
   `manufacturer`, `libdivecomputer` or `thirdParty`; a field two sources give
   is given by the manufacturer.
 - The app ignores keys it does not know. A change older apps would misread
@@ -62,7 +64,9 @@ app's test fixture byte for byte, pinned by a test on both sides.
 
 ## Sourcing rules
 
-- The maker's own page comes first, read for the change that adds the fact.
+- The maker's own page or document comes first, read for the change that
+  adds the fact. A document need not be on the web: a printed catalogue or
+  an old manual counts, so gear of any age can be captured.
   A retailer, review site or marketplace is never a source.
 - A maker whose site terms restrict scraping, automated access or linking is
   included only on the maintainer's decision, made per maker and recorded in

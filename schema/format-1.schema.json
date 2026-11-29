@@ -181,9 +181,9 @@
       }
     },
     "source": {
+      "description": "Where facts were read. A printed catalogue or an old manual that is not on the web gives no url.",
       "type": "object",
       "required": [
-        "url",
         "publisher",
         "checked",
         "fields"

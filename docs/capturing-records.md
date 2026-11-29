@@ -2,7 +2,7 @@
 
 How to record a maker's dive gear for this catalogue, by hand or with a
 research pass. The result is a capture file: the values and links the maker
-states, each with a quote naming the page it came from. `ecat.assemble`
+states, each with a quote from the page or document it came from. `ecat.assemble`
 turns capture files into records in `data/`, and `ecat.validate` checks
 them.
 
@@ -40,7 +40,7 @@ One JSON file per maker:
 }
 ```
 
-`checked` is the date you read the pages. `dropped` (optional) notes what you
+`checked` is the date you read the pages or documents. `dropped` (optional) notes what you
 left out and why, which helps whoever reviews the PR.
 
 ## Per record
@@ -53,7 +53,7 @@ left out and why, which helps whoever reviews the PR.
 | `aliases` | Other names the maker itself has used for this product, such as a previous name (optional) |
 | `attributes` | Only the keys listed for that type below, and only when the maker states the value |
 | `links` | `product` (its page), `manual` (a PDF or manual page on the maker's site, or the host the maker links to), `support` (if it has one); https only; leave out any that do not load |
-| `quotes` | For every attribute and every link: the `url` of the page that states it and a short `text` (under 20 words) copied from that page. A value or link without a quote is dropped, so this is what makes it count |
+| `quotes` | For every attribute and every link: a short `text` (under 20 words) copied from the page or document that states it, and the `url` of that page when it has one. A printed catalogue or an old manual that is not on the web gives no `url`; add its `page` number so a reviewer can find the value (assembly ignores it). A value or link without a quote is dropped, so this is what makes it count |
 
 ## Sources
 
@@ -65,6 +65,10 @@ left out and why, which helps whoever reviews the PR.
   regional site, a new domain after the old one lapsed. That counts when it
   is plainly the maker's or the brand owner's; say so in `dropped` or a
   note.
+- **Documents that are not on the web:** a printed or downloaded catalogue,
+  or a manual for a model too old to have a page, is a source like any
+  other. Its quotes give no `url`, and the record's source for them carries
+  none. Name the document in the pull request so a reviewer can find it.
 - **Copy no prose, images or documents:** values and links only. A manual is
   a link, never a copy.
 
@@ -96,8 +100,8 @@ left out and why, which helps whoever reviews the PR.
 - **Not models:** packages, kits and sets of parts also sold on their own,
   spare parts and replacement bladders, accessories, kids' snorkel sets,
   swimwear and casual clothing.
-- **Age:** current models, plus older ones whose manual the maker still
-  publishes, no older than about ten years.
+- **Age:** any model the maker has sold, current or discontinued, however
+  old, as long as a page or document of the maker's states it.
 - **Two types, two records:** if the maker sells the same product in two
   categories (a light listed under both dive lights and video lights),
   capture it once per type, each with the keys its type allows. The second
@@ -134,6 +138,7 @@ left out and why, which helps whoever reviews the PR.
 | `hood` | thickness_mm (text), buoyancy_kg, dry_weight_kg |
 | `gloves` | thickness_mm (text), glove_type (five_finger/three_finger/mitt/dry/dry_liner/utility), buoyancy_kg, dry_weight_kg |
 | `boots` | thickness_mm (text), sole_type (hard/soft), buoyancy_kg, dry_weight_kg |
+| `socks` | thickness_mm (text), sock_type (neoprene/drysuit), fill_material (as undersuit), buoyancy_kg, dry_weight_kg |
 | `rashGuard` | sleeve_length (short/long/sleeveless), upf_rating, buoyancy_kg, dry_weight_kg |
 | `vest` | thickness_mm (text), hooded (true/false), vest_layer (over_suit/under_suit), vest_closure (front_zip/side_zip/pullover), buoyancy_kg, dry_weight_kg |
 | `fins` | heel_type (open_heel/full_foot), blade_style (paddle/split/vented), buoyancy_kg, dry_weight_kg (say per fin or per pair in the quote) |
@@ -164,7 +169,8 @@ is the authority if they ever differ.
 2. `python3.14 -m ecat.validate`, `python3.14 -m ecat.no_dashes` and
    `python3.14 tests/run_tests.py` must pass. Fix or drop what fails; never
    force it.
-3. Spot-check about one record in ten against the pages its sources name. A
+3. Spot-check about one record in ten against the pages and documents its
+   sources name. A
    wrong value means that maker's records are re-checked in full.
 4. Open a pull request per batch listing the makers covered, what was left
    out and why, and the spot-check result. Keep capture files out of the

@@ -12,9 +12,12 @@ a catalogue record in data/<maker>.json:
 - only the attributes the type allows (schema/attribute-keys.json) whose
   value fits the key's kind, and only https links;
 - one manufacturer source per page its quotes name, listing the fields that
-  page gave.
+  page gave, and one source without a url for the quotes that name no page
+  (a printed catalogue or an old manual that is not on the web).
 
-A value or link without a quote is dropped: nothing uncited ships. A maker
+A value or link without a quote is dropped: nothing uncited ships. A quote
+needs its text; its url is optional, but a url that is given must be a
+well-formed https URL. A maker
 the catalogue already has under another spelling ("Aqualung" for "Aqua
 Lung") files under the existing one. A model already in the catalogue (by
 name or alias, same maker and type) is skipped, and existing records are
@@ -69,18 +72,29 @@ def _fits(spec: dict, value) -> bool:
     return isinstance(value, str) and value.strip() != ""
 
 
+def _quote_ok(quote) -> bool:
+    """Whether `quote` cites: it has text, and any url it gives is https."""
+    if not isinstance(quote, dict):
+        return False
+    text = quote.get("text")
+    if not isinstance(text, str) or not text.strip():
+        return False
+    return "url" not in quote or url_problem(quote["url"]) is None
+
+
 def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | None:
     """The catalogue record for one captured record, without its id; None
     when nothing in it is cited."""
     model = raw["model"].strip()
     etype = raw["equipmentType"]
     quotes = raw.get("quotes") or {}
-    by_url: dict[str, list[str]] = {}
+    # The fields each page gave; None collects the quotes that name no page.
+    by_url: dict[str | None, list[str]] = {}
     attributes = {}
     for attr, value in (raw.get("attributes") or {}).items():
         spec = keys[etype].get(attr)
         quote = quotes.get(f"attributes.{attr}")
-        if spec is None or not _fits(spec, value) or not quote or url_problem(quote.get("url")):
+        if spec is None or not _fits(spec, value) or not _quote_ok(quote):
             report.notes.append(f"{model}: dropped attributes.{attr}")
             continue
         if attr in WHOLE_NUMBER_KEYS:
@@ -89,13 +103,13 @@ def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | No
                 continue
             value = int(value)
         attributes[attr] = value
-        by_url.setdefault(quote["url"], []).append(f"attributes.{attr}")
+        by_url.setdefault(quote.get("url"), []).append(f"attributes.{attr}")
     links = {}
     for kind in LINK_KINDS:
         url = (raw.get("links") or {}).get(kind)
         if not url:
             continue
-        if url_problem(url) or not quotes.get(f"links.{kind}"):
+        if url_problem(url) or not _quote_ok(quotes.get(f"links.{kind}")):
             report.notes.append(f"{model}: dropped links.{kind}")
             continue
         links[kind] = url
@@ -118,7 +132,8 @@ def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | No
     if links:
         item["links"] = links
     item["sources"] = [
-        {"url": url, "publisher": "manufacturer", "checked": checked, "fields": fields}
+        {**({"url": url} if url is not None else {}),
+         "publisher": "manufacturer", "checked": checked, "fields": fields}
         for url, fields in by_url.items()
     ]
     return item
