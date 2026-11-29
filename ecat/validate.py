@@ -5,7 +5,8 @@
     python3.14 -m ecat.validate --firmware fw.json # a local firmware catalogue
 
 The rules guard the app's promises: an item links to one model, a value
-offered to a diver traces to a page, and a manufacturer's word wins.
+offered to a diver traces to a page or document, and a manufacturer's word
+wins.
 
 - every `id` is unique;
 - no two records could match one item: they may not share a maker name, a

@@ -73,13 +73,14 @@ def _fits(spec: dict, value) -> bool:
 
 
 def _quote_ok(quote) -> bool:
-    """Whether `quote` cites: it has text, and any url it gives is https."""
+    """Whether `quote` cites: it has text, and any url it gives is https.
+    A null url is no url."""
     if not isinstance(quote, dict):
         return False
     text = quote.get("text")
     if not isinstance(text, str) or not text.strip():
         return False
-    return "url" not in quote or url_problem(quote["url"]) is None
+    return quote.get("url") is None or url_problem(quote["url"]) is None
 
 
 def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | None:
@@ -116,8 +117,9 @@ def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | No
         by_url.setdefault(url, []).append(f"links.{kind}")
     if not attributes and not links:
         return None
-    # The identity is stated by the product page, else the first page cited.
-    first = links.get("product") or next(iter(by_url))
+    # The identity is stated by the product page, else the first page cited,
+    # and by a document without a url only when no page is cited.
+    first = links.get("product") or next((u for u in by_url if u is not None), None)
     by_url[first] = ["manufacturer", "model", "equipmentType"] + by_url.get(first, [])
     item = {"model": model}
     aliases = sorted({

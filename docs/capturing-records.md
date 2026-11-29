@@ -2,9 +2,9 @@
 
 How to record a maker's dive gear for this catalogue, by hand or with a
 research pass. The result is a capture file: the values and links the maker
-states, each with a quote from the page or document it came from. `ecat.assemble`
-turns capture files into records in `data/`, and `ecat.validate` checks
-them.
+states, each with a quote from the page or document it came from.
+`ecat.assemble` turns capture files into records in `data/`, and
+`ecat.validate` checks them.
 
 ## The file
 
@@ -40,8 +40,8 @@ One JSON file per maker:
 }
 ```
 
-`checked` is the date you read the pages or documents. `dropped` (optional) notes what you
-left out and why, which helps whoever reviews the PR.
+`checked` is the date you read the pages or documents. `dropped` (optional)
+notes what you left out and why, which helps whoever reviews the PR.
 
 ## Per record
 
@@ -170,8 +170,8 @@ is the authority if they ever differ.
    `python3.14 tests/run_tests.py` must pass. Fix or drop what fails; never
    force it.
 3. Spot-check about one record in ten against the pages and documents its
-   sources name. A
-   wrong value means that maker's records are re-checked in full.
+   sources name. A wrong value means that maker's records are re-checked in
+   full.
 4. Open a pull request per batch listing the makers covered, what was left
    out and why, and the spot-check result. Keep capture files out of the
    repository: the sources in each record are the record of where its facts

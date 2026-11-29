@@ -95,11 +95,14 @@ class RecordRulesTest(unittest.TestCase):
                   "fields": ["manufacturer", "model", "equipmentType"]}
         self.assertEqual(errors_of(record(sources=[source])), [])
 
-    def test_a_source_url_that_is_given_must_be_https(self):
-        source = {"url": "http://maker.example.org/thing", "publisher": "manufacturer",
+    def test_a_source_url_that_is_given_is_still_checked(self):
+        # The schema's https pattern accepts this; only the semantic check
+        # catches the credentials, so this reaches the code that skips a
+        # missing url.
+        source = {"url": "https://u:p@maker.example.org/thing", "publisher": "manufacturer",
                   "checked": "2026-11-29", "fields": ["manufacturer", "model", "equipmentType"]}
         errors = errors_of(record(sources=[source]))
-        self.assertTrue(any("source url" in e or "url" in e for e in errors), errors)
+        self.assertTrue(any("source url carries credentials" in e for e in errors), errors)
 
     def test_field_given_by_no_source(self):
         errors = errors_of(record(links={"manual": "https://maker.example.org/m.pdf"}))
