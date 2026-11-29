@@ -87,6 +87,90 @@ class AssembleTest(unittest.TestCase):
         self.assertNotIn("lift_capacity_kg", self.records()["maker-reef-2"]["attributes"])
         self.assertIn("Reef 2: dropped attributes.lift_capacity_kg", report[0].notes)
 
+    def test_a_quote_without_a_url_is_kept_as_a_source_without_one(self):
+        raw = captured(links={})
+        raw["quotes"] = {
+            "attributes.bcd_style": {"text": "a jacket BCD", "page": 12},
+            "attributes.lift_capacity_kg": {"url": PAGE, "text": "Lift 30 lb"},
+        }
+        report = assemble(self.data, [self.capture(raw)])
+        item = self.records()["maker-reef-2"]
+        self.assertEqual(item["attributes"], {"bcd_style": "jacket", "lift_capacity_kg": 13.6})
+        self.assertEqual(item["sources"], [
+            {"publisher": "manufacturer", "checked": "2026-11-29",
+             "fields": ["attributes.bcd_style"]},
+            {"url": PAGE, "publisher": "manufacturer", "checked": "2026-11-29",
+             "fields": ["manufacturer", "model", "equipmentType", "attributes.lift_capacity_kg"]},
+        ])
+        self.assertEqual(report[0].notes, [])
+
+    def test_a_record_cited_only_without_urls_is_kept(self):
+        raw = captured(links={})
+        raw["quotes"] = {
+            "attributes.bcd_style": {"text": "a jacket BCD"},
+            "attributes.lift_capacity_kg": {"text": "Lift 30 lb"},
+        }
+        assemble(self.data, [self.capture(raw)])
+        self.assertEqual(self.records()["maker-reef-2"]["sources"], [{
+            "publisher": "manufacturer", "checked": "2026-11-29",
+            "fields": ["manufacturer", "model", "equipmentType",
+                       "attributes.bcd_style", "attributes.lift_capacity_kg"],
+        }])
+
+    def test_a_quote_with_a_bad_url_is_still_dropped(self):
+        raw = captured()
+        raw["quotes"]["attributes.lift_capacity_kg"] = {"url": "http://maker.example.org", "text": "Lift 30 lb"}
+        report = assemble(self.data, [self.capture(raw)])
+        self.assertNotIn("lift_capacity_kg", self.records()["maker-reef-2"]["attributes"])
+        self.assertIn("Reef 2: dropped attributes.lift_capacity_kg", report[0].notes)
+
+    def test_a_quote_without_text_is_dropped(self):
+        raw = captured()
+        raw["quotes"]["attributes.lift_capacity_kg"] = {"url": PAGE}
+        report = assemble(self.data, [self.capture(raw)])
+        self.assertNotIn("lift_capacity_kg", self.records()["maker-reef-2"]["attributes"])
+        self.assertIn("Reef 2: dropped attributes.lift_capacity_kg", report[0].notes)
+
+    def test_a_link_quote_needs_no_url(self):
+        # The link is itself the page; its quote only needs text.
+        raw = captured()
+        raw["quotes"]["links.product"] = {"text": "Reef 2"}
+        assemble(self.data, [self.capture(raw)])
+        self.assertEqual(self.records()["maker-reef-2"]["links"], {"product": PAGE})
+
+    def test_a_link_quote_without_text_drops_the_link(self):
+        raw = captured()
+        raw["quotes"]["links.product"] = {"url": PAGE, "text": " "}
+        report = assemble(self.data, [self.capture(raw)])
+        self.assertNotIn("links", self.records()["maker-reef-2"])
+        self.assertIn("Reef 2: dropped links.product", report[0].notes)
+
+    def test_a_null_url_counts_as_no_url(self):
+        raw = captured(links={})
+        raw["quotes"] = {
+            "attributes.bcd_style": {"url": None, "text": "a jacket BCD"},
+            "attributes.lift_capacity_kg": {"url": None, "text": "Lift 30 lb"},
+        }
+        report = assemble(self.data, [self.capture(raw)])
+        item = self.records()["maker-reef-2"]
+        self.assertEqual(item["attributes"], {"bcd_style": "jacket", "lift_capacity_kg": 13.6})
+        self.assertNotIn("url", item["sources"][0])
+        self.assertEqual(report[0].notes, [])
+
+    def test_the_identity_is_credited_to_a_page_before_a_document_without_one(self):
+        raw = captured(links={})
+        raw["quotes"] = {
+            "attributes.bcd_style": {"text": "a jacket BCD"},
+            "attributes.lift_capacity_kg": {"url": PAGE, "text": "Lift 30 lb"},
+        }
+        assemble(self.data, [self.capture(raw)])
+        self.assertEqual(self.records()["maker-reef-2"]["sources"], [
+            {"publisher": "manufacturer", "checked": "2026-11-29",
+             "fields": ["attributes.bcd_style"]},
+            {"url": PAGE, "publisher": "manufacturer", "checked": "2026-11-29",
+             "fields": ["manufacturer", "model", "equipmentType", "attributes.lift_capacity_kg"]},
+        ])
+
     def test_a_key_the_type_does_not_have_is_dropped(self):
         raw = captured(attributes={"bcd_style": "jacket", "lumens": 900})
         raw["quotes"]["attributes.lumens"] = {"url": PAGE, "text": "900 lumens"}

@@ -5,12 +5,14 @@
     python3.14 -m ecat.validate --firmware fw.json # a local firmware catalogue
 
 The rules guard the app's promises: an item links to one model, a value
-offered to a diver traces to a page, and a manufacturer's word wins.
+offered to a diver traces to a page or document, and a manufacturer's word
+wins.
 
 - every `id` is unique;
 - no two records could match one item: they may not share a maker name, a
   model name and the equipment type after the app's normalising;
-- every URL is a well-formed https URL;
+- every URL is a well-formed https URL (a source may give none: a printed
+  catalogue or an old manual has no page on the web);
 - every field a record gives is named by at least one source, and a field
   two sources give is given by the manufacturer;
 - every attribute is a curated key of the record's type
@@ -120,7 +122,7 @@ def semantic_errors(document: dict, firmware_ids: set[str] | None = None,
 
         by_field: dict[str, list[str]] = {}
         for source in item.get("sources", []):
-            problem = url_problem(source.get("url"))
+            problem = url_problem(source["url"]) if "url" in source else None
             if problem:
                 errors.append(f"{where}: source url {problem}")
             for field in source.get("fields", []):
