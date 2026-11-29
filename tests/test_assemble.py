@@ -128,6 +128,53 @@ class AssembleTest(unittest.TestCase):
         assemble(self.data, [self.capture(captured())])
         self.assertEqual((self.data / "aqua-lung.json").read_text(), before)
 
+    def test_existing_records_in_a_file_gaining_records_stay_the_same(self):
+        assemble(self.data, [self.capture(captured(manufacturer="Aqua Lung", model="Pro HD"))])
+        self.assertEqual(self.records()["aqua-lung-i300c"], existing())
+
+    def test_a_key_outside_the_known_order_survives_a_rewrite(self):
+        (self.data / "aqua-lung.json").write_text(
+            catalogue.dump({"records": [existing(futureField=1)]}), encoding="utf-8"
+        )
+        assemble(self.data, [self.capture(captured(manufacturer="Aqua Lung", model="Pro HD"))])
+        self.assertEqual(self.records()["aqua-lung-i300c"]["futureField"], 1)
+
+    def test_a_non_finite_number_is_dropped(self):
+        path = self.root / "capture-nan.json"
+        path.write_text(json.dumps({"records": [captured(attributes={
+            "bcd_style": "jacket", "lift_capacity_kg": float("nan")})]}))
+        assemble(self.data, [path])
+        self.assertNotIn("lift_capacity_kg", self.records()["maker-reef-2"]["attributes"])
+
+    def test_a_record_missing_its_name_is_reported_not_fatal(self):
+        broken = captured()
+        del broken["model"]
+        report = assemble(self.data, [self.capture(broken, captured(model="Reef 3"))])
+        self.assertIn("maker-reef-3", self.records())
+        self.assertEqual(report[0].dropped, 1)
+
+    def test_a_model_known_by_alias_or_spelling_is_skipped(self):
+        (self.data / "aqua-lung.json").write_text(catalogue.dump({"records": [
+            existing(),
+            existing(id="aqua-lung-pro-hd-2", model="Pro HD", aliases=["ProHD Classic"],
+                     equipmentType="bcd"),
+        ]}), encoding="utf-8")
+        for name in ("PRO-HD", "ProHD Classic"):
+            report = assemble(self.data, [self.capture(captured(manufacturer="Aqua Lung", model=name))])
+            self.assertIn("already in the catalogue", " ".join(report[0].notes), name)
+        self.assertEqual(len(self.records()), 2)
+
+    def test_an_alias_equal_to_the_model_is_left_out(self):
+        assemble(self.data, [self.capture(captured(aliases=["REEF 2", "Reef II"]))])
+        self.assertEqual(self.records()["maker-reef-2"]["aliases"], ["Reef II"])
+
+    def test_a_dropped_record_does_not_set_the_makers_spelling(self):
+        assemble(self.data, [self.capture(
+            captured(manufacturer="maker", equipmentType="nonsense"),
+            captured(manufacturer="Maker"),
+        )])
+        self.assertEqual(self.records()["maker-reef-2"]["manufacturer"], "Maker")
+
 
 if __name__ == "__main__":
     unittest.main()

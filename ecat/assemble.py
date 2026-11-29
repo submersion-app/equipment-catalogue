@@ -7,8 +7,8 @@ A capture file is what a pass over one maker's pages produces
 states, and a quote naming the page each one came from. Each record becomes
 a catalogue record in data/<maker>.json:
 
-- an id from the maker and model, with a -<type> suffix when the same model
-  is already filed as another type;
+- an id from the maker and model, with a -<type> suffix when that plain id
+  is already taken;
 - only the attributes the type allows (schema/attribute-keys.json) whose
   value fits the key's kind, and only https links;
 - one manufacturer source per page its quotes name, listing the fields that
@@ -16,12 +16,15 @@ a catalogue record in data/<maker>.json:
 
 A value or link without a quote is dropped: nothing uncited ships. A maker
 the catalogue already has under another spelling ("Aqualung" for "Aqua
-Lung") files under the existing one. A model already in the catalogue is
-skipped, and existing records are never changed. Prints what each file
+Lung") files under the existing one. A model already in the catalogue (by
+name or alias, same maker and type) is skipped, and existing records are
+never changed. A record missing its maker, model or type is reported and
+left out. Prints what each file
 kept and dropped; run ecat.validate afterwards.
 """
 
 import json
+import math
 import sys
 from dataclasses import dataclass, field
 from datetime import date
@@ -46,18 +49,23 @@ class FileReport:
     notes: list[str] = field(default_factory=list)
 
 
+def _finite(value) -> bool:
+    # json.loads reads NaN and Infinity, which the app's JSON reader rejects.
+    return isinstance(value, (int, float)) and math.isfinite(value)
+
+
 def _fits(spec: dict, value) -> bool:
     kind = spec["kind"]
     if isinstance(value, bool):
         return kind == "flag"
     if kind == "number":
-        return isinstance(value, (int, float))
+        return _finite(value)
     if kind == "flag":
         return False
     if kind == "choice":
         return isinstance(value, str) and value in spec.get("choices", [])
     if kind == "focalLength":
-        return isinstance(value, (int, float, str))
+        return _finite(value) or (isinstance(value, str) and value.strip() != "")
     return isinstance(value, str) and value.strip() != ""
 
 
@@ -98,7 +106,10 @@ def _build(raw: dict, keys: dict, checked: str, report: FileReport) -> dict | No
     first = links.get("product") or next(iter(by_url))
     by_url[first] = ["manufacturer", "model", "equipmentType"] + by_url.get(first, [])
     item = {"model": model}
-    aliases = sorted({a.strip() for a in raw.get("aliases") or [] if a.strip() and a.strip() != model})
+    aliases = sorted({
+        a.strip() for a in raw.get("aliases") or []
+        if isinstance(a, str) and a.strip() and name_key(a) != name_key(model)
+    })
     if aliases:
         item["aliases"] = aliases
     item["equipmentType"] = etype
@@ -121,8 +132,17 @@ def assemble(data_dir: Path, capture_paths: list[Path]) -> list[FileReport]:
         by_file.setdefault(path, []).append(item)
     records = {item["id"]: item for items in by_file.values() for item in items}
     makers: dict[str, str] = {}
+    # The names each maker's records of a type already answer to.
+    known: dict[tuple[str, str], dict[str, str]] = {}
+
+    def remember(item: dict) -> None:
+        names = known.setdefault((name_key(item["manufacturer"]), item["equipmentType"]), {})
+        for name in [item["model"], *(item.get("aliases") or [])]:
+            names.setdefault(name_key(name), item["id"])
+
     for item in records.values():
         makers.setdefault(name_key(item["manufacturer"]), item["manufacturer"])
+        remember(item)
     changed: set[Path] = set()
     reports = []
     for capture in capture_paths:
@@ -131,7 +151,14 @@ def assemble(data_dir: Path, capture_paths: list[Path]) -> list[FileReport]:
         report = FileReport(Path(capture).name)
         reports.append(report)
         for raw in doc.get("records", []):
-            maker = makers.setdefault(name_key(raw["manufacturer"].strip()), raw["manufacturer"].strip())
+            missing = [f for f in ("manufacturer", "model", "equipmentType")
+                       if not isinstance(raw.get(f), str) or not raw[f].strip()]
+            if missing:
+                report.dropped += 1
+                report.notes.append(f"{raw.get('model', '(no model)')}: missing {', '.join(missing)}")
+                continue
+            spelled = raw["manufacturer"].strip()
+            maker = makers.get(name_key(spelled), spelled)
             if raw.get("equipmentType") not in keys:
                 report.dropped += 1
                 report.notes.append(f"{raw.get('model')}: unknown type {raw.get('equipmentType')}")
@@ -142,17 +169,13 @@ def assemble(data_dir: Path, capture_paths: list[Path]) -> list[FileReport]:
                 report.notes.append(f"{raw['model']}: nothing cited, not kept")
                 continue
             etype = built["equipmentType"]
-            base = f"{slug(maker)}-{slug(built['model'])}"
-
-            def same_model(rid: str) -> bool:
-                other = records.get(rid)
-                return (other is not None and other["equipmentType"] == etype
-                        and other["model"].casefold() == built["model"].casefold())
-
-            known = next((r for r in (base, f"{base}-{slug(etype)}") if same_model(r)), None)
-            if known:
-                report.notes.append(f"{built['model']}: already in the catalogue as {known}, skipped")
+            names = known.get((name_key(maker), etype), {})
+            already = next((names[n] for n in (name_key(built["model"]),
+                            *(name_key(a) for a in built.get("aliases", []))) if n in names), None)
+            if already:
+                report.notes.append(f"{built['model']}: already in the catalogue as {already}, skipped")
                 continue
+            base = f"{slug(maker)}-{slug(built['model'])}"
             rid = base if base not in records else f"{base}-{slug(etype)}"
             if rid in records:
                 n = 2
@@ -160,13 +183,21 @@ def assemble(data_dir: Path, capture_paths: list[Path]) -> list[FileReport]:
                     n += 1
                 rid = f"{rid}-{n}"
             item = {"id": rid, "manufacturer": maker, **built}
+            makers.setdefault(name_key(maker), maker)
+            remember(item)
             records[rid] = item
             target = data_dir / f"{slug(maker)}.json"
             by_file.setdefault(target, []).append(item)
             changed.add(target)
             report.kept += 1
     for path in changed:
-        out = sorted(({k: i[k] for k in ORDER if k in i} for i in by_file[path]), key=catalogue.sort_key)
+        # Known keys in format order, then any others as they were, so a
+        # rewrite never drops a key an existing record carries.
+        out = sorted(
+            ({**{k: i[k] for k in ORDER if k in i}, **{k: v for k, v in i.items() if k not in ORDER}}
+             for i in by_file[path]),
+            key=catalogue.sort_key,
+        )
         path.write_text(catalogue.dump({"records": out}), encoding="utf-8")
     return reports
 
