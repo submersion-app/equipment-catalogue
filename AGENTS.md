@@ -21,7 +21,11 @@ sentences.
 - Every fact is read on a page for this change, and that page is a source
   naming the fields it gives. Never guess a value.
 - The maker's own page comes first. A field two sources give is given by
-  the manufacturer. A page whose terms forbid reuse is never used.
+  the manufacturer. A maker whose terms restrict scraping or linking is
+  included only on the maintainer's decision for that maker; never decide it
+  yourself, and never get around a CAPTCHA, challenge page or login wall.
+- New gear is captured as `docs/capturing-records.md` describes and added
+  with `python3.14 -m ecat.assemble`.
 - Values are restated facts, never copied prose.
 - Attribute keys and choices come from `schema/attribute-keys.json`, which is
   copied from the app; a new key is an app change first.
