@@ -102,7 +102,8 @@ notes what you left out and why, which helps whoever reviews the PR.
   +0.2 kg is buoyancy -0.2.
 - **Not models:** packages, kits and sets of parts also sold on their own,
   spare parts and replacement bladders, accessories, kids' snorkel sets,
-  swimwear and casual clothing.
+  swimwear and casual clothing. Weight pockets, gear pockets and tank bands
+  are the exception: the app tracks them as gear, so they are captured.
 - **Age:** any model the maker has sold, current or discontinued, however
   old, as long as a page or document of the maker's states it.
 - **Two types, two records:** if the maker sells the same product in two
@@ -142,6 +143,9 @@ notes what you left out and why, which helps whoever reviews the PR.
 | `gloves` | thickness_mm (text), glove_type (five_finger/three_finger/mitt/dry/dry_liner/utility), buoyancy_kg, dry_weight_kg |
 | `boots` | thickness_mm (text), sole_type (hard/soft), buoyancy_kg, dry_weight_kg |
 | `socks` | thickness_mm (text), sock_type (neoprene/drysuit), fill_material (as undersuit), buoyancy_kg, dry_weight_kg |
+| `weightPocket` | weight_style (belt/integrated/trim), pocket_capacity_kg (what the product holds as sold, a pair counted together), buoyancy_kg, dry_weight_kg |
+| `gearPocket` | pocket_mount (harness/waist_belt/thigh), buoyancy_kg, dry_weight_kg |
+| `tankBand` | band_style (cam_strap/stainless_band), buoyancy_kg, dry_weight_kg |
 | `rashGuard` | sleeve_length (short/long/sleeveless), upf_rating, buoyancy_kg, dry_weight_kg |
 | `vest` | thickness_mm (text), hooded (true/false), vest_layer (over_suit/under_suit), vest_closure (front_zip/side_zip/pullover), buoyancy_kg, dry_weight_kg |
 | `fins` | heel_type (open_heel/full_foot), blade_style (paddle/split/vented), buoyancy_kg, dry_weight_kg (say per fin or per pair in the quote) |

@@ -27,6 +27,112 @@
       ]
     },
     {
+      "id": "xdeep-central-weight-pocket",
+      "manufacturer": "XDEEP",
+      "model": "Central weight pocket",
+      "equipmentType": "weightPocket",
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-weight-pocket-pr-17.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-weight-pocket-pr-17.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-closed-alarm-smb-140-cm",
+      "manufacturer": "XDEEP",
+      "model": "Closed alarm SMB 140 cm",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.4
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/emergency-scuba-dsmb-yellow-buoy-closed-pr-108.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/emergency-scuba-dsmb-yellow-buoy-closed-pr-108.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-closed-smb-140-cm",
+      "manufacturer": "XDEEP",
+      "model": "Closed SMB 140 cm",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 1.4
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/orange-closed-decompression-marker-dsmb-pr-38.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/orange-closed-decompression-marker-dsmb-pr-38.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-closed-smb-90-cm",
+      "manufacturer": "XDEEP",
+      "model": "Closed SMB 90 cm",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "closed",
+        "length_m": 0.9
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/diving-buoy-closed-dsmb-short-pr-39.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/diving-buoy-closed-dsmb-short-pr-39.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "xdeep-comfort-harness",
       "manufacturer": "XDEEP",
       "model": "Comfort harness",
@@ -43,6 +149,112 @@
             "manufacturer",
             "model",
             "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-compact-cargo-pouch",
+      "manufacturer": "XDEEP",
+      "model": "Compact Cargo Pouch",
+      "aliases": [
+        "Sidemount cargo pouch"
+      ],
+      "equipmentType": "gearPocket",
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-cargo-pocket-pouch-stealth-pr-111.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-cargo-pocket-pouch-stealth-pr-111.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-ex1",
+      "manufacturer": "XDEEP",
+      "model": "EX1",
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/fins-jet-type-technical-pr-123.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/fins-jet-type-specification-ps-123.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "attributes.heel_type"
+          ]
+        },
+        {
+          "url": "https://www.xdeep.eu/fins-jet-type-technical-pr-123.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-expandable-pouch",
+      "manufacturer": "XDEEP",
+      "model": "Expandable Pouch",
+      "equipmentType": "gearPocket",
+      "links": {
+        "product": "https://www.xdeep.eu/stealth-sidemount-pouch-cargo-pocket-pr-110.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/stealth-sidemount-pouch-cargo-pocket-pr-110.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-frameless",
+      "manufacturer": "XDEEP",
+      "model": "Frameless",
+      "equipmentType": "mask",
+      "attributes": {
+        "lens_config": "frameless"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/xdeep-frameless-scuba-diving-mask-pr-1135.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/xdeep-frameless-scuba-diving-mask-pr-1135.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lens_config",
             "links.product"
           ]
         }
@@ -413,6 +625,140 @@
       ]
     },
     {
+      "id": "xdeep-large-weight-pockets",
+      "manufacturer": "XDEEP",
+      "model": "Large weight pockets",
+      "equipmentType": "weightPocket",
+      "attributes": {
+        "pocket_capacity_kg": 12
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/backplate-weight-pockets-diving-pr-20.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/backplate-weight-pockets-diving-pr-20.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-medium-weight-pockets",
+      "manufacturer": "XDEEP",
+      "model": "Medium weight pockets",
+      "equipmentType": "weightPocket",
+      "attributes": {
+        "pocket_capacity_kg": 6
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/diving-weight-pockets-wing-pr-21.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/diving-weight-pockets-wing-pr-21.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.pocket_capacity_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-open-end-alarm-smb-130-cm",
+      "manufacturer": "XDEEP",
+      "model": "Open end alarm SMB 130 cm",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "open",
+        "length_m": 1.3
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/yellow-emergency-diving-dsmb-buoy-opened-pr-109.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/yellow-emergency-diving-dsmb-buoy-opened-pr-109.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-open-ended-smb-130-cm",
+      "manufacturer": "XDEEP",
+      "model": "Open ended SMB 130 cm",
+      "equipmentType": "smb",
+      "attributes": {
+        "smb_type": "open",
+        "length_m": 1.3
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/open-ended-dsmb-decompression-marker-pr-40.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/open-ended-dsmb-decompression-marker-pr-40.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.smb_type",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-polyacetal-cam-band",
+      "manufacturer": "XDEEP",
+      "model": "Polyacetal cam band",
+      "equipmentType": "tankBand",
+      "attributes": {
+        "band_style": "cam_strap"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/cam-band-diving-bcd-plastic-pr-31.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/cam-band-diving-bcd-plastic-pr-31.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.band_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "xdeep-project",
       "manufacturer": "XDEEP",
       "model": "PROJECT",
@@ -469,6 +815,32 @@
       ]
     },
     {
+      "id": "xdeep-sidemount-trim-pockets",
+      "manufacturer": "XDEEP",
+      "model": "Sidemount trim pockets",
+      "equipmentType": "weightPocket",
+      "attributes": {
+        "weight_style": "trim"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/sidemount-weight-trim-pockets-pr-18.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/sidemount-weight-trim-pockets-pr-18.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.weight_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "xdeep-simple-dir-harness",
       "manufacturer": "XDEEP",
       "model": "Simple DIR harness",
@@ -485,6 +857,57 @@
             "manufacturer",
             "model",
             "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-spare-mask-pocket",
+      "manufacturer": "XDEEP",
+      "model": "Spare mask pocket",
+      "equipmentType": "gearPocket",
+      "links": {
+        "product": "https://www.xdeep.eu/cargo-pocket-mask-dsmb-bellows-pr-132.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/cargo-pocket-mask-dsmb-bellows-pr-132.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-stainless-steel-cam-band",
+      "manufacturer": "XDEEP",
+      "model": "Stainless steel cam band",
+      "aliases": [
+        "S.S. Cam Band"
+      ],
+      "equipmentType": "tankBand",
+      "attributes": {
+        "band_style": "cam_strap"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/cam-band-scuba-bcd-steel-pr-30.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/cam-band-scuba-bcd-steel-pr-30.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.band_style",
             "links.product"
           ]
         }
@@ -841,6 +1264,32 @@
             "model",
             "equipmentType",
             "attributes.plate_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xdeep-trim-pockets",
+      "manufacturer": "XDEEP",
+      "model": "Trim pockets",
+      "equipmentType": "weightPocket",
+      "attributes": {
+        "weight_style": "trim"
+      },
+      "links": {
+        "product": "https://www.xdeep.eu/scuba-bcd-trim-pockets-pr-49.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.xdeep.eu/scuba-bcd-trim-pockets-pr-49.html",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.weight_style",
             "links.product"
           ]
         }
