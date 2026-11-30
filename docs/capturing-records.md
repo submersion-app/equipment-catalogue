@@ -88,8 +88,11 @@ notes what you left out and why, which helps whoever reviews the PR.
   bar" is not a 300 bar dial unless the page says the scale.
 - **Units:** store metres, bar, kilograms, hours, millilitres. Convert feet,
   psi, pounds and ounces exactly (1 ft = 0.3048 m, 1 psi = 0.0689475729 bar,
-  1 lb = 0.45359237 kg, 1 oz = 0.028349523125 kg) and keep the original in
-  the quote.
+  1 lb = 0.45359237 kg, 1 oz = 0.028349523125 kg; minutes to hours) and keep
+  the original in the quote. Keep four decimals, so the app shows the maker's
+  figure again in either unit: 0.85 lb is 0.3856 kg, not 0.39, and 55 minutes
+  is 0.9167 h, not 0.92 (which shows as 55.2 min). A metric figure is stored
+  as the maker gives it: 288 g is 0.288 kg.
 - **Thickness:** text in mm, thickest panel first, no unit: `"5"`, `"7/5"`,
   `"5/4/3"`.
 - **Focal length:** text in mm: `"60"` or a range, wide end first, `"15-45"`.
