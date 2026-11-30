@@ -293,6 +293,28 @@
       ]
     },
     {
+      "id": "apeks-black-ice",
+      "manufacturer": "Apeks",
+      "model": "Black Ice",
+      "equipmentType": "bcd",
+      "links": {
+        "manual": "https://cdn-mdb.head.com/dam/asset_binary/data/5/4/54906956-e11c-4968-a8b8-f1bdeb375bdd.pdf"
+      },
+      "sources": [
+        {
+          "url": "https://cdn-mdb.head.com/dam/asset_binary/data/5/4/54906956-e11c-4968-a8b8-f1bdeb375bdd.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-bungee-mount-compass",
       "manufacturer": "Apeks",
       "model": "Bungee Mount Compass",
@@ -1030,6 +1052,32 @@
       ]
     },
     {
+      "id": "apeks-hx-5-7mm",
+      "manufacturer": "Apeks",
+      "model": "HX 5/7mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "7/5"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/hx-dive-hood-5-7mm-722205"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/hx-dive-hood-5-7mm-722205",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-lifeline-ascend-60m",
       "manufacturer": "Apeks",
       "model": "Lifeline Ascend 60M",
@@ -1216,6 +1264,110 @@
             "equipmentType",
             "attributes.reel_type",
             "attributes.line_length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-luna",
+      "manufacturer": "Apeks",
+      "model": "Luna",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2000
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/luna-dive-torch-725021"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/luna-dive-torch-725021",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-luna-adv",
+      "manufacturer": "Apeks",
+      "model": "Luna ADV",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3600
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/luna-adv-dive-torch-725022"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/luna-adv-dive-torch-725022",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-luna-mini",
+      "manufacturer": "Apeks",
+      "model": "Luna Mini",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 1000
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/luna-mini-dive-torch-725020"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/luna-mini-dive-torch-725020",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-luna-x",
+      "manufacturer": "Apeks",
+      "model": "Luna X",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3300
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/luna-x-dive-torch-725047"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/luna-x-dive-torch-725047",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
             "links.product"
           ]
         }
@@ -1795,6 +1947,286 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-5-3mm",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ 5/3mm",
+      "equipmentType": "vest",
+      "attributes": {
+        "thickness_mm": "5/3",
+        "hooded": true
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-mens-5-3mm-hooded-vest-722002"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-mens-5-3mm-hooded-vest-722002",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.hooded",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-5mm-gloves",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ 5mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-dive-gloves-5mm-722202"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-dive-gloves-5mm-722202",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-5mm-hood",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ 5mm",
+      "equipmentType": "hood",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-hood-5mm-722203"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-hood-5mm-722203",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-5mm",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ 5mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "5"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-mens-wetsuit-5mm-722004"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-mens-wetsuit-5mm-722004",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-6-5mm",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ 6.5mm",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-dive-boots-6-5mm-722201"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-dive-boots-6-5mm-722201",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-adv-8-7mm",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ ADV 8/7mm",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/7"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-adv-mens-wetsuit-8-7mm-722007"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-adv-mens-wetsuit-8-7mm-722007",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-carbon-long-sleeve",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ Carbon Long Sleeve",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "long"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-carbon-mens-long-sleeve-722009"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-carbon-mens-long-sleeve-722009",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-carbon-short-sleeve",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ Carbon Short Sleeve",
+      "equipmentType": "rashGuard",
+      "attributes": {
+        "sleeve_length": "short"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-carbon-mens-short-sleeve-722013"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-carbon-mens-short-sleeve-722013",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sleeve_length",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-dry",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ Dry",
+      "equipmentType": "boots",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-dry-dive-boots-722200"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-dry-dive-boots-722200",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-thermiq-one",
+      "manufacturer": "Apeks",
+      "model": "ThermiQ One",
+      "equipmentType": "undersuit",
+      "attributes": {
+        "fill_material": "fleece"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/thermiq-one-undersuit-base-layer-722001"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/thermiq-one-undersuit-base-layer-722001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.fill_material",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-transmitter",
+      "manufacturer": "Apeks",
+      "model": "Transmitter",
+      "equipmentType": "transmitter",
+      "links": {
+        "product": "https://www.apeksdiving.com/en-us/product/transmitter-dive-computer-accessory-724001"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en-us/product/transmitter-dive-computer-accessory-724001",
+          "publisher": "manufacturer",
+          "checked": "2026-11-30",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]
