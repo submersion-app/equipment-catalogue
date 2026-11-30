@@ -8,7 +8,7 @@
       "attributes": {
         "instrument_type": "console",
         "gauge_max_pressure_bar": 345,
-        "dry_weight_kg": 0.59
+        "dry_weight_kg": 0.5897
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/2-gauge-console"
@@ -37,7 +37,7 @@
       "equipmentType": "instrument",
       "attributes": {
         "instrument_type": "console",
-        "dry_weight_kg": 0.39
+        "dry_weight_kg": 0.3856
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/2-gauge-console-metal-compact-pg-compact-dg"
@@ -66,7 +66,7 @@
       "attributes": {
         "instrument_type": "console",
         "gauge_max_pressure_bar": 400,
-        "dry_weight_kg": 0.39
+        "dry_weight_kg": 0.3856
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/2-gauge-dive-console-compass-metal-compact-pg-dual-bar-psi"
@@ -95,7 +95,7 @@
       "equipmentType": "instrument",
       "attributes": {
         "instrument_type": "console",
-        "dry_weight_kg": 0.41
+        "dry_weight_kg": 0.4082
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/2-gauge-line-compact-plastic-pg-std-dg"
@@ -123,7 +123,7 @@
       "equipmentType": "instrument",
       "attributes": {
         "instrument_type": "console",
-        "dry_weight_kg": 0.5
+        "dry_weight_kg": 0.499
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/3-gauge-line-metal-compact-pg-std-dg-compass-fs-2"
@@ -151,7 +151,7 @@
       "equipmentType": "instrument",
       "attributes": {
         "instrument_type": "console",
-        "dry_weight_kg": 0.5
+        "dry_weight_kg": 0.499
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/3-gauge-line-plastic-compact-pg-std-dg-fs-15"
@@ -518,7 +518,7 @@
       ],
       "equipmentType": "mask",
       "attributes": {
-        "dry_weight_kg": 0.25
+        "dry_weight_kg": 0.2495
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/masks/crystal-vu-plus-dive-mask-w-purge"
@@ -689,7 +689,7 @@
       "attributes": {
         "instrument_type": "depth_gauge",
         "mount": "wrist",
-        "dry_weight_kg": 0.11
+        "dry_weight_kg": 0.1134
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/depth-gauge-wrist-mount"
@@ -743,7 +743,7 @@
       "attributes": {
         "snorkel_type": "semi_dry",
         "purge_valve": true,
-        "dry_weight_kg": 0.16
+        "dry_weight_kg": 0.1588
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/masks/escape-semi-dry-snorkel"
@@ -1084,7 +1084,7 @@
       "equipmentType": "mask",
       "attributes": {
         "lens_config": "single",
-        "dry_weight_kg": 0.25
+        "dry_weight_kg": 0.2495
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/masks/flux-dive-mask"
@@ -1661,7 +1661,7 @@
       "equipmentType": "bcd",
       "attributes": {
         "bcd_style": "back_inflate",
-        "lift_capacity_kg": 13.24,
+        "lift_capacity_kg": 13.2449,
         "buoyancy_kg": 0
       },
       "links": {
@@ -1798,7 +1798,7 @@
       "equipmentType": "reel",
       "attributes": {
         "line_length_m": 30.48,
-        "dry_weight_kg": 0.18
+        "dry_weight_kg": 0.1814
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/accessories/mini-reel-100ft"
@@ -2679,8 +2679,8 @@
       "equipmentType": "light",
       "attributes": {
         "beam_type": "adjustable",
-        "burn_time_h": 0.92,
-        "depth_rating_m": 99.97
+        "burn_time_h": 0.9167,
+        "depth_rating_m": 99.9744
       },
       "sources": [
         {
@@ -2741,7 +2741,7 @@
         "lumens": 850,
         "burn_time_h": 7,
         "depth_rating_m": 150,
-        "dry_weight_kg": 0.29
+        "dry_weight_kg": 0.292
       },
       "links": {
         "manual": "https://scubapro.johnsonoutdoors.com/sites/default/files/2022-10/scp_productmanual_Nova850_1315179_18r.pdf"
@@ -2772,7 +2772,7 @@
       "attributes": {
         "lumens": 850,
         "burn_time_h": 7,
-        "dry_weight_kg": 0.29
+        "dry_weight_kg": 0.288
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/accessories/lights/nova-850-tec",
@@ -3001,7 +3001,7 @@
       "equipmentType": "instrument",
       "attributes": {
         "instrument_type": "spg",
-        "dry_weight_kg": 0.41
+        "dry_weight_kg": 0.4082
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/computers/gauges/pressure-gauge"
@@ -3052,7 +3052,7 @@
       "equipmentType": "reel",
       "attributes": {
         "line_length_m": 75,
-        "dry_weight_kg": 0.45
+        "dry_weight_kg": 0.4459
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/accessories/reel-75m"
@@ -3543,7 +3543,7 @@
       "equipmentType": "mask",
       "attributes": {
         "lens_config": "twin",
-        "dry_weight_kg": 0.23
+        "dry_weight_kg": 0.2268
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/masks/spectra-dive-mask"
@@ -3575,7 +3575,7 @@
       "attributes": {
         "snorkel_type": "semi_dry",
         "purge_valve": true,
-        "dry_weight_kg": 0.16
+        "dry_weight_kg": 0.1633
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/snorkels/spectra-snorkel"
@@ -3608,7 +3608,7 @@
       "attributes": {
         "snorkel_type": "dry",
         "purge_valve": true,
-        "dry_weight_kg": 0.18
+        "dry_weight_kg": 0.1814
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/snorkels/spectra-dry-snorkel"
@@ -3679,7 +3679,7 @@
       "equipmentType": "smb",
       "attributes": {
         "length_m": 0.85,
-        "dry_weight_kg": 0.33
+        "dry_weight_kg": 0.332
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/accessories/surface-buoy"
@@ -3707,7 +3707,7 @@
       "equipmentType": "smb",
       "attributes": {
         "smb_type": "closed",
-        "dry_weight_kg": 0.17
+        "dry_weight_kg": 0.175
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/accessories/dive-wear-accessories/surface-marker-buoy-210d-nylon-orange-35ft"
@@ -3734,7 +3734,7 @@
       "model": "Surface Marker Buoy 210D Nylon 4.5ft",
       "equipmentType": "smb",
       "attributes": {
-        "dry_weight_kg": 0.23
+        "dry_weight_kg": 0.228
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/accessories/dive-wear-accessories/surface-marker-buoy-210d-nylon-orange-45-ft"
@@ -3761,7 +3761,7 @@
       "equipmentType": "smb",
       "attributes": {
         "length_m": 1.8,
-        "dry_weight_kg": 0.29
+        "dry_weight_kg": 0.286
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/accessories/surface-marker-buoy-nylon-orange-18m"
@@ -3820,7 +3820,7 @@
       "equipmentType": "mask",
       "attributes": {
         "lens_config": "single",
-        "dry_weight_kg": 0.2
+        "dry_weight_kg": 0.2041
       },
       "links": {
         "product": "https://scubapro.johnsonoutdoors.com/us/shop/masks/synergy-2-trufit-dive-mask-w-comfort-strap"
