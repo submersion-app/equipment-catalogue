@@ -1,0 +1,66 @@
+name: Catalogue correction
+description: Correct a value of a model already in the catalogue, such as a wrong figure, a missing spec or a broken link.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the correction. Submersion's catalogue browser fills this in from a model's "Suggest a correction" button. This page is public, so please leave out personal details.
+
+        The catalogue takes the maker's own pages and documents as sources, never a shop, a review or a marketplace.
+  - type: input
+    id: record_id
+    attributes:
+      label: Record id
+      description: The record's permanent id in data/.
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Model
+      description: Maker, model and equipment type.
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: The field to correct, with its key, such as "Lumens (lumens)" or "Manual (links.manual)".
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current value
+      description: The value as the app showed it, in the reporter's units.
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested value
+      description: The value it should have, with its unit. A curator converts it to storage units (metres, bar, kilograms).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Where the maker publishes the value. Optional, but a value without the maker's page or document cannot be added.
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+  - type: input
+    id: catalogue_date
+    attributes:
+      label: Catalogue date
+      description: The date of the catalogue copy the reporter saw.
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+  - type: input
+    id: locale
+    attributes:
+      label: App language

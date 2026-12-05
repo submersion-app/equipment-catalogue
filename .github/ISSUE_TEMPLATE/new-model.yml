@@ -1,0 +1,52 @@
+name: New model
+description: Suggest a model the catalogue does not have yet.
+title: "New model: "
+labels: ["new-model"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Submersion fills this in from the catalogue browser, or from a gear item the catalogue does not name. This page is public, so please leave out personal details.
+
+        The catalogue takes the maker's own pages and documents as sources, never a shop, a review or a marketplace.
+  - type: input
+    id: maker
+    attributes:
+      label: Maker
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+    validations:
+      required: true
+  - type: input
+    id: type
+    attributes:
+      label: Equipment type
+      description: The app's type, with its enum name, such as "Light (light)".
+    validations:
+      required: true
+  - type: textarea
+    id: specs
+    attributes:
+      label: Specs
+      description: 'One "Label: value" line per spec the reporter knows, in their own units.'
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The maker's product page or document for the model.
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+  - type: input
+    id: locale
+    attributes:
+      label: App language
