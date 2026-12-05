@@ -85,6 +85,19 @@ app's test fixture byte for byte, pinned by a test on both sides.
   the maker states it for the whole model, in the maker's own words for a
   choice, and with a quote naming the page.
 
+## Suggesting a change
+
+Divers suggest changes from the app, which opens a prefilled issue here in
+their browser; the app sends nothing itself. A model page's "Suggest a
+correction" fills `.github/ISSUE_TEMPLATE/catalogue-correction.yml`
+(label `correction`), and "Suggest a model", from the catalogue browser or a
+gear item the catalogue does not name, fills `new-model.yml` (label
+`new-model`). The forms' field ids are the query keys the app writes; a
+change to either side keeps them in step.
+
+A suggestion becomes a record change only under the sourcing rules above:
+the values a diver reports are a lead to the maker's page, not a source.
+
 ## Layout
 
 - `data/<maker>.json`: `{"records": [...]}`, one file per maker.
