@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "id": "neosport-1-5mm-xspan-shorts",
+      "manufacturer": "Neosport",
+      "model": "1.5mm XSPAN Shorts",
+      "equipmentType": "shorts",
+      "attributes": {
+        "thickness_mm": "1.5",
+        "shorts_type": "neoprene"
+      },
+      "links": {
+        "product": "https://neosportusa.com/product/1-5mm-xspan-shorts/"
+      },
+      "sources": [
+        {
+          "url": "https://neosportusa.com/product/1-5mm-xspan-shorts/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.shorts_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
