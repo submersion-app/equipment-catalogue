@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "id": "pacific-scuba-industries-psi-press-lock-qcp",
+      "manufacturer": "Pacific Scuba Industries",
+      "model": "PSI Press Lock QCP",
+      "aliases": [
+        "PSI QCP"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.pacific-scuba.com/psi-press-lock"
+      },
+      "sources": [
+        {
+          "url": "https://www.pacific-scuba.com/psi-press-lock",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacific-scuba-industries-psi-press-lock-qcs",
+      "manufacturer": "Pacific Scuba Industries",
+      "model": "PSI Press Lock QCS",
+      "aliases": [
+        "PSI QCS"
+      ],
+      "equipmentType": "gloves",
+      "attributes": {
+        "glove_type": "dry"
+      },
+      "links": {
+        "product": "https://www.pacific-scuba.com/psi-press-lock"
+      },
+      "sources": [
+        {
+          "url": "https://www.pacific-scuba.com/psi-press-lock",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.glove_type",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
