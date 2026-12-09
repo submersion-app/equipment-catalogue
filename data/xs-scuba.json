@@ -1336,6 +1336,501 @@
       ]
     },
     {
+      "id": "xs-scuba-worthington-al06",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL06",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 0.8,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 1.2
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al08",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL08",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.5,
+        "working_pressure_bar": 139,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 1.72
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al100",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL100",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 12.9,
+        "working_pressure_bar": 228,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 19.1
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al13",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL13",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 1.8,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 2.7
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al19",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL19",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 2.6,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 3.6
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al30",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL30",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 4.2,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 5.6
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al40",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL40",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 5.5,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 6.9
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al50",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL50",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 7.1,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 9.8
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al63",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL63",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 8.7,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 12.3
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al72",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL72",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 10.0,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 12.6
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-al80",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington AL80",
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 11.1,
+        "working_pressure_bar": 207,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 14.5
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xs-scuba-worthington-aln80",
+      "manufacturer": "XS Scuba",
+      "model": "Worthington ALN80",
+      "aliases": [
+        "Worthington Neutral 80"
+      ],
+      "equipmentType": "tank",
+      "attributes": {
+        "volume_l": 10.0,
+        "working_pressure_bar": 228,
+        "tank_material": "aluminum",
+        "dry_weight_kg": 15.2
+      },
+      "links": {
+        "manual": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+        "support": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets"
+      },
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/6670530781e6ad7de5e3c08d/1718637319690/Worthington-Aluminum-Cylinder-Specs.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.volume_l",
+            "attributes.working_pressure_bar",
+            "attributes.tank_material",
+            "attributes.dry_weight_kg",
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.xsscuba.com/aluminum-cylinder-spec-sheets",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    },
+    {
       "id": "xs-scuba-xplore",
       "manufacturer": "XS Scuba",
       "model": "Xplore",
