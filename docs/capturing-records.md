@@ -148,6 +148,7 @@ notes what you left out and why, which helps whoever reviews the PR.
 | `tankBand` | band_style (cam_strap/stainless_band), buoyancy_kg, dry_weight_kg |
 | `rashGuard` | sleeve_length (short/long/sleeveless), upf_rating, buoyancy_kg, dry_weight_kg |
 | `vest` | thickness_mm (text), hooded (true/false), vest_layer (over_suit/under_suit), vest_closure (front_zip/side_zip/pullover), buoyancy_kg, dry_weight_kg |
+| `shorts` | thickness_mm (text), shorts_type (neoprene/tech/board), buoyancy_kg, dry_weight_kg |
 | `fins` | heel_type (open_heel/full_foot), blade_style (paddle/split/vented), buoyancy_kg, dry_weight_kg (say per fin or per pair in the quote) |
 | `mask` | lens_config (single/twin/frameless), internal_volume_ml, buoyancy_kg, dry_weight_kg |
 | `snorkel` | snorkel_type (classic/semi_dry/dry/foldable), purge_valve (true/false), buoyancy_kg, dry_weight_kg |

@@ -1290,6 +1290,34 @@
       ]
     },
     {
+      "id": "waterproof-t30-neoprene-shorts",
+      "manufacturer": "Waterproof",
+      "model": "T30 Neoprene Shorts",
+      "equipmentType": "shorts",
+      "attributes": {
+        "thickness_mm": "2",
+        "shorts_type": "neoprene"
+      },
+      "links": {
+        "product": "https://waterproof.eu/products/accessories/swimsuit-rashguard/t30-men/"
+      },
+      "sources": [
+        {
+          "url": "https://waterproof.eu/products/accessories/swimsuit-rashguard/t30-men/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.shorts_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "waterproof-u30-undervest",
       "manufacturer": "Waterproof",
       "model": "U30 Undervest",

@@ -1336,6 +1336,32 @@
       ]
     },
     {
+      "id": "fourth-element-technical-shorts",
+      "manufacturer": "Fourth Element",
+      "model": "Technical Shorts",
+      "equipmentType": "shorts",
+      "attributes": {
+        "shorts_type": "tech"
+      },
+      "links": {
+        "product": "https://fourthelement.com/product/technical-shorts/"
+      },
+      "sources": [
+        {
+          "url": "https://fourthelement.com/product/technical-shorts/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-09",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shorts_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "fourth-element-thermocline-fin-socks",
       "manufacturer": "Fourth Element",
       "model": "Thermocline Fin Socks",
