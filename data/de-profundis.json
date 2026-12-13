@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "id": "de-profundis-aluminium-backplate-3-mm",
+      "manufacturer": "De Profundis",
+      "model": "Aluminium Backplate 3 mm",
+      "aliases": [
+        "Aluminium Backplate 3 mm 450 g"
+      ],
+      "equipmentType": "backplate",
+      "attributes": {
+        "plate_material": "aluminum",
+        "dry_weight_kg": 0.45
+      },
+      "links": {
+        "product": "https://deprofundis.es/en/backplates/540-2372-backplate-aluminio-3mm-450gr.html"
+      },
+      "sources": [
+        {
+          "url": "https://deprofundis.es/en/backplates/540-2372-backplate-aluminio-3mm-450gr.html",
+          "publisher": "manufacturer",
+          "checked": "2026-12-13",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.plate_material",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}

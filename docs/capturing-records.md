@@ -65,6 +65,11 @@ notes what you left out and why, which helps whoever reviews the PR.
   regional site, a new domain after the old one lapsed. That counts when it
   is plainly the maker's or the brand owner's; say so in `dropped` or a
   note.
+- **A maker whose site is gone:** a web archive's copy of the maker's own
+  page (a `web.archive.org/web/<timestamp>/<page>` URL) counts as that page.
+  Quote and cite the archive URL, pinned to the snapshot you read, and leave
+  out a `product` link that no longer loads. A snapshot of anything but the
+  maker's own site is still not a source.
 - **Documents that are not on the web:** a printed or downloaded catalogue,
   or a manual for a model too old to have a page, is a source like any
   other. Its quotes give no `url`, and the record's source for them carries
