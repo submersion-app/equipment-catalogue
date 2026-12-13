@@ -992,6 +992,65 @@
       ]
     },
     {
+      "id": "hollis-neotek-4-3",
+      "manufacturer": "Hollis",
+      "model": "Neotek 4/3",
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "4/3",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/neotek-4-3/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/neotek-4-3/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-13",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis-neotek-8-7-6-v2-semi-dry",
+      "manufacturer": "Hollis",
+      "model": "Neotek 8/7/6 V2 Semi-Dry",
+      "aliases": [
+        "Neotek V2"
+      ],
+      "equipmentType": "wetsuit",
+      "attributes": {
+        "thickness_mm": "8/7/6",
+        "suit_style": "semi_dry"
+      },
+      "links": {
+        "product": "https://www.hollis.com/product/neotek-semi-drysuit-2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.hollis.com/product/neotek-semi-drysuit-2/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-13",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.suit_style",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "hollis-prism-2",
       "manufacturer": "Hollis",
       "model": "Prism 2",
