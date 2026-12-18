@@ -1790,6 +1790,30 @@
       ]
     },
     {
+      "id": "aqua-lung-impulse-2-flex",
+      "manufacturer": "Aqua Lung",
+      "model": "Impulse 2 Flex",
+      "equipmentType": "snorkel",
+      "attributes": {
+        "snorkel_type": "semi_dry",
+        "purge_valve": true
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20230201120518/https://us.aqualung.com/en/dive/snorkels/impulse-2-SN270.html",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.snorkel_type",
+            "attributes.purge_valve"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aqua-lung-impulse-classic",
       "manufacturer": "Aqua Lung",
       "model": "Impulse Classic",

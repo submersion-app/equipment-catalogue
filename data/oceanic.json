@@ -814,6 +814,31 @@
       ]
     },
     {
+      "id": "oceanic-neo-classic",
+      "manufacturer": "Oceanic",
+      "model": "Neo Classic",
+      "aliases": [
+        "Neo Classic Boot"
+      ],
+      "equipmentType": "boots",
+      "attributes": {
+        "sole_type": "hard"
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20120404035232/http://www.oceanicworldwide.com/us/neo-classic-boot/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.sole_type"
+          ]
+        }
+      ]
+    },
+    {
       "id": "oceanic-oc1",
       "manufacturer": "Oceanic",
       "model": "OC1",
@@ -1583,6 +1608,31 @@
             "attributes.heel_type",
             "attributes.blade_style",
             "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceanic-vortex-v-16",
+      "manufacturer": "Oceanic",
+      "model": "Vortex V-16",
+      "aliases": [
+        "V-16"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20141225185254/http://www.oceanicworldwide.com/us/fins/vortex-v-386/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type"
           ]
         }
       ]

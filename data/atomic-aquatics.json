@@ -3,6 +3,9 @@
     {
       "id": "atomic-aquatics-b2",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "B2",
       "equipmentType": "regulator",
       "attributes": {
@@ -40,6 +43,9 @@
     {
       "id": "atomic-aquatics-b2-octo",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "B2 Octo",
       "equipmentType": "secondStage",
       "links": {
@@ -62,6 +68,9 @@
     {
       "id": "atomic-aquatics-b2x",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "B2x",
       "equipmentType": "regulator",
       "attributes": {
@@ -99,6 +108,9 @@
     {
       "id": "atomic-aquatics-bladefin",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "BladeFin",
       "equipmentType": "fins",
       "attributes": {
@@ -125,6 +137,9 @@
     {
       "id": "atomic-aquatics-cobalt",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Cobalt",
       "equipmentType": "computer",
       "attributes": {
@@ -147,6 +162,9 @@
     {
       "id": "atomic-aquatics-cobalt-2",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Cobalt 2",
       "equipmentType": "computer",
       "attributes": {
@@ -169,6 +187,9 @@
     {
       "id": "atomic-aquatics-frameless-2-mask",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Frameless 2 Mask",
       "aliases": [
         "Frameless 2"
@@ -198,6 +219,9 @@
     {
       "id": "atomic-aquatics-frameless-mask",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Frameless Mask",
       "aliases": [
         "Frameless"
@@ -227,6 +251,9 @@
     {
       "id": "atomic-aquatics-full-foot-splitfin",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Full Foot SplitFin",
       "equipmentType": "fins",
       "attributes": {
@@ -255,6 +282,9 @@
     {
       "id": "atomic-aquatics-m1",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "M1",
       "equipmentType": "regulator",
       "attributes": {
@@ -296,6 +326,9 @@
     {
       "id": "atomic-aquatics-m1-octo",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "M1 Octo",
       "equipmentType": "secondStage",
       "attributes": {
@@ -322,6 +355,9 @@
     {
       "id": "atomic-aquatics-open-heel-hec-splitfins-with-spring-straps",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Open Heel HEC SplitFins with Spring Straps",
       "aliases": [
         "HEC SplitFins"
@@ -353,6 +389,9 @@
     {
       "id": "atomic-aquatics-open-heel-splitfin",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Open Heel SplitFin",
       "equipmentType": "fins",
       "attributes": {
@@ -381,6 +420,9 @@
     {
       "id": "atomic-aquatics-ss1",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SS1",
       "equipmentType": "secondStage",
       "links": {
@@ -412,6 +454,9 @@
     {
       "id": "atomic-aquatics-st1",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "ST1",
       "equipmentType": "regulator",
       "attributes": {
@@ -453,6 +498,9 @@
     {
       "id": "atomic-aquatics-subframe",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SubFrame",
       "equipmentType": "mask",
       "attributes": {
@@ -479,6 +527,9 @@
     {
       "id": "atomic-aquatics-subframe-arc",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SubFrame Arc",
       "aliases": [
         "SubFrame ARC"
@@ -508,6 +559,9 @@
     {
       "id": "atomic-aquatics-sv1-contour-snorkel",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SV1 Contour Snorkel",
       "aliases": [
         "SV1"
@@ -537,6 +591,9 @@
     {
       "id": "atomic-aquatics-sv1-flex-snorkel",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SV1 Flex Snorkel",
       "aliases": [
         "SV1 Flex"
@@ -566,6 +623,9 @@
     {
       "id": "atomic-aquatics-sv2-snorkel",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "SV2 Snorkel",
       "aliases": [
         "SV2"
@@ -597,6 +657,9 @@
     {
       "id": "atomic-aquatics-t25-limited-edition-regulator",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "T25 Limited Edition Regulator",
       "aliases": [
         "T25"
@@ -632,6 +695,9 @@
     {
       "id": "atomic-aquatics-t3",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "T3",
       "equipmentType": "regulator",
       "attributes": {
@@ -673,6 +739,9 @@
     {
       "id": "atomic-aquatics-tfx",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "TFX",
       "equipmentType": "regulator",
       "attributes": {
@@ -714,6 +783,9 @@
     {
       "id": "atomic-aquatics-ti2-octo",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Ti2 Octo",
       "equipmentType": "secondStage",
       "links": {
@@ -736,6 +808,9 @@
     {
       "id": "atomic-aquatics-venom",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Venom",
       "equipmentType": "mask",
       "attributes": {
@@ -762,6 +837,9 @@
     {
       "id": "atomic-aquatics-venom-arc",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Venom ARC",
       "aliases": [
         "Venom Arc"
@@ -791,6 +869,9 @@
     {
       "id": "atomic-aquatics-venom-frameless",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Venom Frameless",
       "equipmentType": "mask",
       "attributes": {
@@ -817,6 +898,9 @@
     {
       "id": "atomic-aquatics-x1-bladefin",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "X1 BladeFin",
       "equipmentType": "fins",
       "attributes": {
@@ -843,6 +927,9 @@
     {
       "id": "atomic-aquatics-z2",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Z2",
       "equipmentType": "regulator",
       "attributes": {
@@ -871,6 +958,9 @@
     {
       "id": "atomic-aquatics-z2-octo",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Z2 Octo",
       "equipmentType": "secondStage",
       "links": {
@@ -893,6 +983,9 @@
     {
       "id": "atomic-aquatics-z3",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Z3",
       "equipmentType": "regulator",
       "attributes": {
@@ -930,6 +1023,9 @@
     {
       "id": "atomic-aquatics-z3-octo",
       "manufacturer": "Atomic Aquatics",
+      "manufacturerAliases": [
+        "Atomic"
+      ],
       "model": "Z3 Octo",
       "equipmentType": "secondStage",
       "links": {

@@ -1804,6 +1804,37 @@
       ]
     },
     {
+      "id": "apeks-tech-dive-short-3mm",
+      "manufacturer": "Apeks",
+      "model": "Tech Dive Short 3mm",
+      "aliases": [
+        "Tech Shorts"
+      ],
+      "equipmentType": "shorts",
+      "attributes": {
+        "thickness_mm": "3",
+        "shorts_type": "tech"
+      },
+      "links": {
+        "product": "https://www.apeksdiving.com/en/product/tech-dive-short-3mm-722008"
+      },
+      "sources": [
+        {
+          "url": "https://www.apeksdiving.com/en/product/tech-dive-short-3mm-722008",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.shorts_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "apeks-tek-pressure-gauge",
       "manufacturer": "Apeks",
       "model": "TEK Pressure Gauge",
@@ -2971,6 +3002,34 @@
           "checked": "2026-11-28",
           "fields": [
             "links.support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apeks-xtx200",
+      "manufacturer": "Apeks",
+      "model": "XTX200",
+      "equipmentType": "regulator",
+      "attributes": {
+        "cold_water_rated": true,
+        "environmentally_sealed": true,
+        "lp_ports": 4,
+        "hp_ports": 2
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20210804123236/https://www.apeksdiving.com/products/diving-regulators/product/xtx200-regulator.html",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.cold_water_rated",
+            "attributes.environmentally_sealed",
+            "attributes.lp_ports",
+            "attributes.hp_ports"
           ]
         }
       ]
