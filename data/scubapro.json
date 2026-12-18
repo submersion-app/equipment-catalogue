@@ -1433,6 +1433,35 @@
       ]
     },
     {
+      "id": "scubapro-go-sport",
+      "manufacturer": "Scubapro",
+      "model": "GO Sport",
+      "aliases": [
+        "GO Sport Fin"
+      ],
+      "equipmentType": "fins",
+      "attributes": {
+        "heel_type": "open_heel"
+      },
+      "links": {
+        "product": "https://scubapro.johnsonoutdoors.com/us/shop/fins/go-sport-fin"
+      },
+      "sources": [
+        {
+          "url": "https://scubapro.johnsonoutdoors.com/us/shop/fins/go-sport-fin",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.heel_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scubapro-go-travel",
       "manufacturer": "Scubapro",
       "model": "GO Travel",
