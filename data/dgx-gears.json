@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "id": "dgx-gears-600-button-video",
+      "manufacturer": "DGX Gears",
+      "manufacturerAliases": [
+        "DGX"
+      ],
+      "model": "600 Button Video",
+      "aliases": [
+        "600 Button Video Handheld Light",
+        "600 Video"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 600,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.249
+      },
+      "links": {
+        "product": "https://www.divegearexpress.com/dgx-600-button-video-handheld-light-kit"
+      },
+      "sources": [
+        {
+          "url": "https://www.divegearexpress.com/dgx-600-button-video-handheld-light-kit",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dgx-gears-700-twist",
+      "manufacturer": "DGX Gears",
+      "manufacturerAliases": [
+        "DGX"
+      ],
+      "model": "700 Twist",
+      "aliases": [
+        "700",
+        "700 Twist Handheld Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 700,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 200,
+        "dry_weight_kg": 0.249
+      },
+      "links": {
+        "product": "https://www.divegearexpress.com/dgx-gears-700-twist-handheld-light"
+      },
+      "sources": [
+        {
+          "url": "https://www.divegearexpress.com/dgx-gears-700-twist-handheld-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dgx-gears-800",
+      "manufacturer": "DGX Gears",
+      "manufacturerAliases": [
+        "DGX"
+      ],
+      "model": "800",
+      "aliases": [
+        "800 Handheld Light"
+      ],
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 800,
+        "burn_time_h": 1.5,
+        "depth_rating_m": 200,
+        "dry_weight_kg": 0.354
+      },
+      "links": {
+        "product": "https://www.divegearexpress.com/dgx-800-handheld-light"
+      },
+      "sources": [
+        {
+          "url": "https://www.divegearexpress.com/dgx-800-handheld-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-17",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
