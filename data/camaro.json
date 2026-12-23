@@ -189,11 +189,11 @@
         "thickness_mm": "5"
       },
       "links": {
-        "product": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-TI/C180-99-36."
+        "product": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-TI/C180"
       },
       "sources": [
         {
-          "url": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-TI/C180-99-36.",
+          "url": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-TI/C180",
           "publisher": "manufacturer",
           "checked": "2026-12-23",
           "fields": [
@@ -215,11 +215,11 @@
         "thickness_mm": "6"
       },
       "links": {
-        "product": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-Zipless/C181-99-36."
+        "product": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-Zipless/C181"
       },
       "sources": [
         {
-          "url": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-Zipless/C181-99-36.",
+          "url": "https://www.camaro-watersports.com/en/Diving-Boot-Thermo-Zipless/C181",
           "publisher": "manufacturer",
           "checked": "2026-12-23",
           "fields": [
@@ -287,11 +287,11 @@
       ]
     },
     {
-      "id": "camaro-gamma-extreme-7mm",
+      "id": "camaro-gamma-x-treme-7mm",
       "manufacturer": "Camaro",
-      "model": "Gamma Extreme 7mm",
+      "model": "Gamma X-Treme 7mm",
       "aliases": [
-        "Gamma X-Treme 7mm"
+        "Gamma Extreme 7mm"
       ],
       "equipmentType": "wetsuit",
       "attributes": {
@@ -316,11 +316,11 @@
       ]
     },
     {
-      "id": "camaro-ice-hood-5-0",
+      "id": "camaro-ice-hood",
       "manufacturer": "Camaro",
-      "model": "Ice Hood 5.0",
+      "model": "Ice Hood",
       "aliases": [
-        "Ice Hood"
+        "Ice Hood 5.0"
       ],
       "equipmentType": "hood",
       "attributes": {
@@ -1063,11 +1063,11 @@
         "thickness_mm": "5"
       },
       "links": {
-        "product": "https://www.camaro-watersports.com/en/XPedition-Boot-w-Zipp/C189-99-36."
+        "product": "https://www.camaro-watersports.com/en/XPedition-Boot-w-Zipp/C189"
       },
       "sources": [
         {
-          "url": "https://www.camaro-watersports.com/en/XPedition-Boot-w-Zipp/C189-99-36.",
+          "url": "https://www.camaro-watersports.com/en/XPedition-Boot-w-Zipp/C189",
           "publisher": "manufacturer",
           "checked": "2026-12-23",
           "fields": [
