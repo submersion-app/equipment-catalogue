@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "id": "wurkkos-dl07",
+      "manufacturer": "Wurkkos",
+      "model": "DL07",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "beam_type": "adjustable",
+        "burn_time_h": 2.5,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl07-diving-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl07-diving-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    }
+  ]
+}
