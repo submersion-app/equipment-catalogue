@@ -1,6 +1,150 @@
 {
   "records": [
     {
+      "id": "wurkkos-d1",
+      "manufacturer": "Wurkkos",
+      "model": "D1",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "depth_rating_m": 150,
+        "dry_weight_kg": 1.388
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/d1-technical-canister-dive-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/d1-technical-canister-dive-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl02",
+      "manufacturer": "Wurkkos",
+      "model": "DL02",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3000,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/new-releasewurkkos-dl02-amphibious-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/new-releasewurkkos-dl02-amphibious-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl03",
+      "manufacturer": "Wurkkos",
+      "model": "DL03",
+      "equipmentType": "light",
+      "attributes": {
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl03-rechargeable-dive-light-laser"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl03-rechargeable-dive-light-laser",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl05",
+      "manufacturer": "Wurkkos",
+      "model": "DL05",
+      "equipmentType": "light",
+      "attributes": {
+        "beam_type": "adjustable",
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/dl05-dual-head-dive-light-spot-flood"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/dl05-dual-head-dive-light-spot-flood",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl06",
+      "manufacturer": "Wurkkos",
+      "model": "DL06",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 15000,
+        "beam_type": "flood",
+        "burn_time_h": 1.65,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl06-rechargeable-powerful-15000lm-dive-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl06-rechargeable-powerful-15000lm-dive-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "wurkkos-dl07",
       "manufacturer": "Wurkkos",
       "model": "DL07",
@@ -27,6 +171,306 @@
             "attributes.beam_type",
             "attributes.burn_time_h",
             "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl08",
+      "manufacturer": "Wurkkos",
+      "model": "DL08",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3600,
+        "beam_type": "adjustable",
+        "burn_time_h": 2,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl08-3600lm-rechargeable-diving-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl08-3600lm-rechargeable-diving-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl10r",
+      "manufacturer": "Wurkkos",
+      "model": "DL10R",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 4500,
+        "burn_time_h": 1.4167,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl10r-rechargeable-diving-light-4500lm"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl10r-rechargeable-diving-light-4500lm",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl16",
+      "manufacturer": "Wurkkos",
+      "model": "DL16",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2000,
+        "burn_time_h": 1.6,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl16-diving-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl16-diving-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl20r",
+      "manufacturer": "Wurkkos",
+      "model": "DL20R",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3200,
+        "burn_time_h": 1.0833,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl20r-rechargeable-diving-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl20r-rechargeable-diving-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl30",
+      "manufacturer": "Wurkkos",
+      "model": "DL30",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 3600,
+        "beam_type": "flood",
+        "burn_time_h": 1.4667
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/dl30-diving-flashlight-3600lm"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/dl30-diving-flashlight-3600lm",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.burn_time_h",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl40",
+      "manufacturer": "Wurkkos",
+      "model": "DL40",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 5000,
+        "burn_time_h": 3.4167,
+        "depth_rating_m": 150
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/dl40-powerful-5000lm-diving-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/dl40-powerful-5000lm-diving-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl46",
+      "manufacturer": "Wurkkos",
+      "model": "DL46",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 20000,
+        "burn_time_h": 3,
+        "depth_rating_m": 100,
+        "dry_weight_kg": 0.938
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/dl46-diving-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/dl46-diving-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl61",
+      "manufacturer": "Wurkkos",
+      "model": "DL61",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 7000,
+        "burn_time_h": 0.8333
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl61-powerful-bright-diving-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl61-powerful-bright-diving-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-dl70",
+      "manufacturer": "Wurkkos",
+      "model": "DL70",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 13000,
+        "burn_time_h": 1,
+        "depth_rating_m": 100
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wurkkos-dl70-13000lm-dive-light"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wurkkos-dl70-13000lm-dive-light",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
+            "attributes.depth_rating_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurkkos-wk20s",
+      "manufacturer": "Wurkkos",
+      "model": "WK20S",
+      "equipmentType": "light",
+      "attributes": {
+        "lumens": 2000,
+        "burn_time_h": 1.5
+      },
+      "links": {
+        "product": "https://wurkkos.com/products/wk20s-scuba-diving-flashlight"
+      },
+      "sources": [
+        {
+          "url": "https://wurkkos.com/products/wk20s-scuba-diving-flashlight",
+          "publisher": "manufacturer",
+          "checked": "2026-12-25",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.burn_time_h",
             "links.product"
           ]
         }
