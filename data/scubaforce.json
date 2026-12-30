@@ -1,0 +1,97 @@
+{
+  "records": [
+    {
+      "id": "scubaforce-sf2-backmount",
+      "manufacturer": "ScubaForce",
+      "model": "SF2 Backmount",
+      "aliases": [
+        "SF2 ECCR Backmount"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "eccr",
+        "mount_configuration": "back",
+        "scrubber_type": "axial",
+        "o2_cell_count": 3
+      },
+      "links": {
+        "product": "https://www.scubaforce.eu/SF2-ECCR/SF2-BACKMOUNT",
+        "manual": "https://www.scubaforce.eu/DOWNLOADS"
+      },
+      "sources": [
+        {
+          "url": "https://www.scubaforce.eu/SF2-ECCR/SF2-BACKMOUNT",
+          "publisher": "manufacturer",
+          "checked": "2026-12-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.mount_configuration",
+            "attributes.scrubber_type",
+            "attributes.o2_cell_count",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.scubaforce.eu/DOWNLOADS",
+          "publisher": "manufacturer",
+          "checked": "2026-12-29",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scubaforce-sf2-sidemount",
+      "manufacturer": "ScubaForce",
+      "model": "SF2 Sidemount",
+      "aliases": [
+        "SF2 ECCR Sidemount"
+      ],
+      "equipmentType": "rebreather",
+      "attributes": {
+        "unit_type": "eccr",
+        "mount_configuration": "sidemount",
+        "o2_cell_count": 3
+      },
+      "links": {
+        "product": "https://www.scubaforce.eu/SF2-ECCR/SF2-SIDEMOUNT",
+        "manual": "https://www.scubaforce.eu/DOWNLOADS"
+      },
+      "sources": [
+        {
+          "url": "https://www.scubaforce.eu/SF2-ECCR/SF2-SIDEMOUNT",
+          "publisher": "manufacturer",
+          "checked": "2026-12-29",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.unit_type",
+            "attributes.mount_configuration",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.scubaforce.eu/SF2-ECCR/SF2-BACKMOUNT",
+          "publisher": "manufacturer",
+          "checked": "2026-12-29",
+          "fields": [
+            "attributes.o2_cell_count"
+          ]
+        },
+        {
+          "url": "https://www.scubaforce.eu/DOWNLOADS",
+          "publisher": "manufacturer",
+          "checked": "2026-12-29",
+          "fields": [
+            "links.manual"
+          ]
+        }
+      ]
+    }
+  ]
+}
