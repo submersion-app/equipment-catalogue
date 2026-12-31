@@ -1,0 +1,83 @@
+{
+  "records": [
+    {
+      "id": "sealife-sea-dragon-5000-plus-with-color-boost",
+      "manufacturer": "SeaLife",
+      "model": "Sea Dragon 5000+ with Color Boost",
+      "aliases": [
+        "Sea Dragon 5000+"
+      ],
+      "equipmentType": "videoLight",
+      "attributes": {
+        "lumens": 5000,
+        "beam_type": "flood",
+        "depth_rating_m": 100,
+        "buoyancy_kg": -0.111,
+        "dry_weight_kg": 0.557
+      },
+      "links": {
+        "product": "https://www.sealife-cameras.com/product/sea-dragon-5000-with-color-boost/"
+      },
+      "sources": [
+        {
+          "url": "https://www.sealife-cameras.com/product/sea-dragon-5000-with-color-boost/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.lumens",
+            "attributes.beam_type",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sealife-sportdiver",
+      "manufacturer": "SeaLife",
+      "model": "SportDiver",
+      "aliases": [
+        "SportDiver Underwater Smartphone Housing"
+      ],
+      "equipmentType": "housing",
+      "attributes": {
+        "depth_rating_m": 40,
+        "buoyancy_kg": 0.08,
+        "dry_weight_kg": 0.68
+      },
+      "links": {
+        "product": "https://www.sealife-cameras.com/product/sportdiver-underwater-smartphone-housing-for-iphone-android/",
+        "support": "https://www.sealife-cameras.com/sportdiver-troubleshooting-technical-updates/"
+      },
+      "sources": [
+        {
+          "url": "https://www.sealife-cameras.com/product/sportdiver-underwater-smartphone-housing-for-iphone-android/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.depth_rating_m",
+            "attributes.buoyancy_kg",
+            "attributes.dry_weight_kg",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sealife-cameras.com/sportdiver-troubleshooting-technical-updates/",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}

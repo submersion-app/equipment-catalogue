@@ -3733,6 +3733,35 @@
       ]
     },
     {
+      "id": "cressi-pro-hd-marker-buoy",
+      "manufacturer": "Cressi",
+      "model": "PRO HD Marker Buoy",
+      "aliases": [
+        "Boya Señalización PRO HD"
+      ],
+      "equipmentType": "smb",
+      "attributes": {
+        "length_m": 1.2
+      },
+      "links": {
+        "product": "https://www.cressi.es/BOYA-SENALIZACION-PRO-HD"
+      },
+      "sources": [
+        {
+          "url": "https://www.cressi.es/BOYA-SENALIZACION-PRO-HD",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.length_m",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "cressi-pro-star",
       "manufacturer": "Cressi",
       "model": "Pro Star",
