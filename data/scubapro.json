@@ -813,6 +813,32 @@
       ]
     },
     {
+      "id": "scubapro-everflex-dive-glove-3mm",
+      "manufacturer": "Scubapro",
+      "model": "Everflex Dive Glove 3mm",
+      "equipmentType": "gloves",
+      "attributes": {
+        "thickness_mm": "3"
+      },
+      "links": {
+        "product": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/gloves/everflex-dive-glove-3mm"
+      },
+      "sources": [
+        {
+          "url": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/gloves/everflex-dive-glove-3mm",
+          "publisher": "manufacturer",
+          "checked": "2026-12-31",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scubapro-everflex-dive-glove-5mm",
       "manufacturer": "Scubapro",
       "model": "Everflex Dive Glove 5mm",
@@ -1491,6 +1517,34 @@
       ]
     },
     {
+      "id": "scubapro-heavy-duty-6-5",
+      "manufacturer": "Scubapro",
+      "model": "Heavy Duty 6.5",
+      "equipmentType": "boots",
+      "attributes": {
+        "thickness_mm": "6.5",
+        "sole_type": "hard"
+      },
+      "links": {
+        "product": "https://scubapro.johnsonoutdoors.com/eu/es-es/shop/dive-wear/boots/heavy-duty-65-escarpin-65mm"
+      },
+      "sources": [
+        {
+          "url": "https://scubapro.johnsonoutdoors.com/eu/es-es/shop/dive-wear/boots/heavy-duty-65-escarpin-65mm",
+          "publisher": "manufacturer",
+          "checked": "2026-12-31",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.thickness_mm",
+            "attributes.sole_type",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
       "id": "scubapro-hybrid-hooded-vest-1mm",
       "manufacturer": "Scubapro",
       "model": "Hybrid Hooded Vest 1mm",
@@ -1653,6 +1707,50 @@
             "model",
             "equipmentType",
             "attributes.heel_type"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scubapro-k2-light-undersuit-pants",
+      "manufacturer": "Scubapro",
+      "model": "K2 Light Undersuit Pants",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/drysuits/k2-light-undersuit-pants"
+      },
+      "sources": [
+        {
+          "url": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/drysuits/k2-light-undersuit-pants",
+          "publisher": "manufacturer",
+          "checked": "2026-12-31",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scubapro-k2-light-undersuit-top",
+      "manufacturer": "Scubapro",
+      "model": "K2 Light Undersuit Top",
+      "equipmentType": "undersuit",
+      "links": {
+        "product": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/drysuits/k2-light-undersuit-top"
+      },
+      "sources": [
+        {
+          "url": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/drysuits/k2-light-undersuit-top",
+          "publisher": "manufacturer",
+          "checked": "2026-12-31",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "links.product"
           ]
         }
       ]

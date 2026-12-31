@@ -1,0 +1,51 @@
+{
+  "records": [
+    {
+      "id": "seal-sl-01",
+      "manufacturer": "SEAL",
+      "model": "SL:01",
+      "aliases": [
+        "SL:01 Drysuit"
+      ],
+      "equipmentType": "drysuit",
+      "attributes": {
+        "shell_material": "trilaminate"
+      },
+      "links": {
+        "product": "https://www.sealdrysuits.eu/sl01-drysuit-specification",
+        "manual": "https://www.sealdrysuits.eu/manuals/seal_sl01_user_manual_en.pdf",
+        "support": "https://www.sealdrysuits.eu/support"
+      },
+      "sources": [
+        {
+          "url": "https://www.sealdrysuits.eu/sl01-drysuit-specification",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "manufacturer",
+            "model",
+            "equipmentType",
+            "attributes.shell_material",
+            "links.product"
+          ]
+        },
+        {
+          "url": "https://www.sealdrysuits.eu/manuals/seal_sl01_user_manual_en.pdf",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "links.manual"
+          ]
+        },
+        {
+          "url": "https://www.sealdrysuits.eu/support",
+          "publisher": "manufacturer",
+          "checked": "2026-12-30",
+          "fields": [
+            "links.support"
+          ]
+        }
+      ]
+    }
+  ]
+}
