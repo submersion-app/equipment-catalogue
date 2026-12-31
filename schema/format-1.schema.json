@@ -93,6 +93,7 @@
         "bag",
         "o2Cell",
         "battery",
+        "fillCard",
         "other"
       ]
     },
