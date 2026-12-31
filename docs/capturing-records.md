@@ -170,15 +170,23 @@ notes what you left out and why, which helps whoever reviews the PR.
 | `reel` | reel_type (spool/ratchet), line_length_m, buoyancy_kg, dry_weight_kg |
 | `tank` | volume_l (water capacity, never cubic feet), working_pressure_bar, tank_material (aluminum/steel/carbon_composite), valve_type (din/yoke/convertible, only if sold with one), buoyancy_kg (empty), dry_weight_kg (without valve) |
 
-The list follows the app's curated attributes; `schema/attribute-keys.json`
-is the authority if they ever differ.
+The table covers the types that have captured records.
+`schema/attribute-keys.json`, copied from the app, has more, and
+`ecat.assemble` accepts whatever it lists: the types `hose`, `baselayer`,
+`weights`, `camera`, `trayHandle`, `armClamp`, `floatArm`, `knife`, `tool`,
+`bag`, `o2Cell`, `battery` and `other`, none of which has a record yet;
+`computer`, whose records come from libdivecomputer; and two more `dpv` keys,
+`tow_speed_factor` and `tow_burn_factor`. The schema is the authority where
+the two differ.
 
 ## From capture file to pull request
 
 1. `python3.14 -m ecat.assemble capture.json` adds the records to `data/`
    and prints what each file kept and dropped. Read the dropped lines: a
    value without a quote, a key the type does not have, or a value that does
-   not fit its key never ships.
+   not fit its key never ships. It writes `data/` in the repository's JSON
+   spelling; after any edit by hand, run `python3.14 -m ecat.format`, because
+   `ecat.validate` fails a file that is not in that spelling.
 2. `python3.14 -m ecat.validate`, `python3.14 -m ecat.no_dashes` and
    `python3.14 tests/run_tests.py` must pass. Fix or drop what fails; never
    force it.
